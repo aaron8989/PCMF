@@ -63,9 +63,7 @@ Follow the instructions in `event\_validation/README.md` and `labeled\_validatio
 
 ## Citation, disclosure and rights
 
-A permanent DOI has not yet been assigned. The author is responsible for the research and its interpretation. 
-
-
+Repository: https://github.com/aaron8989/PCMF. The version identified in [CITATION.cff](CITATION.cff) is 1.0.0 (planned release tag `v1.0.0`). Please cite the versioned release when available and cite the associated manuscript separately. A permanent DOI has not yet been assigned. The author is responsible for the research and its interpretation. Keep the manuscript and cover letter disclosures consistent with actual assistance and journal policy.
 
 ## Licensing
 
@@ -73,7 +71,7 @@ Copyright © 2026 Aaron House (original copyrightable contributions).
 
 * Original software code: [MIT License](LICENSE).
 * Original non-software documentation, figures, synthetic research inputs and original research output tables: [CC BY 4.0](LICENSE-DATA.md), to the extent of the author's rights.
-* Third-party materials, including externally sourced descriptions, data and any adapted source material, are excluded from these grants and remain subject to their respective terms. See [LICENSE-DATA.md](LICENSE-DATA.md) for scope and exclusions and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for source credits, license terms and outstanding permissions. The LMD permission request and exact historical OTRF terms remain unresolved; do not interpret this repository as a certification of third-party rights. Keep the repository private until applicable rights are resolved.
+* Third-party materials, including externally sourced descriptions, data and any adapted source material, are excluded from these grants and remain subject to their respective terms. See [LICENSE-DATA.md](LICENSE-DATA.md) for scope and exclusions and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for source credits, license terms and outstanding permissions. The LMD permission request, exact historical OTRF terms, and separate upstream comparator software terms remain unresolved. Public access to this repository does not establish permission to use or redistribute third-party materials. Only material for which the necessary rights are held may be publicly distributed; see the notices for the current status and restrictions.
 
 No raw datasets, manuscript, cover letter, correspondence information or editorial-only audit files are included.
 
