@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+data/
+raw_data/
+*.zip
+*.rar
+*.pcap
+*.pcapng
+*.cap
+KDDTrain+.txt
+KDDTest+.txt
+full-csv(Evaluated Titles).csv
+*.docx

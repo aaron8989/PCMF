@@ -1,0 +1,13 @@
+credential_access done
+lateral_movement done
+persistence done
+defense_evasion done
+privilege_escalation done
+execution done
+empire_mimikatz_backupkeys_dcerpc_smb_lsarpc done
+empire_ninjacopy_dumping_ntds_dit_file_pcap done
+empire_shell_rubeus_asktgt_createnetonly done
+empire_shell_rubeus_asktgt_ptt done
+covenant_dcsync_dcerpc_drsuapi_DsGetNCChanges done
+empire_dcsync_dcerpc_drsuapi_DsGetNCChanges done
+{'files': 161, 'unique_files': 153, 'unique_host_captures': 111, 'unique_packets': 42, 'duplicates': 8, 'events': 782616, 'invalid_lines': 0, 'compact_json_bytes': {'full': 1914060813, 'metadata': 142854573, 'question_projection': 196512535, 'restricted_projection': 193008205}, 'top_level_field_instances': {'full': 25201569, 'metadata': 4049669, 'question_projection': 4997787, 'restricted_projection': 4995647}, 'audit_clear_matches': 24, 'lsass_access_matches': 3914, 'note': 'No event-level malicious/benign labels; no Windows TPR/FPR. Source-presence and field completeness only; packet files inventoried only. No raw values exported.'}

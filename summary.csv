@@ -1,0 +1,6 @@
+method,trials,returned,nominal_pass,robust_pass,bounded_pass,stress_pass,matched_n,matched_mean_exposure
+PCMF robust,2880,2023,2023,2023,2023,824,2023,51.16351
+PCMF nominal,2880,2668,2668,0,107,37,2023,17.06657
+security-first,2880,2880,2668,2022,2574,1643,2023,436.29556
+soft tradeoff,2880,2880,2396,1131,1850,918,2023,30.83858
+fixed baseline,2880,2880,81,0,8,0,2023,12.99789

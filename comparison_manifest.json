@@ -1,0 +1,6 @@
+{
+  "input_sha256": "beef9ee560351f0ec5e36703aa9d84c609d6efb9d1aea15a5c09101b4f09f532",
+  "numpy": "2.3.5",
+  "input_trials": 2880,
+  "note": "Published principles adapted to common synthetic inputs; no original-paper empirical replication."
+}

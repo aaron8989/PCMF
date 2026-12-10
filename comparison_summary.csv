@@ -1,0 +1,6 @@
+method,trials,returned,box_certificates,gamma2_certificates,bounded_pass,stress_pass,matched_n,matched_mean_exposure
+Budget Gamma=0,2880,2668,0,2,107,37,2023,17.06657
+Budget Gamma=2,2880,2465,107,2465,1985,219,2023,30.39928
+Budget Gamma=4,2880,2308,222,2308,2303,532,2023,39.94026
+Budget Gamma=8,2880,2023,2023,2023,2023,824,2023,51.16351
+Greedy box cover,2880,2023,2023,2023,2023,971,2023,57.86966

@@ -1,0 +1,1 @@
+{'profile': 'basic', 'fields': 8, 'val_tpr': np.float64(0.9342338654659571), 'val_fpr': np.float64(0.07210738892848657), 'val_tn': 15622, 'val_fp': 1214, 'val_fn': 964, 'val_tp': 13694, 'test_tpr': np.float64(0.6442764747136289), 'test_fpr': np.float64(0.021830913397178457), 'test_tn': 9499, 'test_fp': 212, 'test_fn': 4565, 'test_tp': 8268, 'selected': True}

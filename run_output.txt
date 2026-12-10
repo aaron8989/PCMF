@@ -1,0 +1,57 @@
+[
+  {
+    "method": "PCMF robust",
+    "trials": 2880,
+    "returned": 2023,
+    "nominal_pass": 2023,
+    "robust_pass": 2023,
+    "bounded_pass": 2023,
+    "stress_pass": 824,
+    "matched_n": 2023,
+    "matched_mean_exposure": 51.16351
+  },
+  {
+    "method": "PCMF nominal",
+    "trials": 2880,
+    "returned": 2668,
+    "nominal_pass": 2668,
+    "robust_pass": 0,
+    "bounded_pass": 107,
+    "stress_pass": 37,
+    "matched_n": 2023,
+    "matched_mean_exposure": 17.06657
+  },
+  {
+    "method": "security-first",
+    "trials": 2880,
+    "returned": 2880,
+    "nominal_pass": 2668,
+    "robust_pass": 2022,
+    "bounded_pass": 2574,
+    "stress_pass": 1643,
+    "matched_n": 2023,
+    "matched_mean_exposure": 436.29556
+  },
+  {
+    "method": "soft tradeoff",
+    "trials": 2880,
+    "returned": 2880,
+    "nominal_pass": 2396,
+    "robust_pass": 1131,
+    "bounded_pass": 1850,
+    "stress_pass": 918,
+    "matched_n": 2023,
+    "matched_mean_exposure": 30.83858
+  },
+  {
+    "method": "fixed baseline",
+    "trials": 2880,
+    "returned": 2880,
+    "nominal_pass": 81,
+    "robust_pass": 0,
+    "bounded_pass": 8,
+    "stress_pass": 0,
+    "matched_n": 2023,
+    "matched_mean_exposure": 12.99789
+  }
+]

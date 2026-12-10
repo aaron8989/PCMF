@@ -1,0 +1,121 @@
+case,bound,method,returned,nominal_feasible,robust_feasible,nominal_ok,robust_ok,bounded_ok,stress_ok,exposure,detection,forensic,profile
+Identity compromise / standard,0.65,PCMF robust,0,1,0,,,,,,,,
+Identity compromise / standard,0.7,PCMF robust,1,1,1,1,1,1,0,18.633333333333333,0.9492307692307693,0.8705096763102207,3:30|2:30|3:7|0:0
+Identity compromise / standard,0.8,PCMF robust,1,1,1,1,1,1,0,9.003333333333334,0.8169230769230769,0.7671774371416408,3:30|1:7|1:7|0:0
+Identity compromise / standard,0.9,PCMF robust,1,1,1,1,1,0,0,4.936666666666667,0.7501538461538462,0.6716498797639602,2:30|1:7|2:7|0:0
+Identity compromise / standard,1.0,PCMF robust,1,1,1,1,1,0,0,3.466666666666667,0.6529230769230769,0.6133731093945187,2:30|0:0|1:7|0:0
+Identity compromise / restricted,0.65,PCMF robust,0,1,0,,,,,,,,
+Identity compromise / restricted,0.7,PCMF robust,1,1,1,1,1,1,0,18.633333333333333,0.9492307692307693,0.8705096763102207,3:30|2:30|3:7|0:0
+Identity compromise / restricted,0.8,PCMF robust,1,1,1,1,1,1,0,9.003333333333334,0.8169230769230769,0.7671774371416408,3:30|1:7|1:7|0:0
+Identity compromise / restricted,0.9,PCMF robust,1,1,1,1,1,0,0,4.936666666666667,0.7501538461538462,0.6716498797639602,2:30|1:7|2:7|0:0
+Identity compromise / restricted,1.0,PCMF robust,1,1,1,1,1,0,0,3.466666666666667,0.6529230769230769,0.6133731093945187,2:30|0:0|1:7|0:0
+Identity compromise / high demand,0.65,PCMF robust,0,1,0,,,,,,,,
+Identity compromise / high demand,0.7,PCMF robust,0,1,0,,,,,,,,
+Identity compromise / high demand,0.8,PCMF robust,1,1,1,1,1,1,0,30.033333333333335,0.9276923076923077,0.8391633866847346,3:90|1:30|3:7|0:0
+Identity compromise / high demand,0.9,PCMF robust,1,1,1,1,1,0,0,15.700000000000001,0.8815384615384616,0.748600452136966,3:30|1:90|2:7|0:0
+Identity compromise / high demand,1.0,PCMF robust,1,1,1,1,1,0,0,11.010000000000002,0.9030769230769231,0.6771870793691817,3:30|2:7|2:7|0:0
+Phishing / standard,0.65,PCMF robust,0,1,0,,,,,,,,
+Phishing / standard,0.7,PCMF robust,1,1,1,1,1,1,0,35.93333333333334,0.9657142857142856,0.8303257456722879,3:30|3:30|2:7|3:7
+Phishing / standard,0.8,PCMF robust,1,1,1,1,1,1,0,19.799999999999997,0.8514285714285714,0.7337232788477137,3:30|2:30|2:7|2:7
+Phishing / standard,0.9,PCMF robust,1,1,1,1,1,0,0,11.738333333333333,0.8450000000000001,0.6514401952321719,2:30|3:7|2:7|2:7
+Phishing / standard,1.0,PCMF robust,1,1,1,1,1,0,0,8.005,0.7508571428571429,0.5883835322245521,2:30|2:7|0:0|2:7
+Phishing / restricted,0.65,PCMF robust,0,0,0,,,,,,,,
+Phishing / restricted,0.7,PCMF robust,0,0,0,,,,,,,,
+Phishing / restricted,0.8,PCMF robust,0,0,0,,,,,,,,
+Phishing / restricted,0.9,PCMF robust,0,0,0,,,,,,,,
+Phishing / restricted,1.0,PCMF robust,0,0,0,,,,,,,,
+Phishing / high demand,0.65,PCMF robust,0,1,0,,,,,,,,
+Phishing / high demand,0.7,PCMF robust,0,1,0,,,,,,,,
+Phishing / high demand,0.8,PCMF robust,1,1,1,1,1,1,0,72.9,0.9228571428571428,0.8245326821735226,3:30|2:90|2:30|3:30
+Phishing / high demand,0.9,PCMF robust,1,1,1,1,1,0,0,40.45,0.817857142857143,0.7231528117337218,2:90|3:30|0:0|2:30
+Phishing / high demand,1.0,PCMF robust,1,1,1,1,1,0,0,29.238333333333333,0.8450000000000001,0.6581953389878196,2:90|3:7|2:7|2:30
+Ransomware / standard,0.65,PCMF robust,0,1,0,,,,,,,,
+Ransomware / standard,0.7,PCMF robust,0,1,0,,,,,,,,
+Ransomware / standard,0.8,PCMF robust,1,1,1,1,1,1,0,22.883333333333333,0.9477777777777778,0.7766691910901585,1:90|3:30|3:7|0:0
+Ransomware / standard,0.9,PCMF robust,1,1,1,1,1,0,0,17.15,0.861111111111111,0.7052159161177466,1:30|3:30|0:0|0:0
+Ransomware / standard,1.0,PCMF robust,1,1,1,1,1,0,0,10.55,0.764,0.6327742725526997,1:90|2:30|2:7|0:0
+Ransomware / restricted,0.65,PCMF robust,0,1,0,,,,,,,,
+Ransomware / restricted,0.7,PCMF robust,0,1,0,,,,,,,,
+Ransomware / restricted,0.8,PCMF robust,0,1,0,,,,,,,,
+Ransomware / restricted,0.9,PCMF robust,1,1,1,1,1,0,0,19.183333333333334,0.832,0.6889036610571825,2:90|2:30|3:7|0:0
+Ransomware / restricted,1.0,PCMF robust,1,1,1,1,1,0,0,10.55,0.764,0.6327742725526997,1:90|2:30|2:7|0:0
+Ransomware / high demand,0.65,PCMF robust,0,1,0,,,,,,,,
+Ransomware / high demand,0.7,PCMF robust,0,1,0,,,,,,,,
+Ransomware / high demand,0.8,PCMF robust,1,1,1,1,1,1,0,99.45,0.9633333333333334,0.8700158504452911,2:30|3:90|3:90|0:0
+Ransomware / high demand,0.9,PCMF robust,1,1,1,1,1,0,0,49.15,0.861111111111111,0.791482098721274,1:30|3:90|0:0|0:0
+Ransomware / high demand,1.0,PCMF robust,1,1,1,1,1,0,0,27.45,0.7875555555555556,0.6917866827960244,2:30|2:90|2:30|0:0
+Insider exfiltration / standard,0.65,PCMF robust,0,1,0,,,,,,,,
+Insider exfiltration / standard,0.7,PCMF robust,1,1,1,1,1,1,0,74.48333333333333,0.959375,0.8748631605295761,1:30|3:90|3:30|3:7
+Insider exfiltration / standard,0.8,PCMF robust,1,1,1,1,1,1,0,38.61666666666667,0.8485,0.7721854425636645,2:30|2:90|3:30|1:7
+Insider exfiltration / standard,0.9,PCMF robust,1,1,1,1,1,0,0,24.05,0.8265,0.6868585970341288,1:30|2:90|3:7|1:7
+Insider exfiltration / standard,1.0,PCMF robust,1,1,1,1,1,0,0,16.316666666666666,0.7390000000000001,0.6114159947547855,1:90|2:30|2:30|1:7
+Insider exfiltration / restricted,0.65,PCMF robust,0,1,0,,,,,,,,
+Insider exfiltration / restricted,0.7,PCMF robust,0,1,0,,,,,,,,
+Insider exfiltration / restricted,0.8,PCMF robust,0,1,0,,,,,,,,
+Insider exfiltration / restricted,0.9,PCMF robust,1,1,1,1,1,0,0,25.183333333333334,0.7995,0.6837012545918526,2:30|2:90|3:7|0:0
+Insider exfiltration / restricted,1.0,PCMF robust,1,1,1,1,1,0,0,19.183333333333334,0.7995,0.619208283140104,2:90|2:30|3:7|0:0
+Insider exfiltration / high demand,0.65,PCMF robust,0,1,0,,,,,,,,
+Insider exfiltration / high demand,0.7,PCMF robust,0,1,0,,,,,,,,
+Insider exfiltration / high demand,0.8,PCMF robust,1,1,1,1,1,1,0,139.45,0.9768749999999999,0.8589512632600738,2:30|3:90|3:90|3:30
+Insider exfiltration / high demand,0.9,PCMF robust,1,1,1,1,1,0,0,66.31666666666668,0.899375,0.7640362019797717,1:30|3:90|3:30|1:7
+Insider exfiltration / high demand,1.0,PCMF robust,1,1,1,1,1,0,0,38.61666666666667,0.8485,0.685805438851373,2:30|2:90|3:30|1:7
+Payment audit / standard,0.65,PCMF robust,0,1,0,,,,,,,,
+Payment audit / standard,0.7,PCMF robust,0,1,0,,,,,,,,
+Payment audit / standard,0.8,PCMF robust,1,1,1,1,1,1,0,104.23333333333333,0.834,0.7895118890812741,3:365|2:30|0:0|0:0
+Payment audit / standard,0.9,PCMF robust,1,1,1,1,1,0,0,48.95,0.776,0.6969017449315014,2:365|2:30|2:30|0:0
+Payment audit / standard,1.0,PCMF robust,1,1,1,1,1,0,0,38.004999999999995,0.7314285714285713,0.6235606760108225,2:365|2:7|0:0|0:0
+Payment audit / restricted,0.65,PCMF robust,0,1,0,,,,,,,,
+Payment audit / restricted,0.7,PCMF robust,0,1,0,,,,,,,,
+Payment audit / restricted,0.8,PCMF robust,1,1,1,1,1,1,0,104.23333333333333,0.834,0.7895118890812741,3:365|2:30|0:0|0:0
+Payment audit / restricted,0.9,PCMF robust,1,1,1,1,1,0,0,48.95,0.776,0.6969017449315014,2:365|2:30|2:30|0:0
+Payment audit / restricted,1.0,PCMF robust,1,1,1,1,1,0,0,38.004999999999995,0.7314285714285713,0.6235606760108225,2:365|2:7|0:0|0:0
+Payment audit / high demand,0.65,PCMF robust,0,1,0,,,,,,,,
+Payment audit / high demand,0.7,PCMF robust,0,1,0,,,,,,,,
+Payment audit / high demand,0.8,PCMF robust,0,1,0,,,,,,,,
+Payment audit / high demand,0.9,PCMF robust,1,1,1,1,1,0,0,101.03333333333333,0.8385714285714285,0.7730636010167715,3:365|1:30|2:7|0:0
+Payment audit / high demand,1.0,PCMF robust,1,1,1,1,1,0,0,48.95,0.776,0.6969017449315014,2:365|2:30|2:30|0:0
+Remote access / standard,0.65,PCMF robust,1,1,1,1,1,1,1,28.013333333333335,0.98625,0.8896129776282392,3:30|3:7|3:30|0:0
+Remote access / standard,0.7,PCMF robust,1,1,1,1,1,1,0,15.746666666666668,0.98625,0.8160528410298485,3:30|3:7|3:7|0:0
+Remote access / standard,0.8,PCMF robust,1,1,1,1,1,1,0,10.571666666666667,0.9249999999999999,0.7422457350267953,2:30|3:7|3:7|0:0
+Remote access / standard,0.9,PCMF robust,1,1,1,1,1,0,0,5.905000000000001,0.789,0.6528422728238789,2:30|2:7|2:7|0:0
+Remote access / standard,1.0,PCMF robust,1,1,1,1,1,0,0,4.505000000000001,0.663,0.5761063311510759,2:30|2:7|0:0|0:0
+Remote access / restricted,0.65,PCMF robust,0,1,0,,,,,,,,
+Remote access / restricted,0.7,PCMF robust,1,1,1,1,1,1,0,18.633333333333333,0.93875,0.83763569300117,3:30|2:30|3:7|0:0
+Remote access / restricted,0.8,PCMF robust,1,1,1,1,1,1,0,11.010000000000002,0.86375,0.7373375992742153,3:30|2:7|2:7|0:0
+Remote access / restricted,0.9,PCMF robust,1,1,1,1,1,0,0,5.905000000000001,0.789,0.6528422728238789,2:30|2:7|2:7|0:0
+Remote access / restricted,1.0,PCMF robust,1,1,1,1,1,0,0,4.505000000000001,0.663,0.5761063311510759,2:30|2:7|0:0|0:0
+Remote access / high demand,0.65,PCMF robust,0,1,0,,,,,,,,
+Remote access / high demand,0.7,PCMF robust,0,1,0,,,,,,,,
+Remote access / high demand,0.8,PCMF robust,1,1,1,1,1,1,0,41.45,0.9249999999999999,0.8300260748105421,2:90|3:30|3:30|0:0
+Remote access / high demand,0.9,PCMF robust,1,1,1,1,1,0,0,20.3,0.81125,0.7227546079202158,3:30|1:90|2:30|0:0
+Remote access / high demand,1.0,PCMF robust,1,1,1,1,1,0,0,15.033333333333335,0.8035000000000001,0.6425341988819168,2:90|1:30|3:7|0:0
+Cloud control abuse / standard,0.65,PCMF robust,0,1,0,,,,,,,,
+Cloud control abuse / standard,0.7,PCMF robust,1,1,1,1,1,1,0,42.6,0.9322222222222223,0.8683628936248184,3:90|3:30|2:7|0:0
+Cloud control abuse / standard,0.8,PCMF robust,1,1,1,1,1,1,0,22.883333333333333,0.8655555555555556,0.7511437466192481,1:90|3:30|3:7|0:0
+Cloud control abuse / standard,0.9,PCMF robust,1,1,1,1,1,0,0,12.838333333333335,0.8522222222222222,0.6757467926669449,2:90|3:7|0:0|0:0
+Cloud control abuse / standard,1.0,PCMF robust,1,1,1,1,1,0,0,9.15,0.6617777777777778,0.6067275273394465,1:90|2:30|0:0|0:0
+Cloud control abuse / restricted,0.65,PCMF robust,0,1,0,,,,,,,,
+Cloud control abuse / restricted,0.7,PCMF robust,0,1,0,,,,,,,,
+Cloud control abuse / restricted,0.8,PCMF robust,1,1,1,1,1,1,0,28.299999999999997,0.8544444444444445,0.7945595298300833,3:30|2:90|2:7|0:0
+Cloud control abuse / restricted,0.9,PCMF robust,1,1,1,1,1,0,0,14.3,0.737111111111111,0.6804323993074959,3:30|1:90|0:0|0:0
+Cloud control abuse / restricted,1.0,PCMF robust,1,1,1,1,1,0,0,9.15,0.6617777777777778,0.6067275273394465,1:90|2:30|0:0|0:0
+Cloud control abuse / high demand,0.65,PCMF robust,0,1,0,,,,,,,,
+Cloud control abuse / high demand,0.7,PCMF robust,0,1,0,,,,,,,,
+Cloud control abuse / high demand,0.8,PCMF robust,1,1,1,1,1,1,0,73.2,0.9655555555555556,0.8392977783337647,3:30|3:90|3:30|0:0
+Cloud control abuse / high demand,0.9,PCMF robust,1,1,1,1,1,0,0,41.2,0.9055555555555554,0.7652726010240405,3:90|3:30|0:0|0:0
+Cloud control abuse / high demand,1.0,PCMF robust,1,1,1,1,1,0,0,25.45,0.8522222222222222,0.6990586606235578,2:90|3:30|0:0|0:0
+Communications conflict / standard,0.65,PCMF robust,0,1,0,,,,,,,,
+Communications conflict / standard,0.7,PCMF robust,0,1,0,,,,,,,,
+Communications conflict / standard,0.8,PCMF robust,1,1,1,1,1,1,0,41.0,1.0,0.9588344383333466,1:30|0:0|0:0|3:30
+Communications conflict / standard,0.9,PCMF robust,1,1,1,1,1,1,0,41.0,1.0,0.9588344383333466,1:30|0:0|0:0|3:30
+Communications conflict / standard,1.0,PCMF robust,1,1,1,1,1,0,0,16.0,0.8,0.7670675506666773,1:30|0:0|0:0|2:30
+Communications conflict / restricted,0.65,PCMF robust,0,0,0,,,,,,,,
+Communications conflict / restricted,0.7,PCMF robust,0,0,0,,,,,,,,
+Communications conflict / restricted,0.8,PCMF robust,0,0,0,,,,,,,,
+Communications conflict / restricted,0.9,PCMF robust,0,0,0,,,,,,,,
+Communications conflict / restricted,1.0,PCMF robust,0,0,0,,,,,,,,
+Communications conflict / high demand,0.65,PCMF robust,0,1,0,,,,,,,,
+Communications conflict / high demand,0.7,PCMF robust,0,1,0,,,,,,,,
+Communications conflict / high demand,0.8,PCMF robust,0,1,0,,,,,,,,
+Communications conflict / high demand,0.9,PCMF robust,1,1,1,1,1,0,0,121.0,1.0,0.9914520718276283,1:30|0:0|0:0|3:90
+Communications conflict / high demand,1.0,PCMF robust,1,1,1,1,1,0,0,41.0,1.0,0.8099540980070954,1:30|0:0|0:0|3:30

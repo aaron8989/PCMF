@@ -1,0 +1,52 @@
+Independent arithmetic cross-check of saved outputs (separate calculations; not independent solver implementation or scientific validation).
+
+PASS — all 14 tables equal original
+PASS — six embedded image files unchanged
+PASS — event_validation/benchmark_results.csv val recall
+PASS — event_validation/benchmark_results.csv val FPR
+PASS — event_validation/benchmark_results.csv test recall
+PASS — event_validation/benchmark_results.csv test FPR
+PASS — labeled_validation/labeled_results.csv val recall
+PASS — labeled_validation/labeled_results.csv val FPR
+PASS — labeled_validation/labeled_results.csv val precision
+PASS — labeled_validation/labeled_results.csv val F1
+PASS — labeled_validation/labeled_results.csv val acceptance flag
+PASS — labeled_validation/labeled_results.csv test recall
+PASS — labeled_validation/labeled_results.csv test FPR
+PASS — labeled_validation/labeled_results.csv test precision
+PASS — labeled_validation/labeled_results.csv test F1
+PASS — labeled_validation/labeled_results.csv test acceptance flag
+PASS — synthetic PCMF robust counts
+PASS — synthetic PCMF robust mean
+PASS — synthetic PCMF nominal counts
+PASS — synthetic PCMF nominal mean
+PASS — synthetic security-first counts
+PASS — synthetic security-first mean
+PASS — synthetic soft tradeoff counts
+PASS — synthetic soft tradeoff mean
+PASS — synthetic fixed baseline counts
+PASS — synthetic fixed baseline mean
+PASS — comparator Budget Gamma=0 counts
+PASS — comparator Budget Gamma=0 mean
+PASS — comparator Budget Gamma=2 counts
+PASS — comparator Budget Gamma=2 mean
+PASS — comparator Budget Gamma=4 counts
+PASS — comparator Budget Gamma=4 mean
+PASS — comparator Budget Gamma=8 counts
+PASS — comparator Budget Gamma=8 mean
+PASS — comparator Greedy box cover counts
+PASS — comparator Greedy box cover mean
+PASS — ATT&CK Full authorized counts
+PASS — ATT&CK Full authorized matched mean
+PASS — ATT&CK Minimum listed-source set counts
+PASS — ATT&CK Minimum listed-source set matched mean
+PASS — ATT&CK PCMF v2 nominal counts
+PASS — ATT&CK PCMF v2 nominal matched mean
+PASS — ATT&CK PCMF v2 robust counts
+PASS — ATT&CK PCMF v2 robust matched mean
+PASS — ATT&CK PCMF conjunctive robust counts
+PASS — ATT&CK PCMF conjunctive robust matched mean
+PASS — OTRF question counts
+PASS — OTRF volume reduction
+PASS — reference first-citation sequence and complete coverage
+PASS — reference list sequence

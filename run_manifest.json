@@ -1,0 +1,15 @@
+{
+  "seed": 20261209,
+  "trials_per_case": 120,
+  "profiles": 28561,
+  "numpy": "2.3.5",
+  "python": "3.13.5",
+  "sha256": {
+    "trials.csv": "beef9ee560351f0ec5e36703aa9d84c609d6efb9d1aea15a5c09101b4f09f532",
+    "summary.csv": "1cff55f0735337fbc259895ffcf54bc7b848c08c6717403af27e42d14208a2c7",
+    "anchors.csv": "e65aca05ac26e162bf78c900217aa20dd54901bc8bc49f924a63446858609c78",
+    "sensitivity.csv": "ab4776095e5644b6fde6c891a00ce6acec1a0b3b492f7cd5116b30841c77926a",
+    "lifecycle.csv": "38366f94269c40c468d2d92c76ffc5309c50bef8506cc9ad6baf888683de4bc4"
+  },
+  "checks": "PASS"
+}

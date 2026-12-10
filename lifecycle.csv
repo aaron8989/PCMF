@@ -1,0 +1,409 @@
+case,day,phase,returned,profile,new_collection_points,active_inventory_points
+Identity compromise / standard,0,routine,1,1:30|2:7|0:0|0:0,7.0,7.0
+Identity compromise / standard,1,routine,1,1:30|2:7|0:0|0:0,7.0,14.0
+Identity compromise / standard,2,routine,1,1:30|2:7|0:0|0:0,7.0,21.0
+Identity compromise / standard,3,routine,1,1:30|2:7|0:0|0:0,7.0,28.0
+Identity compromise / standard,4,routine,1,1:30|2:7|0:0|0:0,7.0,35.0
+Identity compromise / standard,5,routine,1,1:30|2:7|0:0|0:0,7.0,42.0
+Identity compromise / standard,6,routine,1,1:30|2:7|0:0|0:0,7.0,49.0
+Identity compromise / standard,7,elevated,1,3:30|1:7|1:7|0:0,12.0,55.0
+Identity compromise / standard,8,elevated,1,3:30|1:7|1:7|0:0,12.0,61.0
+Identity compromise / standard,9,elevated,1,3:30|1:7|1:7|0:0,12.0,67.0
+Identity compromise / standard,10,expired,1,1:30|2:7|0:0|0:0,7.0,68.0
+Identity compromise / standard,11,expired,1,1:30|2:7|0:0|0:0,7.0,69.0
+Identity compromise / standard,12,expired,1,1:30|2:7|0:0|0:0,7.0,70.0
+Identity compromise / standard,13,expired,1,1:30|2:7|0:0|0:0,7.0,71.0
+Identity compromise / standard,14,expired,1,1:30|2:7|0:0|0:0,7.0,74.0
+Identity compromise / standard,15,expired,1,1:30|2:7|0:0|0:0,7.0,77.0
+Identity compromise / standard,16,expired,1,1:30|2:7|0:0|0:0,7.0,80.0
+Identity compromise / restricted,0,routine,1,1:30|2:7|0:0|0:0,7.0,7.0
+Identity compromise / restricted,1,routine,1,1:30|2:7|0:0|0:0,7.0,14.0
+Identity compromise / restricted,2,routine,1,1:30|2:7|0:0|0:0,7.0,21.0
+Identity compromise / restricted,3,routine,1,1:30|2:7|0:0|0:0,7.0,28.0
+Identity compromise / restricted,4,routine,1,1:30|2:7|0:0|0:0,7.0,35.0
+Identity compromise / restricted,5,routine,1,1:30|2:7|0:0|0:0,7.0,42.0
+Identity compromise / restricted,6,routine,1,1:30|2:7|0:0|0:0,7.0,49.0
+Identity compromise / restricted,7,elevated,1,3:30|1:7|1:7|0:0,12.0,55.0
+Identity compromise / restricted,8,elevated,1,3:30|1:7|1:7|0:0,12.0,61.0
+Identity compromise / restricted,9,elevated,1,3:30|1:7|1:7|0:0,12.0,67.0
+Identity compromise / restricted,10,expired,1,1:30|2:7|0:0|0:0,7.0,68.0
+Identity compromise / restricted,11,expired,1,1:30|2:7|0:0|0:0,7.0,69.0
+Identity compromise / restricted,12,expired,1,1:30|2:7|0:0|0:0,7.0,70.0
+Identity compromise / restricted,13,expired,1,1:30|2:7|0:0|0:0,7.0,71.0
+Identity compromise / restricted,14,expired,1,1:30|2:7|0:0|0:0,7.0,74.0
+Identity compromise / restricted,15,expired,1,1:30|2:7|0:0|0:0,7.0,77.0
+Identity compromise / restricted,16,expired,1,1:30|2:7|0:0|0:0,7.0,80.0
+Identity compromise / high demand,0,routine,1,2:30|0:0|0:0|0:0,3.0,3.0
+Identity compromise / high demand,1,routine,1,2:30|0:0|0:0|0:0,3.0,6.0
+Identity compromise / high demand,2,routine,1,2:30|0:0|0:0|0:0,3.0,9.0
+Identity compromise / high demand,3,routine,1,2:30|0:0|0:0|0:0,3.0,12.0
+Identity compromise / high demand,4,routine,1,2:30|0:0|0:0|0:0,3.0,15.0
+Identity compromise / high demand,5,routine,1,2:30|0:0|0:0|0:0,3.0,18.0
+Identity compromise / high demand,6,routine,1,2:30|0:0|0:0|0:0,3.0,21.0
+Identity compromise / high demand,7,elevated,1,3:90|1:30|3:7|0:0,26.0,47.0
+Identity compromise / high demand,8,elevated,1,3:90|1:30|3:7|0:0,26.0,73.0
+Identity compromise / high demand,9,elevated,1,3:90|1:30|3:7|0:0,26.0,99.0
+Identity compromise / high demand,10,expired,1,2:30|0:0|0:0|0:0,3.0,102.0
+Identity compromise / high demand,11,expired,1,2:30|0:0|0:0|0:0,3.0,105.0
+Identity compromise / high demand,12,expired,1,2:30|0:0|0:0|0:0,3.0,108.0
+Identity compromise / high demand,13,expired,1,2:30|0:0|0:0|0:0,3.0,111.0
+Identity compromise / high demand,14,expired,1,2:30|0:0|0:0|0:0,3.0,98.0
+Identity compromise / high demand,15,expired,1,2:30|0:0|0:0|0:0,3.0,85.0
+Identity compromise / high demand,16,expired,1,2:30|0:0|0:0|0:0,3.0,72.0
+Phishing / standard,0,routine,1,1:30|2:7|0:0|1:7,12.0,12.0
+Phishing / standard,1,routine,1,1:30|2:7|0:0|1:7,12.0,24.0
+Phishing / standard,2,routine,1,1:30|2:7|0:0|1:7,12.0,36.0
+Phishing / standard,3,routine,1,1:30|2:7|0:0|1:7,12.0,48.0
+Phishing / standard,4,routine,1,1:30|2:7|0:0|1:7,12.0,60.0
+Phishing / standard,5,routine,1,1:30|2:7|0:0|1:7,12.0,72.0
+Phishing / standard,6,routine,1,1:30|2:7|0:0|1:7,12.0,84.0
+Phishing / standard,7,elevated,1,3:30|2:30|2:7|2:7,35.0,108.0
+Phishing / standard,8,elevated,1,3:30|2:30|2:7|2:7,35.0,132.0
+Phishing / standard,9,elevated,1,3:30|2:30|2:7|2:7,35.0,156.0
+Phishing / standard,10,expired,1,1:30|2:7|0:0|1:7,12.0,157.0
+Phishing / standard,11,expired,1,1:30|2:7|0:0|1:7,12.0,158.0
+Phishing / standard,12,expired,1,1:30|2:7|0:0|1:7,12.0,159.0
+Phishing / standard,13,expired,1,1:30|2:7|0:0|1:7,12.0,160.0
+Phishing / standard,14,expired,1,1:30|2:7|0:0|1:7,12.0,151.0
+Phishing / standard,15,expired,1,1:30|2:7|0:0|1:7,12.0,142.0
+Phishing / standard,16,expired,1,1:30|2:7|0:0|1:7,12.0,133.0
+Phishing / restricted,0,routine,0,,0.0,0
+Phishing / restricted,1,routine,0,,0.0,0
+Phishing / restricted,2,routine,0,,0.0,0
+Phishing / restricted,3,routine,0,,0.0,0
+Phishing / restricted,4,routine,0,,0.0,0
+Phishing / restricted,5,routine,0,,0.0,0
+Phishing / restricted,6,routine,0,,0.0,0
+Phishing / restricted,7,elevated,0,,0.0,0
+Phishing / restricted,8,elevated,0,,0.0,0
+Phishing / restricted,9,elevated,0,,0.0,0
+Phishing / restricted,10,expired,0,,0.0,0
+Phishing / restricted,11,expired,0,,0.0,0
+Phishing / restricted,12,expired,0,,0.0,0
+Phishing / restricted,13,expired,0,,0.0,0
+Phishing / restricted,14,expired,0,,0.0,0
+Phishing / restricted,15,expired,0,,0.0,0
+Phishing / restricted,16,expired,0,,0.0,0
+Phishing / high demand,0,routine,1,2:30|1:30|2:7|1:7,16.0,16.0
+Phishing / high demand,1,routine,1,2:30|1:30|2:7|1:7,16.0,32.0
+Phishing / high demand,2,routine,1,2:30|1:30|2:7|1:7,16.0,48.0
+Phishing / high demand,3,routine,1,2:30|1:30|2:7|1:7,16.0,64.0
+Phishing / high demand,4,routine,1,2:30|1:30|2:7|1:7,16.0,80.0
+Phishing / high demand,5,routine,1,2:30|1:30|2:7|1:7,16.0,96.0
+Phishing / high demand,6,routine,1,2:30|1:30|2:7|1:7,16.0,112.0
+Phishing / high demand,7,elevated,1,3:30|2:90|2:30|3:30,60.0,161.0
+Phishing / high demand,8,elevated,1,3:30|2:90|2:30|3:30,60.0,210.0
+Phishing / high demand,9,elevated,1,3:30|2:90|2:30|3:30,60.0,259.0
+Phishing / high demand,10,expired,1,2:30|1:30|2:7|1:7,16.0,264.0
+Phishing / high demand,11,expired,1,2:30|1:30|2:7|1:7,16.0,269.0
+Phishing / high demand,12,expired,1,2:30|1:30|2:7|1:7,16.0,274.0
+Phishing / high demand,13,expired,1,2:30|1:30|2:7|1:7,16.0,279.0
+Phishing / high demand,14,expired,1,2:30|1:30|2:7|1:7,16.0,295.0
+Phishing / high demand,15,expired,1,2:30|1:30|2:7|1:7,16.0,311.0
+Phishing / high demand,16,expired,1,2:30|1:30|2:7|1:7,16.0,327.0
+Ransomware / standard,0,routine,1,2:30|2:7|0:0|0:0,9.0,9.0
+Ransomware / standard,1,routine,1,2:30|2:7|0:0|0:0,9.0,18.0
+Ransomware / standard,2,routine,1,2:30|2:7|0:0|0:0,9.0,27.0
+Ransomware / standard,3,routine,1,2:30|2:7|0:0|0:0,9.0,36.0
+Ransomware / standard,4,routine,1,2:30|2:7|0:0|0:0,9.0,45.0
+Ransomware / standard,5,routine,1,2:30|2:7|0:0|0:0,9.0,54.0
+Ransomware / standard,6,routine,1,2:30|2:7|0:0|0:0,9.0,63.0
+Ransomware / standard,7,elevated,1,1:90|3:30|3:7|0:0,33.0,90.0
+Ransomware / standard,8,elevated,1,1:90|3:30|3:7|0:0,33.0,117.0
+Ransomware / standard,9,elevated,1,1:90|3:30|3:7|0:0,33.0,144.0
+Ransomware / standard,10,expired,1,2:30|2:7|0:0|0:0,9.0,147.0
+Ransomware / standard,11,expired,1,2:30|2:7|0:0|0:0,9.0,150.0
+Ransomware / standard,12,expired,1,2:30|2:7|0:0|0:0,9.0,153.0
+Ransomware / standard,13,expired,1,2:30|2:7|0:0|0:0,9.0,156.0
+Ransomware / standard,14,expired,1,2:30|2:7|0:0|0:0,9.0,149.0
+Ransomware / standard,15,expired,1,2:30|2:7|0:0|0:0,9.0,142.0
+Ransomware / standard,16,expired,1,2:30|2:7|0:0|0:0,9.0,135.0
+Ransomware / restricted,0,routine,1,2:30|2:7|0:0|0:0,9.0,9.0
+Ransomware / restricted,1,routine,1,2:30|2:7|0:0|0:0,9.0,18.0
+Ransomware / restricted,2,routine,1,2:30|2:7|0:0|0:0,9.0,27.0
+Ransomware / restricted,3,routine,1,2:30|2:7|0:0|0:0,9.0,36.0
+Ransomware / restricted,4,routine,1,2:30|2:7|0:0|0:0,9.0,45.0
+Ransomware / restricted,5,routine,1,2:30|2:7|0:0|0:0,9.0,54.0
+Ransomware / restricted,6,routine,1,2:30|2:7|0:0|0:0,9.0,63.0
+Ransomware / restricted,7,elevated,0,,0.0,57.0
+Ransomware / restricted,8,elevated,0,,0.0,51.0
+Ransomware / restricted,9,elevated,0,,0.0,45.0
+Ransomware / restricted,10,expired,1,2:30|2:7|0:0|0:0,9.0,48.0
+Ransomware / restricted,11,expired,1,2:30|2:7|0:0|0:0,9.0,51.0
+Ransomware / restricted,12,expired,1,2:30|2:7|0:0|0:0,9.0,54.0
+Ransomware / restricted,13,expired,1,2:30|2:7|0:0|0:0,9.0,57.0
+Ransomware / restricted,14,expired,1,2:30|2:7|0:0|0:0,9.0,66.0
+Ransomware / restricted,15,expired,1,2:30|2:7|0:0|0:0,9.0,75.0
+Ransomware / restricted,16,expired,1,2:30|2:7|0:0|0:0,9.0,84.0
+Ransomware / high demand,0,routine,1,1:30|2:30|0:0|0:0,7.0,7.0
+Ransomware / high demand,1,routine,1,1:30|2:30|0:0|0:0,7.0,14.0
+Ransomware / high demand,2,routine,1,1:30|2:30|0:0|0:0,7.0,21.0
+Ransomware / high demand,3,routine,1,1:30|2:30|0:0|0:0,7.0,28.0
+Ransomware / high demand,4,routine,1,1:30|2:30|0:0|0:0,7.0,35.0
+Ransomware / high demand,5,routine,1,1:30|2:30|0:0|0:0,7.0,42.0
+Ransomware / high demand,6,routine,1,1:30|2:30|0:0|0:0,7.0,49.0
+Ransomware / high demand,7,elevated,1,2:30|3:90|3:90|0:0,35.0,84.0
+Ransomware / high demand,8,elevated,1,2:30|3:90|3:90|0:0,35.0,119.0
+Ransomware / high demand,9,elevated,1,2:30|3:90|3:90|0:0,35.0,154.0
+Ransomware / high demand,10,expired,1,1:30|2:30|0:0|0:0,7.0,161.0
+Ransomware / high demand,11,expired,1,1:30|2:30|0:0|0:0,7.0,168.0
+Ransomware / high demand,12,expired,1,1:30|2:30|0:0|0:0,7.0,175.0
+Ransomware / high demand,13,expired,1,1:30|2:30|0:0|0:0,7.0,182.0
+Ransomware / high demand,14,expired,1,1:30|2:30|0:0|0:0,7.0,189.0
+Ransomware / high demand,15,expired,1,1:30|2:30|0:0|0:0,7.0,196.0
+Ransomware / high demand,16,expired,1,1:30|2:30|0:0|0:0,7.0,203.0
+Insider exfiltration / standard,0,routine,1,1:30|2:30|0:0|0:0,7.0,7.0
+Insider exfiltration / standard,1,routine,1,1:30|2:30|0:0|0:0,7.0,14.0
+Insider exfiltration / standard,2,routine,1,1:30|2:30|0:0|0:0,7.0,21.0
+Insider exfiltration / standard,3,routine,1,1:30|2:30|0:0|0:0,7.0,28.0
+Insider exfiltration / standard,4,routine,1,1:30|2:30|0:0|0:0,7.0,35.0
+Insider exfiltration / standard,5,routine,1,1:30|2:30|0:0|0:0,7.0,42.0
+Insider exfiltration / standard,6,routine,1,1:30|2:30|0:0|0:0,7.0,49.0
+Insider exfiltration / standard,7,elevated,1,2:30|2:90|3:30|1:7,30.0,79.0
+Insider exfiltration / standard,8,elevated,1,2:30|2:90|3:30|1:7,30.0,109.0
+Insider exfiltration / standard,9,elevated,1,2:30|2:90|3:30|1:7,30.0,139.0
+Insider exfiltration / standard,10,expired,1,1:30|2:30|0:0|0:0,7.0,146.0
+Insider exfiltration / standard,11,expired,1,1:30|2:30|0:0|0:0,7.0,153.0
+Insider exfiltration / standard,12,expired,1,1:30|2:30|0:0|0:0,7.0,160.0
+Insider exfiltration / standard,13,expired,1,1:30|2:30|0:0|0:0,7.0,167.0
+Insider exfiltration / standard,14,expired,1,1:30|2:30|0:0|0:0,7.0,169.0
+Insider exfiltration / standard,15,expired,1,1:30|2:30|0:0|0:0,7.0,171.0
+Insider exfiltration / standard,16,expired,1,1:30|2:30|0:0|0:0,7.0,173.0
+Insider exfiltration / restricted,0,routine,1,1:30|2:30|0:0|0:0,7.0,7.0
+Insider exfiltration / restricted,1,routine,1,1:30|2:30|0:0|0:0,7.0,14.0
+Insider exfiltration / restricted,2,routine,1,1:30|2:30|0:0|0:0,7.0,21.0
+Insider exfiltration / restricted,3,routine,1,1:30|2:30|0:0|0:0,7.0,28.0
+Insider exfiltration / restricted,4,routine,1,1:30|2:30|0:0|0:0,7.0,35.0
+Insider exfiltration / restricted,5,routine,1,1:30|2:30|0:0|0:0,7.0,42.0
+Insider exfiltration / restricted,6,routine,1,1:30|2:30|0:0|0:0,7.0,49.0
+Insider exfiltration / restricted,7,elevated,0,,0.0,49.0
+Insider exfiltration / restricted,8,elevated,0,,0.0,49.0
+Insider exfiltration / restricted,9,elevated,0,,0.0,49.0
+Insider exfiltration / restricted,10,expired,1,1:30|2:30|0:0|0:0,7.0,56.0
+Insider exfiltration / restricted,11,expired,1,1:30|2:30|0:0|0:0,7.0,63.0
+Insider exfiltration / restricted,12,expired,1,1:30|2:30|0:0|0:0,7.0,70.0
+Insider exfiltration / restricted,13,expired,1,1:30|2:30|0:0|0:0,7.0,77.0
+Insider exfiltration / restricted,14,expired,1,1:30|2:30|0:0|0:0,7.0,84.0
+Insider exfiltration / restricted,15,expired,1,1:30|2:30|0:0|0:0,7.0,91.0
+Insider exfiltration / restricted,16,expired,1,1:30|2:30|0:0|0:0,7.0,98.0
+Insider exfiltration / high demand,0,routine,1,1:30|2:30|2:7|1:7,18.0,18.0
+Insider exfiltration / high demand,1,routine,1,1:30|2:30|2:7|1:7,18.0,36.0
+Insider exfiltration / high demand,2,routine,1,1:30|2:30|2:7|1:7,18.0,54.0
+Insider exfiltration / high demand,3,routine,1,1:30|2:30|2:7|1:7,18.0,72.0
+Insider exfiltration / high demand,4,routine,1,1:30|2:30|2:7|1:7,18.0,90.0
+Insider exfiltration / high demand,5,routine,1,1:30|2:30|2:7|1:7,18.0,108.0
+Insider exfiltration / high demand,6,routine,1,1:30|2:30|2:7|1:7,18.0,126.0
+Insider exfiltration / high demand,7,elevated,1,2:30|3:90|3:90|3:30,75.0,190.0
+Insider exfiltration / high demand,8,elevated,1,2:30|3:90|3:90|3:30,75.0,254.0
+Insider exfiltration / high demand,9,elevated,1,2:30|3:90|3:90|3:30,75.0,318.0
+Insider exfiltration / high demand,10,expired,1,1:30|2:30|2:7|1:7,18.0,325.0
+Insider exfiltration / high demand,11,expired,1,1:30|2:30|2:7|1:7,18.0,332.0
+Insider exfiltration / high demand,12,expired,1,1:30|2:30|2:7|1:7,18.0,339.0
+Insider exfiltration / high demand,13,expired,1,1:30|2:30|2:7|1:7,18.0,346.0
+Insider exfiltration / high demand,14,expired,1,1:30|2:30|2:7|1:7,18.0,364.0
+Insider exfiltration / high demand,15,expired,1,1:30|2:30|2:7|1:7,18.0,382.0
+Insider exfiltration / high demand,16,expired,1,1:30|2:30|2:7|1:7,18.0,400.0
+Payment audit / standard,0,routine,1,2:365|0:0|0:0|0:0,3.0,3.0
+Payment audit / standard,1,routine,1,2:365|0:0|0:0|0:0,3.0,6.0
+Payment audit / standard,2,routine,1,2:365|0:0|0:0|0:0,3.0,9.0
+Payment audit / standard,3,routine,1,2:365|0:0|0:0|0:0,3.0,12.0
+Payment audit / standard,4,routine,1,2:365|0:0|0:0|0:0,3.0,15.0
+Payment audit / standard,5,routine,1,2:365|0:0|0:0|0:0,3.0,18.0
+Payment audit / standard,6,routine,1,2:365|0:0|0:0|0:0,3.0,21.0
+Payment audit / standard,7,elevated,1,3:365|2:30|0:0|0:0,14.0,35.0
+Payment audit / standard,8,elevated,1,3:365|2:30|0:0|0:0,14.0,49.0
+Payment audit / standard,9,elevated,1,3:365|2:30|0:0|0:0,14.0,63.0
+Payment audit / standard,10,expired,1,2:365|0:0|0:0|0:0,3.0,66.0
+Payment audit / standard,11,expired,1,2:365|0:0|0:0|0:0,3.0,69.0
+Payment audit / standard,12,expired,1,2:365|0:0|0:0|0:0,3.0,72.0
+Payment audit / standard,13,expired,1,2:365|0:0|0:0|0:0,3.0,75.0
+Payment audit / standard,14,expired,1,2:365|0:0|0:0|0:0,3.0,78.0
+Payment audit / standard,15,expired,1,2:365|0:0|0:0|0:0,3.0,81.0
+Payment audit / standard,16,expired,1,2:365|0:0|0:0|0:0,3.0,84.0
+Payment audit / restricted,0,routine,1,2:365|0:0|0:0|0:0,3.0,3.0
+Payment audit / restricted,1,routine,1,2:365|0:0|0:0|0:0,3.0,6.0
+Payment audit / restricted,2,routine,1,2:365|0:0|0:0|0:0,3.0,9.0
+Payment audit / restricted,3,routine,1,2:365|0:0|0:0|0:0,3.0,12.0
+Payment audit / restricted,4,routine,1,2:365|0:0|0:0|0:0,3.0,15.0
+Payment audit / restricted,5,routine,1,2:365|0:0|0:0|0:0,3.0,18.0
+Payment audit / restricted,6,routine,1,2:365|0:0|0:0|0:0,3.0,21.0
+Payment audit / restricted,7,elevated,1,3:365|2:30|0:0|0:0,14.0,35.0
+Payment audit / restricted,8,elevated,1,3:365|2:30|0:0|0:0,14.0,49.0
+Payment audit / restricted,9,elevated,1,3:365|2:30|0:0|0:0,14.0,63.0
+Payment audit / restricted,10,expired,1,2:365|0:0|0:0|0:0,3.0,66.0
+Payment audit / restricted,11,expired,1,2:365|0:0|0:0|0:0,3.0,69.0
+Payment audit / restricted,12,expired,1,2:365|0:0|0:0|0:0,3.0,72.0
+Payment audit / restricted,13,expired,1,2:365|0:0|0:0|0:0,3.0,75.0
+Payment audit / restricted,14,expired,1,2:365|0:0|0:0|0:0,3.0,78.0
+Payment audit / restricted,15,expired,1,2:365|0:0|0:0|0:0,3.0,81.0
+Payment audit / restricted,16,expired,1,2:365|0:0|0:0|0:0,3.0,84.0
+Payment audit / high demand,0,routine,1,2:365|0:0|0:0|0:0,3.0,3.0
+Payment audit / high demand,1,routine,1,2:365|0:0|0:0|0:0,3.0,6.0
+Payment audit / high demand,2,routine,1,2:365|0:0|0:0|0:0,3.0,9.0
+Payment audit / high demand,3,routine,1,2:365|0:0|0:0|0:0,3.0,12.0
+Payment audit / high demand,4,routine,1,2:365|0:0|0:0|0:0,3.0,15.0
+Payment audit / high demand,5,routine,1,2:365|0:0|0:0|0:0,3.0,18.0
+Payment audit / high demand,6,routine,1,2:365|0:0|0:0|0:0,3.0,21.0
+Payment audit / high demand,7,elevated,0,,0.0,21.0
+Payment audit / high demand,8,elevated,0,,0.0,21.0
+Payment audit / high demand,9,elevated,0,,0.0,21.0
+Payment audit / high demand,10,expired,1,2:365|0:0|0:0|0:0,3.0,24.0
+Payment audit / high demand,11,expired,1,2:365|0:0|0:0|0:0,3.0,27.0
+Payment audit / high demand,12,expired,1,2:365|0:0|0:0|0:0,3.0,30.0
+Payment audit / high demand,13,expired,1,2:365|0:0|0:0|0:0,3.0,33.0
+Payment audit / high demand,14,expired,1,2:365|0:0|0:0|0:0,3.0,36.0
+Payment audit / high demand,15,expired,1,2:365|0:0|0:0|0:0,3.0,39.0
+Payment audit / high demand,16,expired,1,2:365|0:0|0:0|0:0,3.0,42.0
+Remote access / standard,0,routine,1,1:30|2:7|0:0|0:0,7.0,7.0
+Remote access / standard,1,routine,1,1:30|2:7|0:0|0:0,7.0,14.0
+Remote access / standard,2,routine,1,1:30|2:7|0:0|0:0,7.0,21.0
+Remote access / standard,3,routine,1,1:30|2:7|0:0|0:0,7.0,28.0
+Remote access / standard,4,routine,1,1:30|2:7|0:0|0:0,7.0,35.0
+Remote access / standard,5,routine,1,1:30|2:7|0:0|0:0,7.0,42.0
+Remote access / standard,6,routine,1,1:30|2:7|0:0|0:0,7.0,49.0
+Remote access / standard,7,elevated,1,2:30|3:7|3:7|0:0,35.0,78.0
+Remote access / standard,8,elevated,1,2:30|3:7|3:7|0:0,35.0,107.0
+Remote access / standard,9,elevated,1,2:30|3:7|3:7|0:0,35.0,136.0
+Remote access / standard,10,expired,1,1:30|2:7|0:0|0:0,7.0,137.0
+Remote access / standard,11,expired,1,1:30|2:7|0:0|0:0,7.0,138.0
+Remote access / standard,12,expired,1,1:30|2:7|0:0|0:0,7.0,139.0
+Remote access / standard,13,expired,1,1:30|2:7|0:0|0:0,7.0,140.0
+Remote access / standard,14,expired,1,1:30|2:7|0:0|0:0,7.0,115.0
+Remote access / standard,15,expired,1,1:30|2:7|0:0|0:0,7.0,90.0
+Remote access / standard,16,expired,1,1:30|2:7|0:0|0:0,7.0,65.0
+Remote access / restricted,0,routine,1,1:30|2:7|0:0|0:0,7.0,7.0
+Remote access / restricted,1,routine,1,1:30|2:7|0:0|0:0,7.0,14.0
+Remote access / restricted,2,routine,1,1:30|2:7|0:0|0:0,7.0,21.0
+Remote access / restricted,3,routine,1,1:30|2:7|0:0|0:0,7.0,28.0
+Remote access / restricted,4,routine,1,1:30|2:7|0:0|0:0,7.0,35.0
+Remote access / restricted,5,routine,1,1:30|2:7|0:0|0:0,7.0,42.0
+Remote access / restricted,6,routine,1,1:30|2:7|0:0|0:0,7.0,49.0
+Remote access / restricted,7,elevated,1,3:30|2:7|2:7|0:0,20.0,63.0
+Remote access / restricted,8,elevated,1,3:30|2:7|2:7|0:0,20.0,77.0
+Remote access / restricted,9,elevated,1,3:30|2:7|2:7|0:0,20.0,91.0
+Remote access / restricted,10,expired,1,1:30|2:7|0:0|0:0,7.0,92.0
+Remote access / restricted,11,expired,1,1:30|2:7|0:0|0:0,7.0,93.0
+Remote access / restricted,12,expired,1,1:30|2:7|0:0|0:0,7.0,94.0
+Remote access / restricted,13,expired,1,1:30|2:7|0:0|0:0,7.0,95.0
+Remote access / restricted,14,expired,1,1:30|2:7|0:0|0:0,7.0,90.0
+Remote access / restricted,15,expired,1,1:30|2:7|0:0|0:0,7.0,85.0
+Remote access / restricted,16,expired,1,1:30|2:7|0:0|0:0,7.0,80.0
+Remote access / high demand,0,routine,1,2:30|1:7|1:7|0:0,7.0,7.0
+Remote access / high demand,1,routine,1,2:30|1:7|1:7|0:0,7.0,14.0
+Remote access / high demand,2,routine,1,2:30|1:7|1:7|0:0,7.0,21.0
+Remote access / high demand,3,routine,1,2:30|1:7|1:7|0:0,7.0,28.0
+Remote access / high demand,4,routine,1,2:30|1:7|1:7|0:0,7.0,35.0
+Remote access / high demand,5,routine,1,2:30|1:7|1:7|0:0,7.0,42.0
+Remote access / high demand,6,routine,1,2:30|1:7|1:7|0:0,7.0,49.0
+Remote access / high demand,7,elevated,1,2:90|3:30|3:30|0:0,35.0,80.0
+Remote access / high demand,8,elevated,1,2:90|3:30|3:30|0:0,35.0,111.0
+Remote access / high demand,9,elevated,1,2:90|3:30|3:30|0:0,35.0,142.0
+Remote access / high demand,10,expired,1,2:30|1:7|1:7|0:0,7.0,145.0
+Remote access / high demand,11,expired,1,2:30|1:7|1:7|0:0,7.0,148.0
+Remote access / high demand,12,expired,1,2:30|1:7|1:7|0:0,7.0,151.0
+Remote access / high demand,13,expired,1,2:30|1:7|1:7|0:0,7.0,154.0
+Remote access / high demand,14,expired,1,2:30|1:7|1:7|0:0,7.0,161.0
+Remote access / high demand,15,expired,1,2:30|1:7|1:7|0:0,7.0,168.0
+Remote access / high demand,16,expired,1,2:30|1:7|1:7|0:0,7.0,175.0
+Cloud control abuse / standard,0,routine,1,2:30|0:0|1:7|0:0,5.0,5.0
+Cloud control abuse / standard,1,routine,1,2:30|0:0|1:7|0:0,5.0,10.0
+Cloud control abuse / standard,2,routine,1,2:30|0:0|1:7|0:0,5.0,15.0
+Cloud control abuse / standard,3,routine,1,2:30|0:0|1:7|0:0,5.0,20.0
+Cloud control abuse / standard,4,routine,1,2:30|0:0|1:7|0:0,5.0,25.0
+Cloud control abuse / standard,5,routine,1,2:30|0:0|1:7|0:0,5.0,30.0
+Cloud control abuse / standard,6,routine,1,2:30|0:0|1:7|0:0,5.0,35.0
+Cloud control abuse / standard,7,elevated,1,1:90|3:30|3:7|0:0,33.0,66.0
+Cloud control abuse / standard,8,elevated,1,1:90|3:30|3:7|0:0,33.0,97.0
+Cloud control abuse / standard,9,elevated,1,1:90|3:30|3:7|0:0,33.0,128.0
+Cloud control abuse / standard,10,expired,1,2:30|0:0|1:7|0:0,5.0,131.0
+Cloud control abuse / standard,11,expired,1,2:30|0:0|1:7|0:0,5.0,134.0
+Cloud control abuse / standard,12,expired,1,2:30|0:0|1:7|0:0,5.0,137.0
+Cloud control abuse / standard,13,expired,1,2:30|0:0|1:7|0:0,5.0,140.0
+Cloud control abuse / standard,14,expired,1,2:30|0:0|1:7|0:0,5.0,129.0
+Cloud control abuse / standard,15,expired,1,2:30|0:0|1:7|0:0,5.0,118.0
+Cloud control abuse / standard,16,expired,1,2:30|0:0|1:7|0:0,5.0,107.0
+Cloud control abuse / restricted,0,routine,1,2:30|0:0|1:7|0:0,5.0,5.0
+Cloud control abuse / restricted,1,routine,1,2:30|0:0|1:7|0:0,5.0,10.0
+Cloud control abuse / restricted,2,routine,1,2:30|0:0|1:7|0:0,5.0,15.0
+Cloud control abuse / restricted,3,routine,1,2:30|0:0|1:7|0:0,5.0,20.0
+Cloud control abuse / restricted,4,routine,1,2:30|0:0|1:7|0:0,5.0,25.0
+Cloud control abuse / restricted,5,routine,1,2:30|0:0|1:7|0:0,5.0,30.0
+Cloud control abuse / restricted,6,routine,1,2:30|0:0|1:7|0:0,5.0,35.0
+Cloud control abuse / restricted,7,elevated,1,3:30|2:90|2:7|0:0,20.0,53.0
+Cloud control abuse / restricted,8,elevated,1,3:30|2:90|2:7|0:0,20.0,71.0
+Cloud control abuse / restricted,9,elevated,1,3:30|2:90|2:7|0:0,20.0,89.0
+Cloud control abuse / restricted,10,expired,1,2:30|0:0|1:7|0:0,5.0,92.0
+Cloud control abuse / restricted,11,expired,1,2:30|0:0|1:7|0:0,5.0,95.0
+Cloud control abuse / restricted,12,expired,1,2:30|0:0|1:7|0:0,5.0,98.0
+Cloud control abuse / restricted,13,expired,1,2:30|0:0|1:7|0:0,5.0,101.0
+Cloud control abuse / restricted,14,expired,1,2:30|0:0|1:7|0:0,5.0,100.0
+Cloud control abuse / restricted,15,expired,1,2:30|0:0|1:7|0:0,5.0,99.0
+Cloud control abuse / restricted,16,expired,1,2:30|0:0|1:7|0:0,5.0,98.0
+Cloud control abuse / high demand,0,routine,1,1:90|2:7|2:7|0:0,13.0,13.0
+Cloud control abuse / high demand,1,routine,1,1:90|2:7|2:7|0:0,13.0,26.0
+Cloud control abuse / high demand,2,routine,1,1:90|2:7|2:7|0:0,13.0,39.0
+Cloud control abuse / high demand,3,routine,1,1:90|2:7|2:7|0:0,13.0,52.0
+Cloud control abuse / high demand,4,routine,1,1:90|2:7|2:7|0:0,13.0,65.0
+Cloud control abuse / high demand,5,routine,1,1:90|2:7|2:7|0:0,13.0,78.0
+Cloud control abuse / high demand,6,routine,1,1:90|2:7|2:7|0:0,13.0,91.0
+Cloud control abuse / high demand,7,elevated,1,3:30|3:90|3:30|0:0,40.0,119.0
+Cloud control abuse / high demand,8,elevated,1,3:30|3:90|3:30|0:0,40.0,147.0
+Cloud control abuse / high demand,9,elevated,1,3:30|3:90|3:30|0:0,40.0,175.0
+Cloud control abuse / high demand,10,expired,1,1:90|2:7|2:7|0:0,13.0,176.0
+Cloud control abuse / high demand,11,expired,1,1:90|2:7|2:7|0:0,13.0,177.0
+Cloud control abuse / high demand,12,expired,1,1:90|2:7|2:7|0:0,13.0,178.0
+Cloud control abuse / high demand,13,expired,1,1:90|2:7|2:7|0:0,13.0,179.0
+Cloud control abuse / high demand,14,expired,1,1:90|2:7|2:7|0:0,13.0,192.0
+Cloud control abuse / high demand,15,expired,1,1:90|2:7|2:7|0:0,13.0,205.0
+Cloud control abuse / high demand,16,expired,1,1:90|2:7|2:7|0:0,13.0,218.0
+Communications conflict / standard,0,routine,0,,0.0,0
+Communications conflict / standard,1,routine,0,,0.0,0
+Communications conflict / standard,2,routine,0,,0.0,0
+Communications conflict / standard,3,routine,0,,0.0,0
+Communications conflict / standard,4,routine,0,,0.0,0
+Communications conflict / standard,5,routine,0,,0.0,0
+Communications conflict / standard,6,routine,0,,0.0,0
+Communications conflict / standard,7,elevated,1,1:30|0:0|0:0|3:30,41.0,41.0
+Communications conflict / standard,8,elevated,1,1:30|0:0|0:0|3:30,41.0,82.0
+Communications conflict / standard,9,elevated,1,1:30|0:0|0:0|3:30,41.0,123.0
+Communications conflict / standard,10,expired,0,,0.0,123.0
+Communications conflict / standard,11,expired,0,,0.0,123.0
+Communications conflict / standard,12,expired,0,,0.0,123.0
+Communications conflict / standard,13,expired,0,,0.0,123.0
+Communications conflict / standard,14,expired,0,,0.0,123.0
+Communications conflict / standard,15,expired,0,,0.0,123.0
+Communications conflict / standard,16,expired,0,,0.0,123.0
+Communications conflict / restricted,0,routine,0,,0.0,0
+Communications conflict / restricted,1,routine,0,,0.0,0
+Communications conflict / restricted,2,routine,0,,0.0,0
+Communications conflict / restricted,3,routine,0,,0.0,0
+Communications conflict / restricted,4,routine,0,,0.0,0
+Communications conflict / restricted,5,routine,0,,0.0,0
+Communications conflict / restricted,6,routine,0,,0.0,0
+Communications conflict / restricted,7,elevated,0,,0.0,0
+Communications conflict / restricted,8,elevated,0,,0.0,0
+Communications conflict / restricted,9,elevated,0,,0.0,0
+Communications conflict / restricted,10,expired,0,,0.0,0
+Communications conflict / restricted,11,expired,0,,0.0,0
+Communications conflict / restricted,12,expired,0,,0.0,0
+Communications conflict / restricted,13,expired,0,,0.0,0
+Communications conflict / restricted,14,expired,0,,0.0,0
+Communications conflict / restricted,15,expired,0,,0.0,0
+Communications conflict / restricted,16,expired,0,,0.0,0
+Communications conflict / high demand,0,routine,0,,0.0,0
+Communications conflict / high demand,1,routine,0,,0.0,0
+Communications conflict / high demand,2,routine,0,,0.0,0
+Communications conflict / high demand,3,routine,0,,0.0,0
+Communications conflict / high demand,4,routine,0,,0.0,0
+Communications conflict / high demand,5,routine,0,,0.0,0
+Communications conflict / high demand,6,routine,0,,0.0,0
+Communications conflict / high demand,7,elevated,0,,0.0,0
+Communications conflict / high demand,8,elevated,0,,0.0,0
+Communications conflict / high demand,9,elevated,0,,0.0,0
+Communications conflict / high demand,10,expired,0,,0.0,0
+Communications conflict / high demand,11,expired,0,,0.0,0
+Communications conflict / high demand,12,expired,0,,0.0,0
+Communications conflict / high demand,13,expired,0,,0.0,0
+Communications conflict / high demand,14,expired,0,,0.0,0
+Communications conflict / high demand,15,expired,0,,0.0,0
+Communications conflict / high demand,16,expired,0,,0.0,0

@@ -1,0 +1,29 @@
+{
+  "train_sha256": "0b732256db3e34094774988f8f902966db7fde73d4984c002d6726d201f2523c",
+  "test_sha256": "a5c2c0df447353a2d28000d3fd834678b59f6f3bc2a8b4ccf8a1787161eb9f17",
+  "validation_tpr_floor": 0.85,
+  "validation_fpr_ceiling": 0.1,
+  "selected": {
+    "profile": "basic",
+    "fields": 8,
+    "val_tpr": 0.9342338654659571,
+    "val_fpr": 0.07210738892848657,
+    "val_tn": 15622,
+    "val_fp": 1214,
+    "val_fn": 964,
+    "val_tp": 13694,
+    "test_tpr": 0.6442764747136289,
+    "test_fpr": 0.021830913397178457,
+    "test_tn": 9499,
+    "test_fp": 212,
+    "test_fn": 4565,
+    "test_tp": 8268,
+    "selected": true
+  },
+  "train_rows": 125973,
+  "test_rows": 22544,
+  "fit_rows": 94479,
+  "validation_rows": 31494,
+  "service_excluded": true,
+  "notice": "Derived test copy, anomalous service Attack4 excluded from both partitions. Network-feature subproblem only; no privacy outcome, retention or multi-stream validation."
+}

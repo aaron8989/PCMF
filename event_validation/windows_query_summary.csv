@@ -1,0 +1,8 @@
+question,required_fields,captures,captures_with_source,source_events,answerable_full,answerable_metadata,answerable_question_projection,answerable_restricted_projection,captures_answerable_full,captures_answerable_metadata,captures_answerable_question_projection,captures_answerable_restricted_projection
+process_creation,Image;CommandLine,111,95,1439,1439,0,1439,0,95,0,95,0
+network_connection,Image;DestinationIp;DestinationPort,111,86,3832,3832,0,3832,3832,86,0,86,86
+process_access,SourceImage;TargetImage;GrantedAccess,111,104,243615,243615,0,243615,243615,104,0,104,104
+file_creation,Image;TargetFilename,111,103,6439,6439,0,6439,6439,103,0,103,103
+registry_value,Image;TargetObject;Details,111,104,62341,62338,0,62338,62338,104,0,104,104
+successful_logon,TargetUserName;LogonType,111,85,1150,1150,0,1150,1150,85,0,85,85
+script_block,ScriptBlockText,111,41,764,700,0,700,0,41,0,41,0

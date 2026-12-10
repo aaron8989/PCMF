@@ -1,0 +1,6 @@
+method,cases,returned,source_proxy_pass,box_pass,joint_pass,matched_n,matched_mean_exposure
+Full authorized,60,60,51,44,41,41,843.12033
+Minimum listed-source set,60,51,51,8,8,41,18.97561
+PCMF v2 nominal,60,59,4,0,0,41,4.29659
+PCMF v2 robust,60,44,3,44,3,41,9.14882
+PCMF conjunctive robust,60,41,41,41,41,41,30.82211

@@ -1,0 +1,32 @@
+analytic,component,source,feasible_before,returned_after_missing_source
+AN1521,DC0002,Windows Security 4625,1,0
+AN1252,DC0032,Sysmon process creation,1,0
+AN1252,DC0064,PowerShell command/script events,1,0
+AN1252,DC0034,PowerShell engine metadata,1,0
+AN1252,DC0016,Sysmon module load,1,0
+AN1113,DC0032,Windows Security 4688,1,0
+AN1113,DC0082,Sysmon connection/DNS events,1,0
+AN0543,DC0066,Windows Security AD policy changes,1,0
+AN0543,DC0029,PowerShell script execution,1,0
+AN0544,DC0038,Azure sign-in policy changes,1,0
+AN0544,DC0010,M365 unified account changes,1,0
+AN0411,DC0032,Sysmon process creation,1,0
+AN0411,DC0039,Sysmon file creation,1,0
+AN0411,DC0040,Sysmon file deletion,1,0
+AN0130,DC0055,Windows Security file access events,1,0
+AN0130,DC0032,Sysmon process creation,1,0
+AN0130,DC0039,Sysmon file creation,1,0
+AN0130,DC0082,Sysmon connection/DNS events,1,0
+AN0802,DC0069,Azure policy audit changes,1,0
+AN0342,DC0032,Sysmon process creation,1,0
+AN0342,DC0039,Sysmon file creation,1,0
+AN0342,DC0055,Windows Security file access events,1,0
+AN0342,DC0042,Windows System drive creation,1,0
+AN0655,DC0038,M365 unified mail delivery metadata,1,0
+AN0655,DC0039,Sysmon file creation,1,0
+AN0655,DC0032,Sysmon process creation,1,0
+AN0655,DC0082,Sysmon connection/DNS events,1,0
+AN0298,DC0038,M365 unified mail delivery metadata,1,0
+AN0298,DC0032,Windows Security 4688,1,0
+AN0298,DC0082,Sysmon connection/DNS events,1,0
+AN1202,DC0038,M365 message trace authentication metadata,1,0

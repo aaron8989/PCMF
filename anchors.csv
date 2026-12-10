@@ -1,0 +1,25 @@
+case,method,returned,nominal_feasible,robust_feasible,nominal_ok,robust_ok,bounded_ok,stress_ok,exposure,detection,forensic,profile
+Identity compromise / standard,PCMF robust,1,1,1,1,1,1,0,9.003333333333334,0.8169230769230769,0.7671774371416408,3:30|1:7|1:7|0:0
+Identity compromise / restricted,PCMF robust,1,1,1,1,1,1,0,9.003333333333334,0.8169230769230769,0.7671774371416408,3:30|1:7|1:7|0:0
+Identity compromise / high demand,PCMF robust,1,1,1,1,1,1,0,30.033333333333335,0.9276923076923077,0.8391633866847346,3:90|1:30|3:7|0:0
+Phishing / standard,PCMF robust,1,1,1,1,1,1,0,19.799999999999997,0.8514285714285714,0.7337232788477137,3:30|2:30|2:7|2:7
+Phishing / restricted,PCMF robust,0,0,0,,,,,,,,
+Phishing / high demand,PCMF robust,1,1,1,1,1,1,0,72.9,0.9228571428571428,0.8245326821735226,3:30|2:90|2:30|3:30
+Ransomware / standard,PCMF robust,1,1,1,1,1,1,0,22.883333333333333,0.9477777777777778,0.7766691910901585,1:90|3:30|3:7|0:0
+Ransomware / restricted,PCMF robust,0,1,0,,,,,,,,
+Ransomware / high demand,PCMF robust,1,1,1,1,1,1,0,99.45,0.9633333333333334,0.8700158504452911,2:30|3:90|3:90|0:0
+Insider exfiltration / standard,PCMF robust,1,1,1,1,1,1,0,38.61666666666667,0.8485,0.7721854425636645,2:30|2:90|3:30|1:7
+Insider exfiltration / restricted,PCMF robust,0,1,0,,,,,,,,
+Insider exfiltration / high demand,PCMF robust,1,1,1,1,1,1,0,139.45,0.9768749999999999,0.8589512632600738,2:30|3:90|3:90|3:30
+Payment audit / standard,PCMF robust,1,1,1,1,1,1,0,104.23333333333333,0.834,0.7895118890812741,3:365|2:30|0:0|0:0
+Payment audit / restricted,PCMF robust,1,1,1,1,1,1,0,104.23333333333333,0.834,0.7895118890812741,3:365|2:30|0:0|0:0
+Payment audit / high demand,PCMF robust,0,1,0,,,,,,,,
+Remote access / standard,PCMF robust,1,1,1,1,1,1,0,10.571666666666667,0.9249999999999999,0.7422457350267953,2:30|3:7|3:7|0:0
+Remote access / restricted,PCMF robust,1,1,1,1,1,1,0,11.010000000000002,0.86375,0.7373375992742153,3:30|2:7|2:7|0:0
+Remote access / high demand,PCMF robust,1,1,1,1,1,1,0,41.45,0.9249999999999999,0.8300260748105421,2:90|3:30|3:30|0:0
+Cloud control abuse / standard,PCMF robust,1,1,1,1,1,1,0,22.883333333333333,0.8655555555555556,0.7511437466192481,1:90|3:30|3:7|0:0
+Cloud control abuse / restricted,PCMF robust,1,1,1,1,1,1,0,28.299999999999997,0.8544444444444445,0.7945595298300833,3:30|2:90|2:7|0:0
+Cloud control abuse / high demand,PCMF robust,1,1,1,1,1,1,0,73.2,0.9655555555555556,0.8392977783337647,3:30|3:90|3:30|0:0
+Communications conflict / standard,PCMF robust,1,1,1,1,1,1,0,41.0,1.0,0.9588344383333466,1:30|0:0|0:0|3:30
+Communications conflict / restricted,PCMF robust,0,0,0,,,,,,,,
+Communications conflict / high demand,PCMF robust,0,1,0,,,,,,,,

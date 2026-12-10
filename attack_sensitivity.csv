@@ -1,0 +1,721 @@
+analytic,context,d_floor,f_floor,extended_return,v2_return,v2_joint,extended_exposure
+AN1521,standard,0.55,0.4,1,1,1,3.0
+AN1521,standard,0.55,0.5,1,1,1,3.0
+AN1521,standard,0.55,0.6,1,1,1,3.0
+AN1521,standard,0.6,0.4,1,1,1,3.0
+AN1521,standard,0.6,0.5,1,1,1,3.0
+AN1521,standard,0.6,0.6,1,1,1,3.0
+AN1521,standard,0.65,0.4,1,1,1,8.0
+AN1521,standard,0.65,0.5,1,1,1,8.0
+AN1521,standard,0.65,0.6,1,1,1,8.0
+AN1521,standard,0.7,0.4,1,1,1,8.0
+AN1521,standard,0.7,0.5,1,1,1,8.0
+AN1521,standard,0.7,0.6,1,1,1,8.0
+AN1521,metadata-only,0.55,0.4,1,1,1,3.0
+AN1521,metadata-only,0.55,0.5,1,1,1,3.0
+AN1521,metadata-only,0.55,0.6,1,1,1,3.0
+AN1521,metadata-only,0.6,0.4,1,1,1,3.0
+AN1521,metadata-only,0.6,0.5,1,1,1,3.0
+AN1521,metadata-only,0.6,0.6,1,1,1,3.0
+AN1521,metadata-only,0.65,0.4,0,0,0,
+AN1521,metadata-only,0.65,0.5,0,0,0,
+AN1521,metadata-only,0.65,0.6,0,0,0,
+AN1521,metadata-only,0.7,0.4,0,0,0,
+AN1521,metadata-only,0.7,0.5,0,0,0,
+AN1521,metadata-only,0.7,0.6,0,0,0,
+AN1521,communications prohibited,0.55,0.4,1,1,1,3.0
+AN1521,communications prohibited,0.55,0.5,1,1,1,3.0
+AN1521,communications prohibited,0.55,0.6,1,1,1,3.0
+AN1521,communications prohibited,0.6,0.4,1,1,1,3.0
+AN1521,communications prohibited,0.6,0.5,1,1,1,3.0
+AN1521,communications prohibited,0.6,0.6,1,1,1,3.0
+AN1521,communications prohibited,0.65,0.4,1,1,1,8.0
+AN1521,communications prohibited,0.65,0.5,1,1,1,8.0
+AN1521,communications prohibited,0.65,0.6,1,1,1,8.0
+AN1521,communications prohibited,0.7,0.4,1,1,1,8.0
+AN1521,communications prohibited,0.7,0.5,1,1,1,8.0
+AN1521,communications prohibited,0.7,0.6,1,1,1,8.0
+AN1521,network prohibited,0.55,0.4,1,1,1,3.0
+AN1521,network prohibited,0.55,0.5,1,1,1,3.0
+AN1521,network prohibited,0.55,0.6,1,1,1,3.0
+AN1521,network prohibited,0.6,0.4,1,1,1,3.0
+AN1521,network prohibited,0.6,0.5,1,1,1,3.0
+AN1521,network prohibited,0.6,0.6,1,1,1,3.0
+AN1521,network prohibited,0.65,0.4,1,1,1,8.0
+AN1521,network prohibited,0.65,0.5,1,1,1,8.0
+AN1521,network prohibited,0.65,0.6,1,1,1,8.0
+AN1521,network prohibited,0.7,0.4,1,1,1,8.0
+AN1521,network prohibited,0.7,0.5,1,1,1,8.0
+AN1521,network prohibited,0.7,0.6,1,1,1,8.0
+AN1521,extended retention,0.55,0.4,1,1,0,9.0
+AN1521,extended retention,0.55,0.5,1,1,0,9.0
+AN1521,extended retention,0.55,0.6,1,1,0,9.0
+AN1521,extended retention,0.6,0.4,1,1,0,9.0
+AN1521,extended retention,0.6,0.5,1,1,0,9.0
+AN1521,extended retention,0.6,0.6,1,1,0,9.0
+AN1521,extended retention,0.65,0.4,1,1,0,24.0
+AN1521,extended retention,0.65,0.5,1,1,0,24.0
+AN1521,extended retention,0.65,0.6,1,1,0,24.0
+AN1521,extended retention,0.7,0.4,1,1,0,24.0
+AN1521,extended retention,0.7,0.5,1,1,0,24.0
+AN1521,extended retention,0.7,0.6,1,1,0,24.0
+AN1252,standard,0.55,0.4,1,1,0,17.15
+AN1252,standard,0.55,0.5,1,1,0,17.15
+AN1252,standard,0.55,0.6,1,1,0,17.15
+AN1252,standard,0.6,0.4,1,1,0,17.15
+AN1252,standard,0.6,0.5,1,1,0,17.15
+AN1252,standard,0.6,0.6,1,1,0,17.15
+AN1252,standard,0.65,0.4,1,1,0,17.15
+AN1252,standard,0.65,0.5,1,1,0,17.15
+AN1252,standard,0.65,0.6,1,1,1,17.15
+AN1252,standard,0.7,0.4,1,1,0,17.15
+AN1252,standard,0.7,0.5,1,1,0,17.15
+AN1252,standard,0.7,0.6,1,1,1,17.15
+AN1252,metadata-only,0.55,0.4,0,1,0,
+AN1252,metadata-only,0.55,0.5,0,1,0,
+AN1252,metadata-only,0.55,0.6,0,1,0,
+AN1252,metadata-only,0.6,0.4,0,1,0,
+AN1252,metadata-only,0.6,0.5,0,1,0,
+AN1252,metadata-only,0.6,0.6,0,1,0,
+AN1252,metadata-only,0.65,0.4,0,0,0,
+AN1252,metadata-only,0.65,0.5,0,0,0,
+AN1252,metadata-only,0.65,0.6,0,0,0,
+AN1252,metadata-only,0.7,0.4,0,0,0,
+AN1252,metadata-only,0.7,0.5,0,0,0,
+AN1252,metadata-only,0.7,0.6,0,0,0,
+AN1252,communications prohibited,0.55,0.4,1,1,0,17.15
+AN1252,communications prohibited,0.55,0.5,1,1,0,17.15
+AN1252,communications prohibited,0.55,0.6,1,1,0,17.15
+AN1252,communications prohibited,0.6,0.4,1,1,0,17.15
+AN1252,communications prohibited,0.6,0.5,1,1,0,17.15
+AN1252,communications prohibited,0.6,0.6,1,1,0,17.15
+AN1252,communications prohibited,0.65,0.4,1,1,0,17.15
+AN1252,communications prohibited,0.65,0.5,1,1,0,17.15
+AN1252,communications prohibited,0.65,0.6,1,1,1,17.15
+AN1252,communications prohibited,0.7,0.4,1,1,0,17.15
+AN1252,communications prohibited,0.7,0.5,1,1,0,17.15
+AN1252,communications prohibited,0.7,0.6,1,1,1,17.15
+AN1252,network prohibited,0.55,0.4,1,1,0,17.15
+AN1252,network prohibited,0.55,0.5,1,1,0,17.15
+AN1252,network prohibited,0.55,0.6,1,1,0,17.15
+AN1252,network prohibited,0.6,0.4,1,1,0,17.15
+AN1252,network prohibited,0.6,0.5,1,1,0,17.15
+AN1252,network prohibited,0.6,0.6,1,1,0,17.15
+AN1252,network prohibited,0.65,0.4,1,1,0,17.15
+AN1252,network prohibited,0.65,0.5,1,1,0,17.15
+AN1252,network prohibited,0.65,0.6,1,1,1,17.15
+AN1252,network prohibited,0.7,0.4,1,1,0,17.15
+AN1252,network prohibited,0.7,0.5,1,1,0,17.15
+AN1252,network prohibited,0.7,0.6,1,1,1,17.15
+AN1252,extended retention,0.55,0.4,1,1,0,49.15
+AN1252,extended retention,0.55,0.5,1,1,0,49.15
+AN1252,extended retention,0.55,0.6,1,1,0,49.15
+AN1252,extended retention,0.6,0.4,1,1,0,49.15
+AN1252,extended retention,0.6,0.5,1,1,0,49.15
+AN1252,extended retention,0.6,0.6,1,1,0,49.15
+AN1252,extended retention,0.65,0.4,1,1,0,49.15
+AN1252,extended retention,0.65,0.5,1,1,0,49.15
+AN1252,extended retention,0.65,0.6,1,1,0,49.15
+AN1252,extended retention,0.7,0.4,1,1,0,49.15
+AN1252,extended retention,0.7,0.5,1,1,0,49.15
+AN1252,extended retention,0.7,0.6,1,1,0,49.15
+AN1113,standard,0.55,0.4,1,1,0,13.15
+AN1113,standard,0.55,0.5,1,1,0,13.15
+AN1113,standard,0.55,0.6,1,1,0,13.15
+AN1113,standard,0.6,0.4,1,1,0,13.15
+AN1113,standard,0.6,0.5,1,1,0,13.15
+AN1113,standard,0.6,0.6,1,1,0,13.15
+AN1113,standard,0.65,0.4,1,1,0,23.15
+AN1113,standard,0.65,0.5,1,1,0,23.15
+AN1113,standard,0.65,0.6,1,1,0,23.15
+AN1113,standard,0.7,0.4,1,1,0,23.15
+AN1113,standard,0.7,0.5,1,1,0,23.15
+AN1113,standard,0.7,0.6,1,1,0,23.15
+AN1113,metadata-only,0.55,0.4,1,1,0,13.15
+AN1113,metadata-only,0.55,0.5,1,1,0,13.15
+AN1113,metadata-only,0.55,0.6,1,1,1,13.15
+AN1113,metadata-only,0.6,0.4,1,1,0,13.15
+AN1113,metadata-only,0.6,0.5,1,1,0,13.15
+AN1113,metadata-only,0.6,0.6,1,1,1,13.15
+AN1113,metadata-only,0.65,0.4,0,0,0,
+AN1113,metadata-only,0.65,0.5,0,0,0,
+AN1113,metadata-only,0.65,0.6,0,0,0,
+AN1113,metadata-only,0.7,0.4,0,0,0,
+AN1113,metadata-only,0.7,0.5,0,0,0,
+AN1113,metadata-only,0.7,0.6,0,0,0,
+AN1113,communications prohibited,0.55,0.4,1,1,0,13.15
+AN1113,communications prohibited,0.55,0.5,1,1,0,13.15
+AN1113,communications prohibited,0.55,0.6,1,1,0,13.15
+AN1113,communications prohibited,0.6,0.4,1,1,0,13.15
+AN1113,communications prohibited,0.6,0.5,1,1,0,13.15
+AN1113,communications prohibited,0.6,0.6,1,1,0,13.15
+AN1113,communications prohibited,0.65,0.4,1,1,0,23.15
+AN1113,communications prohibited,0.65,0.5,1,1,0,23.15
+AN1113,communications prohibited,0.65,0.6,1,1,0,23.15
+AN1113,communications prohibited,0.7,0.4,1,1,0,23.15
+AN1113,communications prohibited,0.7,0.5,1,1,0,23.15
+AN1113,communications prohibited,0.7,0.6,1,1,0,23.15
+AN1113,network prohibited,0.55,0.4,0,1,0,
+AN1113,network prohibited,0.55,0.5,0,1,0,
+AN1113,network prohibited,0.55,0.6,0,1,0,
+AN1113,network prohibited,0.6,0.4,0,1,0,
+AN1113,network prohibited,0.6,0.5,0,1,0,
+AN1113,network prohibited,0.6,0.6,0,1,0,
+AN1113,network prohibited,0.65,0.4,0,0,0,
+AN1113,network prohibited,0.65,0.5,0,0,0,
+AN1113,network prohibited,0.65,0.6,0,0,0,
+AN1113,network prohibited,0.7,0.4,0,0,0,
+AN1113,network prohibited,0.7,0.5,0,0,0,
+AN1113,network prohibited,0.7,0.6,0,0,0,
+AN1113,extended retention,0.55,0.4,1,1,0,37.15
+AN1113,extended retention,0.55,0.5,1,1,0,37.15
+AN1113,extended retention,0.55,0.6,1,1,0,37.15
+AN1113,extended retention,0.6,0.4,1,1,0,37.15
+AN1113,extended retention,0.6,0.5,1,1,0,37.15
+AN1113,extended retention,0.6,0.6,1,1,0,37.15
+AN1113,extended retention,0.65,0.4,1,1,0,67.15
+AN1113,extended retention,0.65,0.5,1,1,0,67.15
+AN1113,extended retention,0.65,0.6,1,1,0,67.15
+AN1113,extended retention,0.7,0.4,1,1,0,67.15
+AN1113,extended retention,0.7,0.5,1,1,0,67.15
+AN1113,extended retention,0.7,0.6,1,1,0,67.15
+AN0543,standard,0.55,0.4,1,1,0,19.45
+AN0543,standard,0.55,0.5,1,1,0,19.45
+AN0543,standard,0.55,0.6,1,1,0,19.45
+AN0543,standard,0.6,0.4,1,1,0,19.45
+AN0543,standard,0.6,0.5,1,1,0,19.45
+AN0543,standard,0.6,0.6,1,1,0,19.45
+AN0543,standard,0.65,0.4,1,1,0,19.45
+AN0543,standard,0.65,0.5,1,1,0,19.45
+AN0543,standard,0.65,0.6,1,1,0,19.45
+AN0543,standard,0.7,0.4,1,1,0,19.45
+AN0543,standard,0.7,0.5,1,1,0,19.45
+AN0543,standard,0.7,0.6,1,1,0,19.45
+AN0543,metadata-only,0.55,0.4,0,1,0,
+AN0543,metadata-only,0.55,0.5,0,1,0,
+AN0543,metadata-only,0.55,0.6,0,1,0,
+AN0543,metadata-only,0.6,0.4,0,1,0,
+AN0543,metadata-only,0.6,0.5,0,1,0,
+AN0543,metadata-only,0.6,0.6,0,1,0,
+AN0543,metadata-only,0.65,0.4,0,0,0,
+AN0543,metadata-only,0.65,0.5,0,0,0,
+AN0543,metadata-only,0.65,0.6,0,0,0,
+AN0543,metadata-only,0.7,0.4,0,0,0,
+AN0543,metadata-only,0.7,0.5,0,0,0,
+AN0543,metadata-only,0.7,0.6,0,0,0,
+AN0543,communications prohibited,0.55,0.4,1,1,0,19.45
+AN0543,communications prohibited,0.55,0.5,1,1,0,19.45
+AN0543,communications prohibited,0.55,0.6,1,1,0,19.45
+AN0543,communications prohibited,0.6,0.4,1,1,0,19.45
+AN0543,communications prohibited,0.6,0.5,1,1,0,19.45
+AN0543,communications prohibited,0.6,0.6,1,1,0,19.45
+AN0543,communications prohibited,0.65,0.4,1,1,0,19.45
+AN0543,communications prohibited,0.65,0.5,1,1,0,19.45
+AN0543,communications prohibited,0.65,0.6,1,1,0,19.45
+AN0543,communications prohibited,0.7,0.4,1,1,0,19.45
+AN0543,communications prohibited,0.7,0.5,1,1,0,19.45
+AN0543,communications prohibited,0.7,0.6,1,1,0,19.45
+AN0543,network prohibited,0.55,0.4,1,1,0,19.45
+AN0543,network prohibited,0.55,0.5,1,1,0,19.45
+AN0543,network prohibited,0.55,0.6,1,1,0,19.45
+AN0543,network prohibited,0.6,0.4,1,1,0,19.45
+AN0543,network prohibited,0.6,0.5,1,1,0,19.45
+AN0543,network prohibited,0.6,0.6,1,1,0,19.45
+AN0543,network prohibited,0.65,0.4,1,1,0,19.45
+AN0543,network prohibited,0.65,0.5,1,1,0,19.45
+AN0543,network prohibited,0.65,0.6,1,1,0,19.45
+AN0543,network prohibited,0.7,0.4,1,1,0,19.45
+AN0543,network prohibited,0.7,0.5,1,1,0,19.45
+AN0543,network prohibited,0.7,0.6,1,1,0,19.45
+AN0543,extended retention,0.55,0.4,1,1,0,58.35
+AN0543,extended retention,0.55,0.5,1,1,0,58.35
+AN0543,extended retention,0.55,0.6,1,1,0,58.35
+AN0543,extended retention,0.6,0.4,1,1,0,58.35
+AN0543,extended retention,0.6,0.5,1,1,0,58.35
+AN0543,extended retention,0.6,0.6,1,1,0,58.35
+AN0543,extended retention,0.65,0.4,1,1,0,58.35
+AN0543,extended retention,0.65,0.5,1,1,0,58.35
+AN0543,extended retention,0.65,0.6,1,1,0,58.35
+AN0543,extended retention,0.7,0.4,1,1,0,58.35
+AN0543,extended retention,0.7,0.5,1,1,0,58.35
+AN0543,extended retention,0.7,0.6,1,1,0,58.35
+AN0544,standard,0.55,0.4,1,1,0,4.505000000000001
+AN0544,standard,0.55,0.5,1,1,1,4.505000000000001
+AN0544,standard,0.55,0.6,1,1,1,6.838333333333333
+AN0544,standard,0.6,0.4,1,1,0,6.838333333333333
+AN0544,standard,0.6,0.5,1,1,0,6.838333333333333
+AN0544,standard,0.6,0.6,1,1,1,6.838333333333333
+AN0544,standard,0.65,0.4,1,1,0,6.838333333333333
+AN0544,standard,0.65,0.5,1,1,0,6.838333333333333
+AN0544,standard,0.65,0.6,1,1,1,6.838333333333333
+AN0544,standard,0.7,0.4,1,1,0,6.838333333333333
+AN0544,standard,0.7,0.5,1,1,0,6.838333333333333
+AN0544,standard,0.7,0.6,1,1,1,6.838333333333333
+AN0544,metadata-only,0.55,0.4,1,1,0,4.505000000000001
+AN0544,metadata-only,0.55,0.5,1,1,1,4.505000000000001
+AN0544,metadata-only,0.55,0.6,0,0,0,
+AN0544,metadata-only,0.6,0.4,0,0,0,
+AN0544,metadata-only,0.6,0.5,0,0,0,
+AN0544,metadata-only,0.6,0.6,0,0,0,
+AN0544,metadata-only,0.65,0.4,0,0,0,
+AN0544,metadata-only,0.65,0.5,0,0,0,
+AN0544,metadata-only,0.65,0.6,0,0,0,
+AN0544,metadata-only,0.7,0.4,0,0,0,
+AN0544,metadata-only,0.7,0.5,0,0,0,
+AN0544,metadata-only,0.7,0.6,0,0,0,
+AN0544,communications prohibited,0.55,0.4,1,1,0,4.505000000000001
+AN0544,communications prohibited,0.55,0.5,1,1,1,4.505000000000001
+AN0544,communications prohibited,0.55,0.6,1,1,1,6.838333333333333
+AN0544,communications prohibited,0.6,0.4,1,1,0,6.838333333333333
+AN0544,communications prohibited,0.6,0.5,1,1,0,6.838333333333333
+AN0544,communications prohibited,0.6,0.6,1,1,1,6.838333333333333
+AN0544,communications prohibited,0.65,0.4,1,1,0,6.838333333333333
+AN0544,communications prohibited,0.65,0.5,1,1,0,6.838333333333333
+AN0544,communications prohibited,0.65,0.6,1,1,1,6.838333333333333
+AN0544,communications prohibited,0.7,0.4,1,1,0,6.838333333333333
+AN0544,communications prohibited,0.7,0.5,1,1,0,6.838333333333333
+AN0544,communications prohibited,0.7,0.6,1,1,1,6.838333333333333
+AN0544,network prohibited,0.55,0.4,1,1,0,4.505000000000001
+AN0544,network prohibited,0.55,0.5,1,1,1,4.505000000000001
+AN0544,network prohibited,0.55,0.6,1,1,1,6.838333333333333
+AN0544,network prohibited,0.6,0.4,1,1,0,6.838333333333333
+AN0544,network prohibited,0.6,0.5,1,1,0,6.838333333333333
+AN0544,network prohibited,0.6,0.6,1,1,1,6.838333333333333
+AN0544,network prohibited,0.65,0.4,1,1,0,6.838333333333333
+AN0544,network prohibited,0.65,0.5,1,1,0,6.838333333333333
+AN0544,network prohibited,0.65,0.6,1,1,1,6.838333333333333
+AN0544,network prohibited,0.7,0.4,1,1,0,6.838333333333333
+AN0544,network prohibited,0.7,0.5,1,1,0,6.838333333333333
+AN0544,network prohibited,0.7,0.6,1,1,1,6.838333333333333
+AN0544,extended retention,0.55,0.4,1,1,0,10.505
+AN0544,extended retention,0.55,0.5,1,1,0,10.505
+AN0544,extended retention,0.55,0.6,1,1,1,12.838333333333335
+AN0544,extended retention,0.6,0.4,1,1,0,12.838333333333335
+AN0544,extended retention,0.6,0.5,1,1,0,12.838333333333335
+AN0544,extended retention,0.6,0.6,1,1,1,12.838333333333335
+AN0544,extended retention,0.65,0.4,1,1,0,12.838333333333335
+AN0544,extended retention,0.65,0.5,1,1,0,12.838333333333335
+AN0544,extended retention,0.65,0.6,1,1,1,12.838333333333335
+AN0544,extended retention,0.7,0.4,1,1,0,12.838333333333335
+AN0544,extended retention,0.7,0.5,1,1,0,12.838333333333335
+AN0544,extended retention,0.7,0.6,1,1,1,12.838333333333335
+AN0411,standard,0.55,0.4,1,1,0,7.15
+AN0411,standard,0.55,0.5,1,1,0,7.15
+AN0411,standard,0.55,0.6,1,1,1,7.15
+AN0411,standard,0.6,0.4,1,1,0,7.15
+AN0411,standard,0.6,0.5,1,1,0,7.15
+AN0411,standard,0.6,0.6,1,1,1,7.15
+AN0411,standard,0.65,0.4,1,1,0,17.15
+AN0411,standard,0.65,0.5,1,1,0,17.15
+AN0411,standard,0.65,0.6,1,1,1,17.15
+AN0411,standard,0.7,0.4,1,1,0,17.15
+AN0411,standard,0.7,0.5,1,1,0,17.15
+AN0411,standard,0.7,0.6,1,1,1,17.15
+AN0411,metadata-only,0.55,0.4,1,1,0,7.15
+AN0411,metadata-only,0.55,0.5,1,1,1,7.15
+AN0411,metadata-only,0.55,0.6,1,1,1,7.15
+AN0411,metadata-only,0.6,0.4,1,1,0,7.15
+AN0411,metadata-only,0.6,0.5,1,1,1,7.15
+AN0411,metadata-only,0.6,0.6,1,1,1,7.15
+AN0411,metadata-only,0.65,0.4,0,0,0,
+AN0411,metadata-only,0.65,0.5,0,0,0,
+AN0411,metadata-only,0.65,0.6,0,0,0,
+AN0411,metadata-only,0.7,0.4,0,0,0,
+AN0411,metadata-only,0.7,0.5,0,0,0,
+AN0411,metadata-only,0.7,0.6,0,0,0,
+AN0411,communications prohibited,0.55,0.4,1,1,0,7.15
+AN0411,communications prohibited,0.55,0.5,1,1,0,7.15
+AN0411,communications prohibited,0.55,0.6,1,1,1,7.15
+AN0411,communications prohibited,0.6,0.4,1,1,0,7.15
+AN0411,communications prohibited,0.6,0.5,1,1,0,7.15
+AN0411,communications prohibited,0.6,0.6,1,1,1,7.15
+AN0411,communications prohibited,0.65,0.4,1,1,0,17.15
+AN0411,communications prohibited,0.65,0.5,1,1,0,17.15
+AN0411,communications prohibited,0.65,0.6,1,1,1,17.15
+AN0411,communications prohibited,0.7,0.4,1,1,0,17.15
+AN0411,communications prohibited,0.7,0.5,1,1,0,17.15
+AN0411,communications prohibited,0.7,0.6,1,1,1,17.15
+AN0411,network prohibited,0.55,0.4,1,1,0,7.15
+AN0411,network prohibited,0.55,0.5,1,1,0,7.15
+AN0411,network prohibited,0.55,0.6,1,1,1,7.15
+AN0411,network prohibited,0.6,0.4,1,1,0,7.15
+AN0411,network prohibited,0.6,0.5,1,1,0,7.15
+AN0411,network prohibited,0.6,0.6,1,1,1,7.15
+AN0411,network prohibited,0.65,0.4,1,1,0,17.15
+AN0411,network prohibited,0.65,0.5,1,1,0,17.15
+AN0411,network prohibited,0.65,0.6,1,1,1,17.15
+AN0411,network prohibited,0.7,0.4,1,1,0,17.15
+AN0411,network prohibited,0.7,0.5,1,1,0,17.15
+AN0411,network prohibited,0.7,0.6,1,1,1,17.15
+AN0411,extended retention,0.55,0.4,1,1,0,19.15
+AN0411,extended retention,0.55,0.5,1,1,0,19.15
+AN0411,extended retention,0.55,0.6,1,1,0,19.15
+AN0411,extended retention,0.6,0.4,1,1,0,19.15
+AN0411,extended retention,0.6,0.5,1,1,0,19.15
+AN0411,extended retention,0.6,0.6,1,1,0,19.15
+AN0411,extended retention,0.65,0.4,1,1,0,49.15
+AN0411,extended retention,0.65,0.5,1,1,0,49.15
+AN0411,extended retention,0.65,0.6,1,1,0,49.15
+AN0411,extended retention,0.7,0.4,1,1,0,49.15
+AN0411,extended retention,0.7,0.5,1,1,0,49.15
+AN0411,extended retention,0.7,0.6,1,1,0,49.15
+AN0130,standard,0.55,0.4,1,1,0,13.15
+AN0130,standard,0.55,0.5,1,1,0,13.15
+AN0130,standard,0.55,0.6,1,1,0,13.15
+AN0130,standard,0.6,0.4,1,1,0,13.15
+AN0130,standard,0.6,0.5,1,1,0,13.15
+AN0130,standard,0.6,0.6,1,1,0,13.15
+AN0130,standard,0.65,0.4,1,1,0,23.15
+AN0130,standard,0.65,0.5,1,1,0,23.15
+AN0130,standard,0.65,0.6,1,1,0,23.15
+AN0130,standard,0.7,0.4,1,1,0,23.15
+AN0130,standard,0.7,0.5,1,1,0,23.15
+AN0130,standard,0.7,0.6,1,1,0,23.15
+AN0130,metadata-only,0.55,0.4,1,1,0,13.15
+AN0130,metadata-only,0.55,0.5,1,1,0,13.15
+AN0130,metadata-only,0.55,0.6,1,1,1,13.15
+AN0130,metadata-only,0.6,0.4,1,1,0,13.15
+AN0130,metadata-only,0.6,0.5,1,1,0,13.15
+AN0130,metadata-only,0.6,0.6,1,1,1,13.15
+AN0130,metadata-only,0.65,0.4,0,0,0,
+AN0130,metadata-only,0.65,0.5,0,0,0,
+AN0130,metadata-only,0.65,0.6,0,0,0,
+AN0130,metadata-only,0.7,0.4,0,0,0,
+AN0130,metadata-only,0.7,0.5,0,0,0,
+AN0130,metadata-only,0.7,0.6,0,0,0,
+AN0130,communications prohibited,0.55,0.4,1,1,0,13.15
+AN0130,communications prohibited,0.55,0.5,1,1,0,13.15
+AN0130,communications prohibited,0.55,0.6,1,1,0,13.15
+AN0130,communications prohibited,0.6,0.4,1,1,0,13.15
+AN0130,communications prohibited,0.6,0.5,1,1,0,13.15
+AN0130,communications prohibited,0.6,0.6,1,1,0,13.15
+AN0130,communications prohibited,0.65,0.4,1,1,0,23.15
+AN0130,communications prohibited,0.65,0.5,1,1,0,23.15
+AN0130,communications prohibited,0.65,0.6,1,1,0,23.15
+AN0130,communications prohibited,0.7,0.4,1,1,0,23.15
+AN0130,communications prohibited,0.7,0.5,1,1,0,23.15
+AN0130,communications prohibited,0.7,0.6,1,1,0,23.15
+AN0130,network prohibited,0.55,0.4,0,1,0,
+AN0130,network prohibited,0.55,0.5,0,1,0,
+AN0130,network prohibited,0.55,0.6,0,1,0,
+AN0130,network prohibited,0.6,0.4,0,1,0,
+AN0130,network prohibited,0.6,0.5,0,1,0,
+AN0130,network prohibited,0.6,0.6,0,1,0,
+AN0130,network prohibited,0.65,0.4,0,1,0,
+AN0130,network prohibited,0.65,0.5,0,1,0,
+AN0130,network prohibited,0.65,0.6,0,1,0,
+AN0130,network prohibited,0.7,0.4,0,1,0,
+AN0130,network prohibited,0.7,0.5,0,1,0,
+AN0130,network prohibited,0.7,0.6,0,1,0,
+AN0130,extended retention,0.55,0.4,1,1,0,37.15
+AN0130,extended retention,0.55,0.5,1,1,0,37.15
+AN0130,extended retention,0.55,0.6,1,1,0,37.15
+AN0130,extended retention,0.6,0.4,1,1,0,37.15
+AN0130,extended retention,0.6,0.5,1,1,0,37.15
+AN0130,extended retention,0.6,0.6,1,1,0,37.15
+AN0130,extended retention,0.65,0.4,1,1,0,67.15
+AN0130,extended retention,0.65,0.5,1,1,0,67.15
+AN0130,extended retention,0.65,0.6,1,1,0,67.15
+AN0130,extended retention,0.7,0.4,1,1,0,67.15
+AN0130,extended retention,0.7,0.5,1,1,0,67.15
+AN0130,extended retention,0.7,0.6,1,1,0,67.15
+AN0802,standard,0.55,0.4,1,1,0,4.505000000000001
+AN0802,standard,0.55,0.5,1,1,0,4.505000000000001
+AN0802,standard,0.55,0.6,1,1,0,6.838333333333333
+AN0802,standard,0.6,0.4,1,1,0,4.505000000000001
+AN0802,standard,0.6,0.5,1,1,0,4.505000000000001
+AN0802,standard,0.6,0.6,1,1,0,6.838333333333333
+AN0802,standard,0.65,0.4,1,1,0,6.838333333333333
+AN0802,standard,0.65,0.5,1,1,0,6.838333333333333
+AN0802,standard,0.65,0.6,1,1,0,6.838333333333333
+AN0802,standard,0.7,0.4,1,1,0,6.838333333333333
+AN0802,standard,0.7,0.5,1,1,0,6.838333333333333
+AN0802,standard,0.7,0.6,1,1,0,6.838333333333333
+AN0802,metadata-only,0.55,0.4,1,1,0,4.505000000000001
+AN0802,metadata-only,0.55,0.5,1,1,0,4.505000000000001
+AN0802,metadata-only,0.55,0.6,1,1,0,21.45
+AN0802,metadata-only,0.6,0.4,1,1,0,4.505000000000001
+AN0802,metadata-only,0.6,0.5,1,1,0,4.505000000000001
+AN0802,metadata-only,0.6,0.6,1,1,0,21.45
+AN0802,metadata-only,0.65,0.4,0,0,0,
+AN0802,metadata-only,0.65,0.5,0,0,0,
+AN0802,metadata-only,0.65,0.6,0,0,0,
+AN0802,metadata-only,0.7,0.4,0,0,0,
+AN0802,metadata-only,0.7,0.5,0,0,0,
+AN0802,metadata-only,0.7,0.6,0,0,0,
+AN0802,communications prohibited,0.55,0.4,1,1,0,4.505000000000001
+AN0802,communications prohibited,0.55,0.5,1,1,0,4.505000000000001
+AN0802,communications prohibited,0.55,0.6,1,1,0,6.838333333333333
+AN0802,communications prohibited,0.6,0.4,1,1,0,4.505000000000001
+AN0802,communications prohibited,0.6,0.5,1,1,0,4.505000000000001
+AN0802,communications prohibited,0.6,0.6,1,1,0,6.838333333333333
+AN0802,communications prohibited,0.65,0.4,1,1,0,6.838333333333333
+AN0802,communications prohibited,0.65,0.5,1,1,0,6.838333333333333
+AN0802,communications prohibited,0.65,0.6,1,1,0,6.838333333333333
+AN0802,communications prohibited,0.7,0.4,1,1,0,6.838333333333333
+AN0802,communications prohibited,0.7,0.5,1,1,0,6.838333333333333
+AN0802,communications prohibited,0.7,0.6,1,1,0,6.838333333333333
+AN0802,network prohibited,0.55,0.4,1,1,0,4.505000000000001
+AN0802,network prohibited,0.55,0.5,1,1,0,4.505000000000001
+AN0802,network prohibited,0.55,0.6,1,1,0,6.838333333333333
+AN0802,network prohibited,0.6,0.4,1,1,0,4.505000000000001
+AN0802,network prohibited,0.6,0.5,1,1,0,4.505000000000001
+AN0802,network prohibited,0.6,0.6,1,1,0,6.838333333333333
+AN0802,network prohibited,0.65,0.4,1,1,0,6.838333333333333
+AN0802,network prohibited,0.65,0.5,1,1,0,6.838333333333333
+AN0802,network prohibited,0.65,0.6,1,1,0,6.838333333333333
+AN0802,network prohibited,0.7,0.4,1,1,0,6.838333333333333
+AN0802,network prohibited,0.7,0.5,1,1,0,6.838333333333333
+AN0802,network prohibited,0.7,0.6,1,1,0,6.838333333333333
+AN0802,extended retention,0.55,0.4,1,1,0,10.505
+AN0802,extended retention,0.55,0.5,1,1,0,10.505
+AN0802,extended retention,0.55,0.6,1,1,1,12.838333333333335
+AN0802,extended retention,0.6,0.4,1,1,0,10.505
+AN0802,extended retention,0.6,0.5,1,1,0,10.505
+AN0802,extended retention,0.6,0.6,1,1,1,12.838333333333335
+AN0802,extended retention,0.65,0.4,1,1,0,12.838333333333335
+AN0802,extended retention,0.65,0.5,1,1,0,12.838333333333335
+AN0802,extended retention,0.65,0.6,1,1,1,12.838333333333335
+AN0802,extended retention,0.7,0.4,1,1,0,12.838333333333335
+AN0802,extended retention,0.7,0.5,1,1,0,12.838333333333335
+AN0802,extended retention,0.7,0.6,1,1,1,12.838333333333335
+AN0342,standard,0.55,0.4,1,1,0,7.15
+AN0342,standard,0.55,0.5,1,1,0,7.15
+AN0342,standard,0.55,0.6,1,1,1,7.15
+AN0342,standard,0.6,0.4,1,1,0,7.15
+AN0342,standard,0.6,0.5,1,1,0,7.15
+AN0342,standard,0.6,0.6,1,1,1,7.15
+AN0342,standard,0.65,0.4,1,1,0,17.15
+AN0342,standard,0.65,0.5,1,1,0,17.15
+AN0342,standard,0.65,0.6,1,1,1,17.15
+AN0342,standard,0.7,0.4,1,1,0,17.15
+AN0342,standard,0.7,0.5,1,1,0,17.15
+AN0342,standard,0.7,0.6,1,1,1,17.15
+AN0342,metadata-only,0.55,0.4,1,1,0,7.15
+AN0342,metadata-only,0.55,0.5,1,1,1,7.15
+AN0342,metadata-only,0.55,0.6,1,1,1,7.15
+AN0342,metadata-only,0.6,0.4,1,1,0,7.15
+AN0342,metadata-only,0.6,0.5,1,1,1,7.15
+AN0342,metadata-only,0.6,0.6,1,1,1,7.15
+AN0342,metadata-only,0.65,0.4,0,0,0,
+AN0342,metadata-only,0.65,0.5,0,0,0,
+AN0342,metadata-only,0.65,0.6,0,0,0,
+AN0342,metadata-only,0.7,0.4,0,0,0,
+AN0342,metadata-only,0.7,0.5,0,0,0,
+AN0342,metadata-only,0.7,0.6,0,0,0,
+AN0342,communications prohibited,0.55,0.4,1,1,0,7.15
+AN0342,communications prohibited,0.55,0.5,1,1,0,7.15
+AN0342,communications prohibited,0.55,0.6,1,1,1,7.15
+AN0342,communications prohibited,0.6,0.4,1,1,0,7.15
+AN0342,communications prohibited,0.6,0.5,1,1,0,7.15
+AN0342,communications prohibited,0.6,0.6,1,1,1,7.15
+AN0342,communications prohibited,0.65,0.4,1,1,0,17.15
+AN0342,communications prohibited,0.65,0.5,1,1,0,17.15
+AN0342,communications prohibited,0.65,0.6,1,1,1,17.15
+AN0342,communications prohibited,0.7,0.4,1,1,0,17.15
+AN0342,communications prohibited,0.7,0.5,1,1,0,17.15
+AN0342,communications prohibited,0.7,0.6,1,1,1,17.15
+AN0342,network prohibited,0.55,0.4,1,1,0,7.15
+AN0342,network prohibited,0.55,0.5,1,1,0,7.15
+AN0342,network prohibited,0.55,0.6,1,1,1,7.15
+AN0342,network prohibited,0.6,0.4,1,1,0,7.15
+AN0342,network prohibited,0.6,0.5,1,1,0,7.15
+AN0342,network prohibited,0.6,0.6,1,1,1,7.15
+AN0342,network prohibited,0.65,0.4,1,1,0,17.15
+AN0342,network prohibited,0.65,0.5,1,1,0,17.15
+AN0342,network prohibited,0.65,0.6,1,1,1,17.15
+AN0342,network prohibited,0.7,0.4,1,1,0,17.15
+AN0342,network prohibited,0.7,0.5,1,1,0,17.15
+AN0342,network prohibited,0.7,0.6,1,1,1,17.15
+AN0342,extended retention,0.55,0.4,1,1,0,19.15
+AN0342,extended retention,0.55,0.5,1,1,0,19.15
+AN0342,extended retention,0.55,0.6,1,1,0,19.15
+AN0342,extended retention,0.6,0.4,1,1,0,19.15
+AN0342,extended retention,0.6,0.5,1,1,0,19.15
+AN0342,extended retention,0.6,0.6,1,1,0,19.15
+AN0342,extended retention,0.65,0.4,1,1,0,49.15
+AN0342,extended retention,0.65,0.5,1,1,0,49.15
+AN0342,extended retention,0.65,0.6,1,1,0,49.15
+AN0342,extended retention,0.7,0.4,1,1,0,49.15
+AN0342,extended retention,0.7,0.5,1,1,0,49.15
+AN0342,extended retention,0.7,0.6,1,1,0,49.15
+AN0655,standard,0.55,0.4,1,1,0,28.15
+AN0655,standard,0.55,0.5,1,1,0,28.15
+AN0655,standard,0.55,0.6,1,1,0,28.15
+AN0655,standard,0.6,0.4,1,1,0,28.15
+AN0655,standard,0.6,0.5,1,1,0,28.15
+AN0655,standard,0.6,0.6,1,1,0,28.15
+AN0655,standard,0.65,0.4,1,1,0,38.15
+AN0655,standard,0.65,0.5,1,1,0,38.15
+AN0655,standard,0.65,0.6,1,1,0,38.15
+AN0655,standard,0.7,0.4,1,1,0,38.15
+AN0655,standard,0.7,0.5,1,1,0,38.15
+AN0655,standard,0.7,0.6,1,1,0,38.15
+AN0655,metadata-only,0.55,0.4,1,1,0,28.15
+AN0655,metadata-only,0.55,0.5,1,1,0,28.15
+AN0655,metadata-only,0.55,0.6,1,1,1,28.15
+AN0655,metadata-only,0.6,0.4,1,1,0,28.15
+AN0655,metadata-only,0.6,0.5,1,1,0,28.15
+AN0655,metadata-only,0.6,0.6,1,1,1,28.15
+AN0655,metadata-only,0.65,0.4,0,0,0,
+AN0655,metadata-only,0.65,0.5,0,0,0,
+AN0655,metadata-only,0.65,0.6,0,0,0,
+AN0655,metadata-only,0.7,0.4,0,0,0,
+AN0655,metadata-only,0.7,0.5,0,0,0,
+AN0655,metadata-only,0.7,0.6,0,0,0,
+AN0655,communications prohibited,0.55,0.4,0,1,0,
+AN0655,communications prohibited,0.55,0.5,0,1,0,
+AN0655,communications prohibited,0.55,0.6,0,1,0,
+AN0655,communications prohibited,0.6,0.4,0,1,0,
+AN0655,communications prohibited,0.6,0.5,0,1,0,
+AN0655,communications prohibited,0.6,0.6,0,1,0,
+AN0655,communications prohibited,0.65,0.4,0,0,0,
+AN0655,communications prohibited,0.65,0.5,0,0,0,
+AN0655,communications prohibited,0.65,0.6,0,0,0,
+AN0655,communications prohibited,0.7,0.4,0,0,0,
+AN0655,communications prohibited,0.7,0.5,0,0,0,
+AN0655,communications prohibited,0.7,0.6,0,0,0,
+AN0655,network prohibited,0.55,0.4,0,1,0,
+AN0655,network prohibited,0.55,0.5,0,1,0,
+AN0655,network prohibited,0.55,0.6,0,1,0,
+AN0655,network prohibited,0.6,0.4,0,1,0,
+AN0655,network prohibited,0.6,0.5,0,1,0,
+AN0655,network prohibited,0.6,0.6,0,1,0,
+AN0655,network prohibited,0.65,0.4,0,1,0,
+AN0655,network prohibited,0.65,0.5,0,1,0,
+AN0655,network prohibited,0.65,0.6,0,1,0,
+AN0655,network prohibited,0.7,0.4,0,1,0,
+AN0655,network prohibited,0.7,0.5,0,1,0,
+AN0655,network prohibited,0.7,0.6,0,1,0,
+AN0655,extended retention,0.55,0.4,1,1,0,82.15
+AN0655,extended retention,0.55,0.5,1,1,0,82.15
+AN0655,extended retention,0.55,0.6,1,1,0,82.15
+AN0655,extended retention,0.6,0.4,1,1,0,82.15
+AN0655,extended retention,0.6,0.5,1,1,0,82.15
+AN0655,extended retention,0.6,0.6,1,1,0,82.15
+AN0655,extended retention,0.65,0.4,1,1,0,112.15
+AN0655,extended retention,0.65,0.5,1,1,0,112.15
+AN0655,extended retention,0.65,0.6,1,1,0,112.15
+AN0655,extended retention,0.7,0.4,1,1,0,112.15
+AN0655,extended retention,0.7,0.5,1,1,0,112.15
+AN0655,extended retention,0.7,0.6,1,1,0,112.15
+AN0298,standard,0.55,0.4,1,1,0,28.15
+AN0298,standard,0.55,0.5,1,1,0,28.15
+AN0298,standard,0.55,0.6,1,1,0,28.15
+AN0298,standard,0.6,0.4,1,1,0,28.15
+AN0298,standard,0.6,0.5,1,1,0,28.15
+AN0298,standard,0.6,0.6,1,1,0,28.15
+AN0298,standard,0.65,0.4,1,1,0,38.15
+AN0298,standard,0.65,0.5,1,1,0,38.15
+AN0298,standard,0.65,0.6,1,1,0,38.15
+AN0298,standard,0.7,0.4,1,1,0,48.15
+AN0298,standard,0.7,0.5,1,1,0,48.15
+AN0298,standard,0.7,0.6,1,1,0,48.15
+AN0298,metadata-only,0.55,0.4,1,1,0,28.15
+AN0298,metadata-only,0.55,0.5,1,1,0,28.15
+AN0298,metadata-only,0.55,0.6,1,1,1,28.15
+AN0298,metadata-only,0.6,0.4,1,1,0,28.15
+AN0298,metadata-only,0.6,0.5,1,1,0,28.15
+AN0298,metadata-only,0.6,0.6,1,1,1,28.15
+AN0298,metadata-only,0.65,0.4,0,0,0,
+AN0298,metadata-only,0.65,0.5,0,0,0,
+AN0298,metadata-only,0.65,0.6,0,0,0,
+AN0298,metadata-only,0.7,0.4,0,0,0,
+AN0298,metadata-only,0.7,0.5,0,0,0,
+AN0298,metadata-only,0.7,0.6,0,0,0,
+AN0298,communications prohibited,0.55,0.4,0,1,0,
+AN0298,communications prohibited,0.55,0.5,0,1,0,
+AN0298,communications prohibited,0.55,0.6,0,0,0,
+AN0298,communications prohibited,0.6,0.4,0,0,0,
+AN0298,communications prohibited,0.6,0.5,0,0,0,
+AN0298,communications prohibited,0.6,0.6,0,0,0,
+AN0298,communications prohibited,0.65,0.4,0,0,0,
+AN0298,communications prohibited,0.65,0.5,0,0,0,
+AN0298,communications prohibited,0.65,0.6,0,0,0,
+AN0298,communications prohibited,0.7,0.4,0,0,0,
+AN0298,communications prohibited,0.7,0.5,0,0,0,
+AN0298,communications prohibited,0.7,0.6,0,0,0,
+AN0298,network prohibited,0.55,0.4,0,1,0,
+AN0298,network prohibited,0.55,0.5,0,1,0,
+AN0298,network prohibited,0.55,0.6,0,1,0,
+AN0298,network prohibited,0.6,0.4,0,1,0,
+AN0298,network prohibited,0.6,0.5,0,1,0,
+AN0298,network prohibited,0.6,0.6,0,1,0,
+AN0298,network prohibited,0.65,0.4,0,1,0,
+AN0298,network prohibited,0.65,0.5,0,1,0,
+AN0298,network prohibited,0.65,0.6,0,1,0,
+AN0298,network prohibited,0.7,0.4,0,0,0,
+AN0298,network prohibited,0.7,0.5,0,0,0,
+AN0298,network prohibited,0.7,0.6,0,0,0,
+AN0298,extended retention,0.55,0.4,1,1,0,82.15
+AN0298,extended retention,0.55,0.5,1,1,0,82.15
+AN0298,extended retention,0.55,0.6,1,1,0,82.15
+AN0298,extended retention,0.6,0.4,1,1,0,82.15
+AN0298,extended retention,0.6,0.5,1,1,0,82.15
+AN0298,extended retention,0.6,0.6,1,1,0,82.15
+AN0298,extended retention,0.65,0.4,1,1,0,112.15
+AN0298,extended retention,0.65,0.5,1,1,0,112.15
+AN0298,extended retention,0.65,0.6,1,1,0,112.15
+AN0298,extended retention,0.7,0.4,1,1,0,142.15
+AN0298,extended retention,0.7,0.5,1,1,0,142.15
+AN0298,extended retention,0.7,0.6,1,1,0,142.15
+AN1202,standard,0.55,0.4,1,1,0,16.0
+AN1202,standard,0.55,0.5,1,1,0,16.0
+AN1202,standard,0.55,0.6,1,1,1,16.0
+AN1202,standard,0.6,0.4,1,1,0,16.0
+AN1202,standard,0.6,0.5,1,1,0,16.0
+AN1202,standard,0.6,0.6,1,1,1,16.0
+AN1202,standard,0.65,0.4,1,1,0,41.0
+AN1202,standard,0.65,0.5,1,1,0,41.0
+AN1202,standard,0.65,0.6,1,1,1,41.0
+AN1202,standard,0.7,0.4,1,1,0,41.0
+AN1202,standard,0.7,0.5,1,1,0,41.0
+AN1202,standard,0.7,0.6,1,1,1,41.0
+AN1202,metadata-only,0.55,0.4,1,1,0,16.0
+AN1202,metadata-only,0.55,0.5,1,1,1,16.0
+AN1202,metadata-only,0.55,0.6,1,1,1,16.0
+AN1202,metadata-only,0.6,0.4,1,1,0,16.0
+AN1202,metadata-only,0.6,0.5,1,1,1,16.0
+AN1202,metadata-only,0.6,0.6,1,1,1,16.0
+AN1202,metadata-only,0.65,0.4,0,0,0,
+AN1202,metadata-only,0.65,0.5,0,0,0,
+AN1202,metadata-only,0.65,0.6,0,0,0,
+AN1202,metadata-only,0.7,0.4,0,0,0,
+AN1202,metadata-only,0.7,0.5,0,0,0,
+AN1202,metadata-only,0.7,0.6,0,0,0,
+AN1202,communications prohibited,0.55,0.4,0,0,0,
+AN1202,communications prohibited,0.55,0.5,0,0,0,
+AN1202,communications prohibited,0.55,0.6,0,0,0,
+AN1202,communications prohibited,0.6,0.4,0,0,0,
+AN1202,communications prohibited,0.6,0.5,0,0,0,
+AN1202,communications prohibited,0.6,0.6,0,0,0,
+AN1202,communications prohibited,0.65,0.4,0,0,0,
+AN1202,communications prohibited,0.65,0.5,0,0,0,
+AN1202,communications prohibited,0.65,0.6,0,0,0,
+AN1202,communications prohibited,0.7,0.4,0,0,0,
+AN1202,communications prohibited,0.7,0.5,0,0,0,
+AN1202,communications prohibited,0.7,0.6,0,0,0,
+AN1202,network prohibited,0.55,0.4,1,1,0,16.0
+AN1202,network prohibited,0.55,0.5,1,1,0,16.0
+AN1202,network prohibited,0.55,0.6,1,1,1,16.0
+AN1202,network prohibited,0.6,0.4,1,1,0,16.0
+AN1202,network prohibited,0.6,0.5,1,1,0,16.0
+AN1202,network prohibited,0.6,0.6,1,1,1,16.0
+AN1202,network prohibited,0.65,0.4,1,1,0,41.0
+AN1202,network prohibited,0.65,0.5,1,1,0,41.0
+AN1202,network prohibited,0.65,0.6,1,1,1,41.0
+AN1202,network prohibited,0.7,0.4,1,1,0,41.0
+AN1202,network prohibited,0.7,0.5,1,1,0,41.0
+AN1202,network prohibited,0.7,0.6,1,1,1,41.0
+AN1202,extended retention,0.55,0.4,1,1,0,46.0
+AN1202,extended retention,0.55,0.5,1,1,0,46.0
+AN1202,extended retention,0.55,0.6,1,1,0,46.0
+AN1202,extended retention,0.6,0.4,1,1,0,46.0
+AN1202,extended retention,0.6,0.5,1,1,0,46.0
+AN1202,extended retention,0.6,0.6,1,1,0,46.0
+AN1202,extended retention,0.65,0.4,1,1,0,121.0
+AN1202,extended retention,0.65,0.5,1,1,0,121.0
+AN1202,extended retention,0.65,0.6,1,1,0,121.0
+AN1202,extended retention,0.7,0.4,1,1,0,121.0
+AN1202,extended retention,0.7,0.5,1,1,0,121.0
+AN1202,extended retention,0.7,0.6,1,1,0,121.0

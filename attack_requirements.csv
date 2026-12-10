@@ -1,0 +1,32 @@
+strategy,analytic,case,component,source_summary,stream,atom,assumed_grade,url,accessed
+DET0551,AN1521,Password guessing,DC0002,Windows Security 4625,0,0,2,https://attack.mitre.org/detectionstrategies/DET0551/,2026-12-09
+DET0455,AN1252,PowerShell monitoring,DC0032,Sysmon process creation,1,1,2,https://attack.mitre.org/detectionstrategies/DET0455/,2026-12-09
+DET0455,AN1252,PowerShell monitoring,DC0064,PowerShell command/script events,1,1,3,https://attack.mitre.org/detectionstrategies/DET0455/,2026-12-09
+DET0455,AN1252,PowerShell monitoring,DC0034,PowerShell engine metadata,1,1,2,https://attack.mitre.org/detectionstrategies/DET0455/,2026-12-09
+DET0455,AN1252,PowerShell monitoring,DC0016,Sysmon module load,1,1,2,https://attack.mitre.org/detectionstrategies/DET0455/,2026-12-09
+DET0397,AN1113,Automated exfiltration,DC0032,Windows Security 4688,1,1,2,https://attack.mitre.org/detectionstrategies/DET0397/,2026-12-09
+DET0397,AN1113,Automated exfiltration,DC0082,Sysmon connection/DNS events,2,2,2,https://attack.mitre.org/detectionstrategies/DET0397/,2026-12-09
+DET0190,AN0543,Windows MFA modification,DC0066,Windows Security AD policy changes,0,7,2,https://attack.mitre.org/detectionstrategies/DET0190/,2026-12-09
+DET0190,AN0543,Windows MFA modification,DC0029,PowerShell script execution,1,1,3,https://attack.mitre.org/detectionstrategies/DET0190/,2026-12-09
+DET0190,AN0544,Cloud MFA modification,DC0038,Azure sign-in policy changes,0,7,2,https://attack.mitre.org/detectionstrategies/DET0190/,2026-12-09
+DET0190,AN0544,Cloud MFA modification,DC0010,M365 unified account changes,0,5,2,https://attack.mitre.org/detectionstrategies/DET0190/,2026-12-09
+DET0146,AN0411,Data destruction,DC0032,Sysmon process creation,1,1,2,https://attack.mitre.org/detectionstrategies/DET0146/,2026-12-09
+DET0146,AN0411,Data destruction,DC0039,Sysmon file creation,1,4,2,https://attack.mitre.org/detectionstrategies/DET0146/,2026-12-09
+DET0146,AN0411,Data destruction,DC0040,Sysmon file deletion,1,4,2,https://attack.mitre.org/detectionstrategies/DET0146/,2026-12-09
+DET0047,AN0130,Local email collection,DC0055,Windows Security file access events,1,4,2,https://attack.mitre.org/detectionstrategies/DET0047/,2026-12-09
+DET0047,AN0130,Local email collection,DC0032,Sysmon process creation,1,1,2,https://attack.mitre.org/detectionstrategies/DET0047/,2026-12-09
+DET0047,AN0130,Local email collection,DC0039,Sysmon file creation,1,4,2,https://attack.mitre.org/detectionstrategies/DET0047/,2026-12-09
+DET0047,AN0130,Local email collection,DC0082,Sysmon connection/DNS events,2,2,2,https://attack.mitre.org/detectionstrategies/DET0047/,2026-12-09
+DET0289,AN0802,Cloud log modification,DC0069,Azure policy audit changes,0,7,2,https://attack.mitre.org/detectionstrategies/DET0289/,2026-12-09
+DET0123,AN0342,Removable-media exfiltration,DC0032,Sysmon process creation,1,1,2,https://attack.mitre.org/detectionstrategies/DET0123/,2026-12-09
+DET0123,AN0342,Removable-media exfiltration,DC0039,Sysmon file creation,1,4,2,https://attack.mitre.org/detectionstrategies/DET0123/,2026-12-09
+DET0123,AN0342,Removable-media exfiltration,DC0055,Windows Security file access events,1,4,2,https://attack.mitre.org/detectionstrategies/DET0123/,2026-12-09
+DET0123,AN0342,Removable-media exfiltration,DC0042,Windows System drive creation,1,4,2,https://attack.mitre.org/detectionstrategies/DET0123/,2026-12-09
+DET0236,AN0655,Spearphishing attachments,DC0038,M365 unified mail delivery metadata,3,3,2,https://attack.mitre.org/detectionstrategies/DET0236/,2026-12-09
+DET0236,AN0655,Spearphishing attachments,DC0039,Sysmon file creation,1,4,2,https://attack.mitre.org/detectionstrategies/DET0236/,2026-12-09
+DET0236,AN0655,Spearphishing attachments,DC0032,Sysmon process creation,1,1,2,https://attack.mitre.org/detectionstrategies/DET0236/,2026-12-09
+DET0236,AN0655,Spearphishing attachments,DC0082,Sysmon connection/DNS events,2,2,2,https://attack.mitre.org/detectionstrategies/DET0236/,2026-12-09
+DET0107,AN0298,Spearphishing links,DC0038,M365 unified mail delivery metadata,3,3,2,https://attack.mitre.org/detectionstrategies/DET0107/,2026-12-09
+DET0107,AN0298,Spearphishing links,DC0032,Windows Security 4688,1,1,2,https://attack.mitre.org/detectionstrategies/DET0107/,2026-12-09
+DET0107,AN0298,Spearphishing links,DC0082,Sysmon connection/DNS events,2,2,2,https://attack.mitre.org/detectionstrategies/DET0107/,2026-12-09
+DET0431,AN1202,Email spoofing,DC0038,M365 message trace authentication metadata,3,3,2,https://attack.mitre.org/detectionstrategies/DET0431/,2026-12-09

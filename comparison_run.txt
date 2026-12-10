@@ -1,0 +1,5 @@
+{'method': 'Budget Gamma=0', 'trials': 2880, 'returned': 2668, 'box_certificates': 0, 'gamma2_certificates': 2, 'bounded_pass': 107, 'stress_pass': 37, 'matched_n': 2023, 'matched_mean_exposure': 17.06657}
+{'method': 'Budget Gamma=2', 'trials': 2880, 'returned': 2465, 'box_certificates': 107, 'gamma2_certificates': 2465, 'bounded_pass': 1985, 'stress_pass': 219, 'matched_n': 2023, 'matched_mean_exposure': 30.39928}
+{'method': 'Budget Gamma=4', 'trials': 2880, 'returned': 2308, 'box_certificates': 222, 'gamma2_certificates': 2308, 'bounded_pass': 2303, 'stress_pass': 532, 'matched_n': 2023, 'matched_mean_exposure': 39.94026}
+{'method': 'Budget Gamma=8', 'trials': 2880, 'returned': 2023, 'box_certificates': 2023, 'gamma2_certificates': 2023, 'bounded_pass': 2023, 'stress_pass': 824, 'matched_n': 2023, 'matched_mean_exposure': 51.16351}
+{'method': 'Greedy box cover', 'trials': 2880, 'returned': 2023, 'box_certificates': 2023, 'gamma2_certificates': 2023, 'bounded_pass': 2023, 'stress_pass': 971, 'matched_n': 2023, 'matched_mean_exposure': 57.86966}

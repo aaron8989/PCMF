@@ -1,0 +1,301 @@
+strategy,analytic,case,context,method,required_sources,returned,joint_feasible,source_proxy_pass,source_proxy_count,box_pass,joint_pass,exposure,profile
+DET0551,AN1521,Password guessing,standard,Full authorized,1,1,1,1,1,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0551,AN1521,Password guessing,standard,Minimum listed-source set,1,1,1,1,1,0,0,3.0,2:30|0:0|0:0|0:0
+DET0551,AN1521,Password guessing,standard,PCMF v2 nominal,1,1,1,1,1,0,0,3.0,2:30|0:0|0:0|0:0
+DET0551,AN1521,Password guessing,standard,PCMF v2 robust,1,1,1,1,1,1,1,8.0,3:30|0:0|0:0|0:0
+DET0551,AN1521,Password guessing,standard,PCMF conjunctive robust,1,1,1,1,1,1,1,8.0,3:30|0:0|0:0|0:0
+DET0551,AN1521,Password guessing,metadata-only,Full authorized,1,1,0,1,1,0,0,370.475,2:365|2:365|2:365|2:365
+DET0551,AN1521,Password guessing,metadata-only,Minimum listed-source set,1,1,0,1,1,0,0,3.0,2:30|0:0|0:0|0:0
+DET0551,AN1521,Password guessing,metadata-only,PCMF v2 nominal,1,1,0,1,1,0,0,3.0,2:30|0:0|0:0|0:0
+DET0551,AN1521,Password guessing,metadata-only,PCMF v2 robust,1,0,0,,,,,,
+DET0551,AN1521,Password guessing,metadata-only,PCMF conjunctive robust,1,0,0,,,,,,
+DET0551,AN1521,Password guessing,communications prohibited,Full authorized,1,1,1,1,1,1,1,501.26666666666665,3:365|3:365|3:365|0:0
+DET0551,AN1521,Password guessing,communications prohibited,Minimum listed-source set,1,1,1,1,1,0,0,3.0,2:30|0:0|0:0|0:0
+DET0551,AN1521,Password guessing,communications prohibited,PCMF v2 nominal,1,1,1,1,1,0,0,3.0,2:30|0:0|0:0|0:0
+DET0551,AN1521,Password guessing,communications prohibited,PCMF v2 robust,1,1,1,1,1,1,1,8.0,3:30|0:0|0:0|0:0
+DET0551,AN1521,Password guessing,communications prohibited,PCMF conjunctive robust,1,1,1,1,1,1,1,8.0,3:30|0:0|0:0|0:0
+DET0551,AN1521,Password guessing,network prohibited,Full authorized,1,1,1,1,1,1,1,793.2666666666668,3:365|3:365|0:0|3:365
+DET0551,AN1521,Password guessing,network prohibited,Minimum listed-source set,1,1,1,1,1,0,0,3.0,2:30|0:0|0:0|0:0
+DET0551,AN1521,Password guessing,network prohibited,PCMF v2 nominal,1,1,1,1,1,0,0,3.0,2:30|0:0|0:0|0:0
+DET0551,AN1521,Password guessing,network prohibited,PCMF v2 robust,1,1,1,1,1,1,1,8.0,3:30|0:0|0:0|0:0
+DET0551,AN1521,Password guessing,network prohibited,PCMF conjunctive robust,1,1,1,1,1,1,1,8.0,3:30|0:0|0:0|0:0
+DET0551,AN1521,Password guessing,extended retention,Full authorized,1,1,1,1,1,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0551,AN1521,Password guessing,extended retention,Minimum listed-source set,1,1,1,1,1,0,0,9.0,2:90|0:0|0:0|0:0
+DET0551,AN1521,Password guessing,extended retention,PCMF v2 nominal,1,1,1,0,0,0,0,3.0,2:30|0:0|0:0|0:0
+DET0551,AN1521,Password guessing,extended retention,PCMF v2 robust,1,1,1,0,0,1,0,8.0,3:30|0:0|0:0|0:0
+DET0551,AN1521,Password guessing,extended retention,PCMF conjunctive robust,1,1,1,1,1,1,1,24.0,3:90|0:0|0:0|0:0
+DET0455,AN1252,PowerShell monitoring,standard,Full authorized,4,1,1,1,4,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0455,AN1252,PowerShell monitoring,standard,Minimum listed-source set,4,1,1,1,4,1,1,17.15,1:30|3:30|0:0|0:0
+DET0455,AN1252,PowerShell monitoring,standard,PCMF v2 nominal,4,1,1,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0455,AN1252,PowerShell monitoring,standard,PCMF v2 robust,4,1,1,0,0,1,0,4.7683333333333335,1:30|3:7|0:0|0:0
+DET0455,AN1252,PowerShell monitoring,standard,PCMF conjunctive robust,4,1,1,1,4,1,1,17.15,1:30|3:30|0:0|0:0
+DET0455,AN1252,PowerShell monitoring,metadata-only,Full authorized,4,1,0,0,3,0,0,370.475,2:365|2:365|2:365|2:365
+DET0455,AN1252,PowerShell monitoring,metadata-only,Minimum listed-source set,4,0,0,,,,,,
+DET0455,AN1252,PowerShell monitoring,metadata-only,PCMF v2 nominal,4,1,0,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0455,AN1252,PowerShell monitoring,metadata-only,PCMF v2 robust,4,0,0,,,,,,
+DET0455,AN1252,PowerShell monitoring,metadata-only,PCMF conjunctive robust,4,0,0,,,,,,
+DET0455,AN1252,PowerShell monitoring,communications prohibited,Full authorized,4,1,1,1,4,1,1,501.26666666666665,3:365|3:365|3:365|0:0
+DET0455,AN1252,PowerShell monitoring,communications prohibited,Minimum listed-source set,4,1,1,1,4,1,1,17.15,1:30|3:30|0:0|0:0
+DET0455,AN1252,PowerShell monitoring,communications prohibited,PCMF v2 nominal,4,1,1,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0455,AN1252,PowerShell monitoring,communications prohibited,PCMF v2 robust,4,1,1,0,0,1,0,4.7683333333333335,1:30|3:7|0:0|0:0
+DET0455,AN1252,PowerShell monitoring,communications prohibited,PCMF conjunctive robust,4,1,1,1,4,1,1,17.15,1:30|3:30|0:0|0:0
+DET0455,AN1252,PowerShell monitoring,network prohibited,Full authorized,4,1,1,1,4,1,1,793.2666666666668,3:365|3:365|0:0|3:365
+DET0455,AN1252,PowerShell monitoring,network prohibited,Minimum listed-source set,4,1,1,1,4,1,1,17.15,1:30|3:30|0:0|0:0
+DET0455,AN1252,PowerShell monitoring,network prohibited,PCMF v2 nominal,4,1,1,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0455,AN1252,PowerShell monitoring,network prohibited,PCMF v2 robust,4,1,1,0,0,1,0,4.7683333333333335,1:30|3:7|0:0|0:0
+DET0455,AN1252,PowerShell monitoring,network prohibited,PCMF conjunctive robust,4,1,1,1,4,1,1,17.15,1:30|3:30|0:0|0:0
+DET0455,AN1252,PowerShell monitoring,extended retention,Full authorized,4,1,1,1,4,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0455,AN1252,PowerShell monitoring,extended retention,Minimum listed-source set,4,1,1,1,4,1,1,49.15,1:30|3:90|0:0|0:0
+DET0455,AN1252,PowerShell monitoring,extended retention,PCMF v2 nominal,4,1,1,0,0,0,0,7.15,1:30|2:30|0:0|0:0
+DET0455,AN1252,PowerShell monitoring,extended retention,PCMF v2 robust,4,1,1,0,0,1,0,17.15,1:30|3:30|0:0|0:0
+DET0455,AN1252,PowerShell monitoring,extended retention,PCMF conjunctive robust,4,1,1,1,4,1,1,49.15,1:30|3:90|0:0|0:0
+DET0397,AN1113,Automated exfiltration,standard,Full authorized,2,1,1,1,2,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0397,AN1113,Automated exfiltration,standard,Minimum listed-source set,2,1,1,1,2,0,0,13.15,1:30|2:30|2:30|0:0
+DET0397,AN1113,Automated exfiltration,standard,PCMF v2 nominal,2,1,1,0,0,0,0,3.835,1:30|2:7|2:7|0:0
+DET0397,AN1113,Automated exfiltration,standard,PCMF v2 robust,2,1,1,0,0,1,0,6.168333333333333,1:30|2:7|3:7|0:0
+DET0397,AN1113,Automated exfiltration,standard,PCMF conjunctive robust,2,1,1,1,2,1,1,23.15,1:30|2:30|3:30|0:0
+DET0397,AN1113,Automated exfiltration,metadata-only,Full authorized,2,1,0,1,2,0,0,370.475,2:365|2:365|2:365|2:365
+DET0397,AN1113,Automated exfiltration,metadata-only,Minimum listed-source set,2,1,0,1,2,0,0,13.15,1:30|2:30|2:30|0:0
+DET0397,AN1113,Automated exfiltration,metadata-only,PCMF v2 nominal,2,1,0,0,0,0,0,3.835,1:30|2:7|2:7|0:0
+DET0397,AN1113,Automated exfiltration,metadata-only,PCMF v2 robust,2,0,0,,,,,,
+DET0397,AN1113,Automated exfiltration,metadata-only,PCMF conjunctive robust,2,0,0,,,,,,
+DET0397,AN1113,Automated exfiltration,communications prohibited,Full authorized,2,1,1,1,2,1,1,501.26666666666665,3:365|3:365|3:365|0:0
+DET0397,AN1113,Automated exfiltration,communications prohibited,Minimum listed-source set,2,1,1,1,2,0,0,13.15,1:30|2:30|2:30|0:0
+DET0397,AN1113,Automated exfiltration,communications prohibited,PCMF v2 nominal,2,1,1,0,0,0,0,3.835,1:30|2:7|2:7|0:0
+DET0397,AN1113,Automated exfiltration,communications prohibited,PCMF v2 robust,2,1,1,0,0,1,0,6.168333333333333,1:30|2:7|3:7|0:0
+DET0397,AN1113,Automated exfiltration,communications prohibited,PCMF conjunctive robust,2,1,1,1,2,1,1,23.15,1:30|2:30|3:30|0:0
+DET0397,AN1113,Automated exfiltration,network prohibited,Full authorized,2,1,0,0,1,0,0,793.2666666666668,3:365|3:365|0:0|3:365
+DET0397,AN1113,Automated exfiltration,network prohibited,Minimum listed-source set,2,0,0,,,,,,
+DET0397,AN1113,Automated exfiltration,network prohibited,PCMF v2 nominal,2,1,0,0,0,0,0,4.7683333333333335,1:30|3:7|0:0|0:0
+DET0397,AN1113,Automated exfiltration,network prohibited,PCMF v2 robust,2,0,0,,,,,,
+DET0397,AN1113,Automated exfiltration,network prohibited,PCMF conjunctive robust,2,0,0,,,,,,
+DET0397,AN1113,Automated exfiltration,extended retention,Full authorized,2,1,1,1,2,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0397,AN1113,Automated exfiltration,extended retention,Minimum listed-source set,2,1,1,1,2,0,0,37.15,1:30|2:90|2:90|0:0
+DET0397,AN1113,Automated exfiltration,extended retention,PCMF v2 nominal,2,1,1,0,0,0,0,7.616666666666667,1:30|2:30|1:7|0:0
+DET0397,AN1113,Automated exfiltration,extended retention,PCMF v2 robust,2,1,1,0,0,1,0,10.883333333333335,1:30|2:30|3:7|0:0
+DET0397,AN1113,Automated exfiltration,extended retention,PCMF conjunctive robust,2,1,1,1,2,1,1,67.15,1:30|2:90|3:90|0:0
+DET0190,AN0543,Windows MFA modification,standard,Full authorized,2,1,1,1,2,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0190,AN0543,Windows MFA modification,standard,Minimum listed-source set,2,1,1,1,2,1,1,19.45,2:30|3:30|0:0|0:0
+DET0190,AN0543,Windows MFA modification,standard,PCMF v2 nominal,2,1,1,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0190,AN0543,Windows MFA modification,standard,PCMF v2 robust,2,1,1,0,0,1,0,4.7683333333333335,1:30|3:7|0:0|0:0
+DET0190,AN0543,Windows MFA modification,standard,PCMF conjunctive robust,2,1,1,1,2,1,1,19.45,2:30|3:30|0:0|0:0
+DET0190,AN0543,Windows MFA modification,metadata-only,Full authorized,2,1,0,0,1,0,0,370.475,2:365|2:365|2:365|2:365
+DET0190,AN0543,Windows MFA modification,metadata-only,Minimum listed-source set,2,0,0,,,,,,
+DET0190,AN0543,Windows MFA modification,metadata-only,PCMF v2 nominal,2,1,0,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0190,AN0543,Windows MFA modification,metadata-only,PCMF v2 robust,2,0,0,,,,,,
+DET0190,AN0543,Windows MFA modification,metadata-only,PCMF conjunctive robust,2,0,0,,,,,,
+DET0190,AN0543,Windows MFA modification,communications prohibited,Full authorized,2,1,1,1,2,1,1,501.26666666666665,3:365|3:365|3:365|0:0
+DET0190,AN0543,Windows MFA modification,communications prohibited,Minimum listed-source set,2,1,1,1,2,1,1,19.45,2:30|3:30|0:0|0:0
+DET0190,AN0543,Windows MFA modification,communications prohibited,PCMF v2 nominal,2,1,1,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0190,AN0543,Windows MFA modification,communications prohibited,PCMF v2 robust,2,1,1,0,0,1,0,4.7683333333333335,1:30|3:7|0:0|0:0
+DET0190,AN0543,Windows MFA modification,communications prohibited,PCMF conjunctive robust,2,1,1,1,2,1,1,19.45,2:30|3:30|0:0|0:0
+DET0190,AN0543,Windows MFA modification,network prohibited,Full authorized,2,1,1,1,2,1,1,793.2666666666668,3:365|3:365|0:0|3:365
+DET0190,AN0543,Windows MFA modification,network prohibited,Minimum listed-source set,2,1,1,1,2,1,1,19.45,2:30|3:30|0:0|0:0
+DET0190,AN0543,Windows MFA modification,network prohibited,PCMF v2 nominal,2,1,1,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0190,AN0543,Windows MFA modification,network prohibited,PCMF v2 robust,2,1,1,0,0,1,0,4.7683333333333335,1:30|3:7|0:0|0:0
+DET0190,AN0543,Windows MFA modification,network prohibited,PCMF conjunctive robust,2,1,1,1,2,1,1,19.45,2:30|3:30|0:0|0:0
+DET0190,AN0543,Windows MFA modification,extended retention,Full authorized,2,1,1,1,2,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0190,AN0543,Windows MFA modification,extended retention,Minimum listed-source set,2,1,1,1,2,1,1,58.35,2:90|3:90|0:0|0:0
+DET0190,AN0543,Windows MFA modification,extended retention,PCMF v2 nominal,2,1,1,0,0,0,0,4.7683333333333335,1:30|3:7|0:0|0:0
+DET0190,AN0543,Windows MFA modification,extended retention,PCMF v2 robust,2,1,1,0,1,1,0,12.838333333333335,2:90|3:7|0:0|0:0
+DET0190,AN0543,Windows MFA modification,extended retention,PCMF conjunctive robust,2,1,1,1,2,1,1,58.35,2:90|3:90|0:0|0:0
+DET0190,AN0544,Cloud MFA modification,standard,Full authorized,2,1,1,1,2,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0190,AN0544,Cloud MFA modification,standard,Minimum listed-source set,2,1,1,1,2,0,0,3.0,2:30|0:0|0:0|0:0
+DET0190,AN0544,Cloud MFA modification,standard,PCMF v2 nominal,2,1,1,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0190,AN0544,Cloud MFA modification,standard,PCMF v2 robust,2,1,1,0,0,1,0,4.7683333333333335,1:30|3:7|0:0|0:0
+DET0190,AN0544,Cloud MFA modification,standard,PCMF conjunctive robust,2,1,1,1,2,1,1,6.838333333333333,2:30|3:7|0:0|0:0
+DET0190,AN0544,Cloud MFA modification,metadata-only,Full authorized,2,1,0,1,2,0,0,370.475,2:365|2:365|2:365|2:365
+DET0190,AN0544,Cloud MFA modification,metadata-only,Minimum listed-source set,2,1,0,1,2,0,0,3.0,2:30|0:0|0:0|0:0
+DET0190,AN0544,Cloud MFA modification,metadata-only,PCMF v2 nominal,2,1,0,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0190,AN0544,Cloud MFA modification,metadata-only,PCMF v2 robust,2,0,0,,,,,,
+DET0190,AN0544,Cloud MFA modification,metadata-only,PCMF conjunctive robust,2,0,0,,,,,,
+DET0190,AN0544,Cloud MFA modification,communications prohibited,Full authorized,2,1,1,1,2,1,1,501.26666666666665,3:365|3:365|3:365|0:0
+DET0190,AN0544,Cloud MFA modification,communications prohibited,Minimum listed-source set,2,1,1,1,2,0,0,3.0,2:30|0:0|0:0|0:0
+DET0190,AN0544,Cloud MFA modification,communications prohibited,PCMF v2 nominal,2,1,1,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0190,AN0544,Cloud MFA modification,communications prohibited,PCMF v2 robust,2,1,1,0,0,1,0,4.7683333333333335,1:30|3:7|0:0|0:0
+DET0190,AN0544,Cloud MFA modification,communications prohibited,PCMF conjunctive robust,2,1,1,1,2,1,1,6.838333333333333,2:30|3:7|0:0|0:0
+DET0190,AN0544,Cloud MFA modification,network prohibited,Full authorized,2,1,1,1,2,1,1,793.2666666666668,3:365|3:365|0:0|3:365
+DET0190,AN0544,Cloud MFA modification,network prohibited,Minimum listed-source set,2,1,1,1,2,0,0,3.0,2:30|0:0|0:0|0:0
+DET0190,AN0544,Cloud MFA modification,network prohibited,PCMF v2 nominal,2,1,1,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0190,AN0544,Cloud MFA modification,network prohibited,PCMF v2 robust,2,1,1,0,0,1,0,4.7683333333333335,1:30|3:7|0:0|0:0
+DET0190,AN0544,Cloud MFA modification,network prohibited,PCMF conjunctive robust,2,1,1,1,2,1,1,6.838333333333333,2:30|3:7|0:0|0:0
+DET0190,AN0544,Cloud MFA modification,extended retention,Full authorized,2,1,1,1,2,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0190,AN0544,Cloud MFA modification,extended retention,Minimum listed-source set,2,1,1,1,2,0,0,9.0,2:90|0:0|0:0|0:0
+DET0190,AN0544,Cloud MFA modification,extended retention,PCMF v2 nominal,2,1,1,0,0,0,0,3.0,2:30|0:0|0:0|0:0
+DET0190,AN0544,Cloud MFA modification,extended retention,PCMF v2 robust,2,1,1,0,0,1,0,6.7683333333333335,1:90|3:7|0:0|0:0
+DET0190,AN0544,Cloud MFA modification,extended retention,PCMF conjunctive robust,2,1,1,1,2,1,1,12.838333333333335,2:90|3:7|0:0|0:0
+DET0146,AN0411,Data destruction,standard,Full authorized,3,1,1,1,3,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0146,AN0411,Data destruction,standard,Minimum listed-source set,3,1,1,1,3,0,0,7.15,1:30|2:30|0:0|0:0
+DET0146,AN0411,Data destruction,standard,PCMF v2 nominal,3,1,1,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0146,AN0411,Data destruction,standard,PCMF v2 robust,3,1,1,0,0,1,0,4.7683333333333335,1:30|3:7|0:0|0:0
+DET0146,AN0411,Data destruction,standard,PCMF conjunctive robust,3,1,1,1,3,1,1,17.15,1:30|3:30|0:0|0:0
+DET0146,AN0411,Data destruction,metadata-only,Full authorized,3,1,0,1,3,0,0,370.475,2:365|2:365|2:365|2:365
+DET0146,AN0411,Data destruction,metadata-only,Minimum listed-source set,3,1,0,1,3,0,0,7.15,1:30|2:30|0:0|0:0
+DET0146,AN0411,Data destruction,metadata-only,PCMF v2 nominal,3,1,0,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0146,AN0411,Data destruction,metadata-only,PCMF v2 robust,3,0,0,,,,,,
+DET0146,AN0411,Data destruction,metadata-only,PCMF conjunctive robust,3,0,0,,,,,,
+DET0146,AN0411,Data destruction,communications prohibited,Full authorized,3,1,1,1,3,1,1,501.26666666666665,3:365|3:365|3:365|0:0
+DET0146,AN0411,Data destruction,communications prohibited,Minimum listed-source set,3,1,1,1,3,0,0,7.15,1:30|2:30|0:0|0:0
+DET0146,AN0411,Data destruction,communications prohibited,PCMF v2 nominal,3,1,1,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0146,AN0411,Data destruction,communications prohibited,PCMF v2 robust,3,1,1,0,0,1,0,4.7683333333333335,1:30|3:7|0:0|0:0
+DET0146,AN0411,Data destruction,communications prohibited,PCMF conjunctive robust,3,1,1,1,3,1,1,17.15,1:30|3:30|0:0|0:0
+DET0146,AN0411,Data destruction,network prohibited,Full authorized,3,1,1,1,3,1,1,793.2666666666668,3:365|3:365|0:0|3:365
+DET0146,AN0411,Data destruction,network prohibited,Minimum listed-source set,3,1,1,1,3,0,0,7.15,1:30|2:30|0:0|0:0
+DET0146,AN0411,Data destruction,network prohibited,PCMF v2 nominal,3,1,1,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0146,AN0411,Data destruction,network prohibited,PCMF v2 robust,3,1,1,0,0,1,0,4.7683333333333335,1:30|3:7|0:0|0:0
+DET0146,AN0411,Data destruction,network prohibited,PCMF conjunctive robust,3,1,1,1,3,1,1,17.15,1:30|3:30|0:0|0:0
+DET0146,AN0411,Data destruction,extended retention,Full authorized,3,1,1,1,3,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0146,AN0411,Data destruction,extended retention,Minimum listed-source set,3,1,1,1,3,0,0,19.15,1:30|2:90|0:0|0:0
+DET0146,AN0411,Data destruction,extended retention,PCMF v2 nominal,3,1,1,0,0,0,0,7.15,1:30|2:30|0:0|0:0
+DET0146,AN0411,Data destruction,extended retention,PCMF v2 robust,3,1,1,0,0,1,0,17.15,1:30|3:30|0:0|0:0
+DET0146,AN0411,Data destruction,extended retention,PCMF conjunctive robust,3,1,1,1,3,1,1,49.15,1:30|3:90|0:0|0:0
+DET0047,AN0130,Local email collection,standard,Full authorized,4,1,1,1,4,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0047,AN0130,Local email collection,standard,Minimum listed-source set,4,1,1,1,4,0,0,13.15,1:30|2:30|2:30|0:0
+DET0047,AN0130,Local email collection,standard,PCMF v2 nominal,4,1,1,0,0,0,0,2.901666666666667,1:30|2:7|1:7|0:0
+DET0047,AN0130,Local email collection,standard,PCMF v2 robust,4,1,1,0,0,1,0,6.168333333333333,1:30|3:7|2:7|0:0
+DET0047,AN0130,Local email collection,standard,PCMF conjunctive robust,4,1,1,1,4,1,1,23.15,1:30|2:30|3:30|0:0
+DET0047,AN0130,Local email collection,metadata-only,Full authorized,4,1,0,1,4,0,0,370.475,2:365|2:365|2:365|2:365
+DET0047,AN0130,Local email collection,metadata-only,Minimum listed-source set,4,1,0,1,4,0,0,13.15,1:30|2:30|2:30|0:0
+DET0047,AN0130,Local email collection,metadata-only,PCMF v2 nominal,4,1,0,0,0,0,0,2.901666666666667,1:30|2:7|1:7|0:0
+DET0047,AN0130,Local email collection,metadata-only,PCMF v2 robust,4,0,0,,,,,,
+DET0047,AN0130,Local email collection,metadata-only,PCMF conjunctive robust,4,0,0,,,,,,
+DET0047,AN0130,Local email collection,communications prohibited,Full authorized,4,1,1,1,4,1,1,501.26666666666665,3:365|3:365|3:365|0:0
+DET0047,AN0130,Local email collection,communications prohibited,Minimum listed-source set,4,1,1,1,4,0,0,13.15,1:30|2:30|2:30|0:0
+DET0047,AN0130,Local email collection,communications prohibited,PCMF v2 nominal,4,1,1,0,0,0,0,2.901666666666667,1:30|2:7|1:7|0:0
+DET0047,AN0130,Local email collection,communications prohibited,PCMF v2 robust,4,1,1,0,0,1,0,6.168333333333333,1:30|3:7|2:7|0:0
+DET0047,AN0130,Local email collection,communications prohibited,PCMF conjunctive robust,4,1,1,1,4,1,1,23.15,1:30|2:30|3:30|0:0
+DET0047,AN0130,Local email collection,network prohibited,Full authorized,4,1,0,0,3,1,0,793.2666666666668,3:365|3:365|0:0|3:365
+DET0047,AN0130,Local email collection,network prohibited,Minimum listed-source set,4,0,0,,,,,,
+DET0047,AN0130,Local email collection,network prohibited,PCMF v2 nominal,4,1,0,0,0,0,0,4.505000000000001,2:30|2:7|0:0|0:0
+DET0047,AN0130,Local email collection,network prohibited,PCMF v2 robust,4,1,0,0,0,1,0,6.838333333333333,2:30|3:7|0:0|0:0
+DET0047,AN0130,Local email collection,network prohibited,PCMF conjunctive robust,4,0,0,,,,,,
+DET0047,AN0130,Local email collection,extended retention,Full authorized,4,1,1,1,4,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0047,AN0130,Local email collection,extended retention,Minimum listed-source set,4,1,1,1,4,0,0,37.15,1:30|2:90|2:90|0:0
+DET0047,AN0130,Local email collection,extended retention,PCMF v2 nominal,4,1,1,0,0,0,0,7.15,1:30|2:30|0:0|0:0
+DET0047,AN0130,Local email collection,extended retention,PCMF v2 robust,4,1,1,0,0,1,0,10.883333333333335,1:30|2:30|3:7|0:0
+DET0047,AN0130,Local email collection,extended retention,PCMF conjunctive robust,4,1,1,1,4,1,1,67.15,1:30|2:90|3:90|0:0
+DET0289,AN0802,Cloud log modification,standard,Full authorized,1,1,1,1,1,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0289,AN0802,Cloud log modification,standard,Minimum listed-source set,1,1,1,1,1,0,0,3.0,2:30|0:0|0:0|0:0
+DET0289,AN0802,Cloud log modification,standard,PCMF v2 nominal,1,1,1,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0289,AN0802,Cloud log modification,standard,PCMF v2 robust,1,1,1,0,0,1,0,4.7683333333333335,1:30|3:7|0:0|0:0
+DET0289,AN0802,Cloud log modification,standard,PCMF conjunctive robust,1,1,1,1,1,1,1,6.838333333333333,2:30|3:7|0:0|0:0
+DET0289,AN0802,Cloud log modification,metadata-only,Full authorized,1,1,0,1,1,0,0,370.475,2:365|2:365|2:365|2:365
+DET0289,AN0802,Cloud log modification,metadata-only,Minimum listed-source set,1,1,0,1,1,0,0,3.0,2:30|0:0|0:0|0:0
+DET0289,AN0802,Cloud log modification,metadata-only,PCMF v2 nominal,1,1,0,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0289,AN0802,Cloud log modification,metadata-only,PCMF v2 robust,1,0,0,,,,,,
+DET0289,AN0802,Cloud log modification,metadata-only,PCMF conjunctive robust,1,0,0,,,,,,
+DET0289,AN0802,Cloud log modification,communications prohibited,Full authorized,1,1,1,1,1,1,1,501.26666666666665,3:365|3:365|3:365|0:0
+DET0289,AN0802,Cloud log modification,communications prohibited,Minimum listed-source set,1,1,1,1,1,0,0,3.0,2:30|0:0|0:0|0:0
+DET0289,AN0802,Cloud log modification,communications prohibited,PCMF v2 nominal,1,1,1,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0289,AN0802,Cloud log modification,communications prohibited,PCMF v2 robust,1,1,1,0,0,1,0,4.7683333333333335,1:30|3:7|0:0|0:0
+DET0289,AN0802,Cloud log modification,communications prohibited,PCMF conjunctive robust,1,1,1,1,1,1,1,6.838333333333333,2:30|3:7|0:0|0:0
+DET0289,AN0802,Cloud log modification,network prohibited,Full authorized,1,1,1,1,1,1,1,793.2666666666668,3:365|3:365|0:0|3:365
+DET0289,AN0802,Cloud log modification,network prohibited,Minimum listed-source set,1,1,1,1,1,0,0,3.0,2:30|0:0|0:0|0:0
+DET0289,AN0802,Cloud log modification,network prohibited,PCMF v2 nominal,1,1,1,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0289,AN0802,Cloud log modification,network prohibited,PCMF v2 robust,1,1,1,0,0,1,0,4.7683333333333335,1:30|3:7|0:0|0:0
+DET0289,AN0802,Cloud log modification,network prohibited,PCMF conjunctive robust,1,1,1,1,1,1,1,6.838333333333333,2:30|3:7|0:0|0:0
+DET0289,AN0802,Cloud log modification,extended retention,Full authorized,1,1,1,1,1,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0289,AN0802,Cloud log modification,extended retention,Minimum listed-source set,1,1,1,1,1,0,0,9.0,2:90|0:0|0:0|0:0
+DET0289,AN0802,Cloud log modification,extended retention,PCMF v2 nominal,1,1,1,0,0,0,0,4.4350000000000005,1:90|2:7|0:0|0:0
+DET0289,AN0802,Cloud log modification,extended retention,PCMF v2 robust,1,1,1,0,0,1,0,6.7683333333333335,1:90|3:7|0:0|0:0
+DET0289,AN0802,Cloud log modification,extended retention,PCMF conjunctive robust,1,1,1,1,1,1,1,12.838333333333335,2:90|3:7|0:0|0:0
+DET0123,AN0342,Removable-media exfiltration,standard,Full authorized,4,1,1,1,4,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0123,AN0342,Removable-media exfiltration,standard,Minimum listed-source set,4,1,1,1,4,0,0,7.15,1:30|2:30|0:0|0:0
+DET0123,AN0342,Removable-media exfiltration,standard,PCMF v2 nominal,4,1,1,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0123,AN0342,Removable-media exfiltration,standard,PCMF v2 robust,4,1,1,0,0,1,0,4.7683333333333335,1:30|3:7|0:0|0:0
+DET0123,AN0342,Removable-media exfiltration,standard,PCMF conjunctive robust,4,1,1,1,4,1,1,17.15,1:30|3:30|0:0|0:0
+DET0123,AN0342,Removable-media exfiltration,metadata-only,Full authorized,4,1,0,1,4,0,0,370.475,2:365|2:365|2:365|2:365
+DET0123,AN0342,Removable-media exfiltration,metadata-only,Minimum listed-source set,4,1,0,1,4,0,0,7.15,1:30|2:30|0:0|0:0
+DET0123,AN0342,Removable-media exfiltration,metadata-only,PCMF v2 nominal,4,1,0,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0123,AN0342,Removable-media exfiltration,metadata-only,PCMF v2 robust,4,0,0,,,,,,
+DET0123,AN0342,Removable-media exfiltration,metadata-only,PCMF conjunctive robust,4,0,0,,,,,,
+DET0123,AN0342,Removable-media exfiltration,communications prohibited,Full authorized,4,1,1,1,4,1,1,501.26666666666665,3:365|3:365|3:365|0:0
+DET0123,AN0342,Removable-media exfiltration,communications prohibited,Minimum listed-source set,4,1,1,1,4,0,0,7.15,1:30|2:30|0:0|0:0
+DET0123,AN0342,Removable-media exfiltration,communications prohibited,PCMF v2 nominal,4,1,1,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0123,AN0342,Removable-media exfiltration,communications prohibited,PCMF v2 robust,4,1,1,0,0,1,0,4.7683333333333335,1:30|3:7|0:0|0:0
+DET0123,AN0342,Removable-media exfiltration,communications prohibited,PCMF conjunctive robust,4,1,1,1,4,1,1,17.15,1:30|3:30|0:0|0:0
+DET0123,AN0342,Removable-media exfiltration,network prohibited,Full authorized,4,1,1,1,4,1,1,793.2666666666668,3:365|3:365|0:0|3:365
+DET0123,AN0342,Removable-media exfiltration,network prohibited,Minimum listed-source set,4,1,1,1,4,0,0,7.15,1:30|2:30|0:0|0:0
+DET0123,AN0342,Removable-media exfiltration,network prohibited,PCMF v2 nominal,4,1,1,0,0,0,0,2.435,1:30|2:7|0:0|0:0
+DET0123,AN0342,Removable-media exfiltration,network prohibited,PCMF v2 robust,4,1,1,0,0,1,0,4.7683333333333335,1:30|3:7|0:0|0:0
+DET0123,AN0342,Removable-media exfiltration,network prohibited,PCMF conjunctive robust,4,1,1,1,4,1,1,17.15,1:30|3:30|0:0|0:0
+DET0123,AN0342,Removable-media exfiltration,extended retention,Full authorized,4,1,1,1,4,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0123,AN0342,Removable-media exfiltration,extended retention,Minimum listed-source set,4,1,1,1,4,0,0,19.15,1:30|2:90|0:0|0:0
+DET0123,AN0342,Removable-media exfiltration,extended retention,PCMF v2 nominal,4,1,1,0,0,0,0,7.15,1:30|2:30|0:0|0:0
+DET0123,AN0342,Removable-media exfiltration,extended retention,PCMF v2 robust,4,1,1,0,0,1,0,17.15,1:30|3:30|0:0|0:0
+DET0123,AN0342,Removable-media exfiltration,extended retention,PCMF conjunctive robust,4,1,1,1,4,1,1,49.15,1:30|3:90|0:0|0:0
+DET0236,AN0655,Spearphishing attachments,standard,Full authorized,4,1,1,1,4,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0236,AN0655,Spearphishing attachments,standard,Minimum listed-source set,4,1,1,1,4,0,0,28.15,1:30|2:30|2:30|2:30
+DET0236,AN0655,Spearphishing attachments,standard,PCMF v2 nominal,4,1,1,0,0,0,0,5.001666666666667,1:30|2:7|2:7|1:7
+DET0236,AN0655,Spearphishing attachments,standard,PCMF v2 robust,4,1,1,0,0,1,0,11.738333333333333,2:30|3:7|2:7|2:7
+DET0236,AN0655,Spearphishing attachments,standard,PCMF conjunctive robust,4,1,1,1,4,1,1,38.15,1:30|2:30|3:30|2:30
+DET0236,AN0655,Spearphishing attachments,metadata-only,Full authorized,4,1,0,1,4,0,0,370.475,2:365|2:365|2:365|2:365
+DET0236,AN0655,Spearphishing attachments,metadata-only,Minimum listed-source set,4,1,0,1,4,0,0,28.15,1:30|2:30|2:30|2:30
+DET0236,AN0655,Spearphishing attachments,metadata-only,PCMF v2 nominal,4,1,0,0,0,0,0,5.001666666666667,1:30|2:7|2:7|1:7
+DET0236,AN0655,Spearphishing attachments,metadata-only,PCMF v2 robust,4,0,0,,,,,,
+DET0236,AN0655,Spearphishing attachments,metadata-only,PCMF conjunctive robust,4,0,0,,,,,,
+DET0236,AN0655,Spearphishing attachments,communications prohibited,Full authorized,4,1,0,0,3,0,0,501.26666666666665,3:365|3:365|3:365|0:0
+DET0236,AN0655,Spearphishing attachments,communications prohibited,Minimum listed-source set,4,0,0,,,,,,
+DET0236,AN0655,Spearphishing attachments,communications prohibited,PCMF v2 nominal,4,1,0,0,0,0,0,6.168333333333333,1:30|3:7|2:7|0:0
+DET0236,AN0655,Spearphishing attachments,communications prohibited,PCMF v2 robust,4,0,0,,,,,,
+DET0236,AN0655,Spearphishing attachments,communications prohibited,PCMF conjunctive robust,4,0,0,,,,,,
+DET0236,AN0655,Spearphishing attachments,network prohibited,Full authorized,4,1,0,0,3,1,0,793.2666666666668,3:365|3:365|0:0|3:365
+DET0236,AN0655,Spearphishing attachments,network prohibited,Minimum listed-source set,4,0,0,,,,,,
+DET0236,AN0655,Spearphishing attachments,network prohibited,PCMF v2 nominal,4,1,0,0,0,0,0,5.9350000000000005,1:30|3:7|0:0|1:7
+DET0236,AN0655,Spearphishing attachments,network prohibited,PCMF v2 robust,4,1,0,0,1,1,0,19.768333333333334,1:30|3:7|0:0|2:30
+DET0236,AN0655,Spearphishing attachments,network prohibited,PCMF conjunctive robust,4,0,0,,,,,,
+DET0236,AN0655,Spearphishing attachments,extended retention,Full authorized,4,1,1,1,4,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0236,AN0655,Spearphishing attachments,extended retention,Minimum listed-source set,4,1,1,1,4,0,0,82.15,1:30|2:90|2:90|2:90
+DET0236,AN0655,Spearphishing attachments,extended retention,PCMF v2 nominal,4,1,1,0,0,0,0,9.716666666666667,1:30|2:30|2:7|1:7
+DET0236,AN0655,Spearphishing attachments,extended retention,PCMF v2 robust,4,1,1,0,0,1,0,21.716666666666665,1:90|3:30|2:7|1:7
+DET0236,AN0655,Spearphishing attachments,extended retention,PCMF conjunctive robust,4,1,1,1,4,1,1,112.15,1:30|2:90|3:90|2:90
+DET0107,AN0298,Spearphishing links,standard,Full authorized,3,1,1,1,3,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0107,AN0298,Spearphishing links,standard,Minimum listed-source set,3,1,1,1,3,0,0,28.15,1:30|2:30|2:30|2:30
+DET0107,AN0298,Spearphishing links,standard,PCMF v2 nominal,3,1,1,0,0,0,0,7.001666666666668,1:90|2:7|2:7|1:7
+DET0107,AN0298,Spearphishing links,standard,PCMF v2 robust,3,1,1,0,0,1,0,12.001666666666667,1:30|3:7|3:7|2:7
+DET0107,AN0298,Spearphishing links,standard,PCMF conjunctive robust,3,1,1,1,3,1,1,38.15,1:30|2:30|3:30|2:30
+DET0107,AN0298,Spearphishing links,metadata-only,Full authorized,3,1,0,1,3,0,0,370.475,2:365|2:365|2:365|2:365
+DET0107,AN0298,Spearphishing links,metadata-only,Minimum listed-source set,3,1,0,1,3,0,0,28.15,1:30|2:30|2:30|2:30
+DET0107,AN0298,Spearphishing links,metadata-only,PCMF v2 nominal,3,1,0,0,0,0,0,7.001666666666668,1:90|2:7|2:7|1:7
+DET0107,AN0298,Spearphishing links,metadata-only,PCMF v2 robust,3,0,0,,,,,,
+DET0107,AN0298,Spearphishing links,metadata-only,PCMF conjunctive robust,3,0,0,,,,,,
+DET0107,AN0298,Spearphishing links,communications prohibited,Full authorized,3,1,0,0,2,0,0,501.26666666666665,3:365|3:365|3:365|0:0
+DET0107,AN0298,Spearphishing links,communications prohibited,Minimum listed-source set,3,0,0,,,,,,
+DET0107,AN0298,Spearphishing links,communications prohibited,PCMF v2 nominal,3,1,0,0,0,0,0,8.501666666666667,1:30|3:7|3:7|0:0
+DET0107,AN0298,Spearphishing links,communications prohibited,PCMF v2 robust,3,0,0,,,,,,
+DET0107,AN0298,Spearphishing links,communications prohibited,PCMF conjunctive robust,3,0,0,,,,,,
+DET0107,AN0298,Spearphishing links,network prohibited,Full authorized,3,1,0,0,2,1,0,793.2666666666668,3:365|3:365|0:0|3:365
+DET0107,AN0298,Spearphishing links,network prohibited,Minimum listed-source set,3,0,0,,,,,,
+DET0107,AN0298,Spearphishing links,network prohibited,PCMF v2 nominal,3,1,0,0,0,0,0,8.268333333333334,1:30|3:7|0:0|2:7
+DET0107,AN0298,Spearphishing links,network prohibited,PCMF v2 robust,3,1,0,0,1,1,0,26.483333333333334,1:30|3:30|0:0|3:7
+DET0107,AN0298,Spearphishing links,network prohibited,PCMF conjunctive robust,3,0,0,,,,,,
+DET0107,AN0298,Spearphishing links,extended retention,Full authorized,3,1,1,1,3,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0107,AN0298,Spearphishing links,extended retention,Minimum listed-source set,3,1,1,1,3,0,0,82.15,1:30|2:90|2:90|2:90
+DET0107,AN0298,Spearphishing links,extended retention,PCMF v2 nominal,3,1,1,0,0,0,0,11.716666666666667,1:90|2:30|2:7|1:7
+DET0107,AN0298,Spearphishing links,extended retention,PCMF v2 robust,3,1,1,0,0,1,0,25.883333333333333,1:30|2:30|3:7|2:30
+DET0107,AN0298,Spearphishing links,extended retention,PCMF conjunctive robust,3,1,1,1,3,1,1,112.15,1:30|2:90|3:90|2:90
+DET0431,AN1202,Email spoofing,standard,Full authorized,1,1,1,1,1,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0431,AN1202,Email spoofing,standard,Minimum listed-source set,1,1,1,1,1,0,0,16.0,1:30|0:0|0:0|2:30
+DET0431,AN1202,Email spoofing,standard,PCMF v2 nominal,1,1,1,0,0,0,0,4.5,1:30|0:0|0:0|2:7
+DET0431,AN1202,Email spoofing,standard,PCMF v2 robust,1,1,1,0,0,1,0,10.333333333333334,1:30|0:0|0:0|3:7
+DET0431,AN1202,Email spoofing,standard,PCMF conjunctive robust,1,1,1,1,1,1,1,41.0,1:30|0:0|0:0|3:30
+DET0431,AN1202,Email spoofing,metadata-only,Full authorized,1,1,0,1,1,0,0,370.475,2:365|2:365|2:365|2:365
+DET0431,AN1202,Email spoofing,metadata-only,Minimum listed-source set,1,1,0,1,1,0,0,16.0,1:30|0:0|0:0|2:30
+DET0431,AN1202,Email spoofing,metadata-only,PCMF v2 nominal,1,1,0,0,0,0,0,4.5,1:30|0:0|0:0|2:7
+DET0431,AN1202,Email spoofing,metadata-only,PCMF v2 robust,1,0,0,,,,,,
+DET0431,AN1202,Email spoofing,metadata-only,PCMF conjunctive robust,1,0,0,,,,,,
+DET0431,AN1202,Email spoofing,communications prohibited,Full authorized,1,1,0,0,0,0,0,501.26666666666665,3:365|3:365|3:365|0:0
+DET0431,AN1202,Email spoofing,communications prohibited,Minimum listed-source set,1,0,0,,,,,,
+DET0431,AN1202,Email spoofing,communications prohibited,PCMF v2 nominal,1,0,0,,,,,,
+DET0431,AN1202,Email spoofing,communications prohibited,PCMF v2 robust,1,0,0,,,,,,
+DET0431,AN1202,Email spoofing,communications prohibited,PCMF conjunctive robust,1,0,0,,,,,,
+DET0431,AN1202,Email spoofing,network prohibited,Full authorized,1,1,1,1,1,1,1,793.2666666666668,3:365|3:365|0:0|3:365
+DET0431,AN1202,Email spoofing,network prohibited,Minimum listed-source set,1,1,1,1,1,0,0,16.0,1:30|0:0|0:0|2:30
+DET0431,AN1202,Email spoofing,network prohibited,PCMF v2 nominal,1,1,1,0,0,0,0,4.5,1:30|0:0|0:0|2:7
+DET0431,AN1202,Email spoofing,network prohibited,PCMF v2 robust,1,1,1,0,0,1,0,10.333333333333334,1:30|0:0|0:0|3:7
+DET0431,AN1202,Email spoofing,network prohibited,PCMF conjunctive robust,1,1,1,1,1,1,1,41.0,1:30|0:0|0:0|3:30
+DET0431,AN1202,Email spoofing,extended retention,Full authorized,1,1,1,1,1,1,1,987.9333333333333,3:365|3:365|3:365|3:365
+DET0431,AN1202,Email spoofing,extended retention,Minimum listed-source set,1,1,1,1,1,0,0,46.0,1:30|0:0|0:0|2:90
+DET0431,AN1202,Email spoofing,extended retention,PCMF v2 nominal,1,1,1,0,0,0,0,16.0,1:30|0:0|0:0|2:30
+DET0431,AN1202,Email spoofing,extended retention,PCMF v2 robust,1,1,1,0,0,1,0,41.0,1:30|0:0|0:0|3:30
+DET0431,AN1202,Email spoofing,extended retention,PCMF conjunctive robust,1,1,1,1,1,1,1,121.0,1:30|0:0|0:0|3:90

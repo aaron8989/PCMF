@@ -1,0 +1,87 @@
+{
+  "SILRAD": {
+    "source_train": 39999,
+    "source_test": 156841,
+    "all_rows": 196840,
+    "all_labels": {
+      "0": 176130,
+      "1": 20710
+    },
+    "train_labels": {
+      "0": 38818,
+      "1": 1181
+    },
+    "test_labels": {
+      "0": 137312,
+      "1": 19529
+    },
+    "overlap_removed": 505,
+    "overlap_labels": {
+      "1": 324,
+      "0": 181
+    },
+    "fit_labels": {
+      "0": 28491,
+      "1": 868
+    },
+    "validation_labels": {
+      "0": 10327,
+      "1": 313
+    },
+    "holdout_labels": {
+      "0": 137131,
+      "1": 19205
+    },
+    "train_exact_duplicates": 7683,
+    "test_exact_duplicates": 15540,
+    "source_md5": "05a032e64076721bd42c5e63288b0baa",
+    "selected": "artifact+content"
+  },
+  "LMD": {
+    "rows": 1777930,
+    "labels": {
+      "0": 1611637,
+      "1": 110746,
+      "2": 55547
+    },
+    "fit_labels": {
+      "0": 1582713,
+      "1": 110746,
+      "2": 47839
+    },
+    "validation_labels": {
+      "0": 17579,
+      "2": 4932
+    },
+    "holdout_labels": {
+      "0": 11345,
+      "2": 2776
+    },
+    "split": "fit through 2022 week 49; validation 2022 weeks 50\u201352; holdout 2023 weeks 1\u20132",
+    "file_sha256": "9f9f5e78d546576c80c6e3d442e354b7a112423c196ee87bd57238da192664b9",
+    "actual_fit_labels": {
+      "1": 110746,
+      "0": 100000,
+      "2": 47839
+    },
+    "selected": null
+  },
+  "APT": {
+    "rows": 102011,
+    "source_partitions": 16,
+    "duplicate_source_keys": 0,
+    "attribution": {
+      "SHARED-WEAK": 89820,
+      "NARROWED": 5913,
+      "UNRESOLVED": 5905,
+      "UNIQUE-MATCH": 373
+    },
+    "derived_label": {
+      "technique-tagged": 63491,
+      "untagged": 38392,
+      "technique-unmatched": 86,
+      "NA": 42
+    },
+    "manager_rows": 962
+  }
+}

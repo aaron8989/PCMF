@@ -1,0 +1,10 @@
+organization,floor,published_choice,published_coverage,published_cost,published_pass,hard_floor_choice,hard_floor_coverage,hard_floor_cost
+A,0.5,MDO,0.2156448202959831,2,False,ESS+MDO,0.6575052854122622,23.8
+A,0.75,MDO,0.2156448202959831,2,False,infeasible,,
+A,0.9,MDO,0.2156448202959831,2,False,infeasible,,
+B,0.5,AS+MDO+MEMS,0.678646934460888,35.62,True,ESS+MDO,0.6575052854122622,4.18
+B,0.75,AS+MDO+MEMS,0.678646934460888,35.62,False,infeasible,,
+B,0.9,AS+MDO+MEMS,0.678646934460888,35.62,False,infeasible,,
+C,0.5,AS+MDO,0.587737843551797,26.6,True,ESS+MDO,0.6575052854122622,12.9
+C,0.75,AS+MDO,0.587737843551797,26.6,False,infeasible,,
+C,0.9,AS+MDO,0.587737843551797,26.6,False,infeasible,,

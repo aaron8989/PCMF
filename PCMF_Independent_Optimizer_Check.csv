@@ -1,0 +1,2881 @@
+case,trial,return_agrees,optimal_objective_agrees,profile_agrees
+Identity compromise / standard,0,True,True,True
+Identity compromise / standard,1,True,True,True
+Identity compromise / standard,2,True,True,True
+Identity compromise / standard,3,True,True,True
+Identity compromise / standard,4,True,True,True
+Identity compromise / standard,5,True,True,True
+Identity compromise / standard,6,True,True,True
+Identity compromise / standard,7,True,True,True
+Identity compromise / standard,8,True,True,True
+Identity compromise / standard,9,True,True,True
+Identity compromise / standard,10,True,True,True
+Identity compromise / standard,11,True,True,True
+Identity compromise / standard,12,True,True,True
+Identity compromise / standard,13,True,True,True
+Identity compromise / standard,14,True,True,True
+Identity compromise / standard,15,True,True,True
+Identity compromise / standard,16,True,True,True
+Identity compromise / standard,17,True,True,True
+Identity compromise / standard,18,True,True,True
+Identity compromise / standard,19,True,True,True
+Identity compromise / standard,20,True,True,True
+Identity compromise / standard,21,True,True,True
+Identity compromise / standard,22,True,True,True
+Identity compromise / standard,23,True,True,True
+Identity compromise / standard,24,True,True,True
+Identity compromise / standard,25,True,True,True
+Identity compromise / standard,26,True,True,True
+Identity compromise / standard,27,True,True,True
+Identity compromise / standard,28,True,True,True
+Identity compromise / standard,29,True,True,True
+Identity compromise / standard,30,True,True,True
+Identity compromise / standard,31,True,True,True
+Identity compromise / standard,32,True,True,True
+Identity compromise / standard,33,True,True,True
+Identity compromise / standard,34,True,True,True
+Identity compromise / standard,35,True,True,True
+Identity compromise / standard,36,True,True,True
+Identity compromise / standard,37,True,True,True
+Identity compromise / standard,38,True,True,True
+Identity compromise / standard,39,True,True,True
+Identity compromise / standard,40,True,True,True
+Identity compromise / standard,41,True,True,True
+Identity compromise / standard,42,True,True,True
+Identity compromise / standard,43,True,True,True
+Identity compromise / standard,44,True,True,True
+Identity compromise / standard,45,True,True,True
+Identity compromise / standard,46,True,True,True
+Identity compromise / standard,47,True,True,True
+Identity compromise / standard,48,True,True,True
+Identity compromise / standard,49,True,True,True
+Identity compromise / standard,50,True,True,True
+Identity compromise / standard,51,True,True,True
+Identity compromise / standard,52,True,True,True
+Identity compromise / standard,53,True,True,True
+Identity compromise / standard,54,True,True,True
+Identity compromise / standard,55,True,True,True
+Identity compromise / standard,56,True,True,True
+Identity compromise / standard,57,True,True,True
+Identity compromise / standard,58,True,True,True
+Identity compromise / standard,59,True,True,True
+Identity compromise / standard,60,True,True,True
+Identity compromise / standard,61,True,True,True
+Identity compromise / standard,62,True,True,True
+Identity compromise / standard,63,True,True,True
+Identity compromise / standard,64,True,True,True
+Identity compromise / standard,65,True,True,True
+Identity compromise / standard,66,True,True,True
+Identity compromise / standard,67,True,True,True
+Identity compromise / standard,68,True,True,True
+Identity compromise / standard,69,True,True,True
+Identity compromise / standard,70,True,True,True
+Identity compromise / standard,71,True,True,True
+Identity compromise / standard,72,True,True,True
+Identity compromise / standard,73,True,True,True
+Identity compromise / standard,74,True,True,True
+Identity compromise / standard,75,True,True,True
+Identity compromise / standard,76,True,True,True
+Identity compromise / standard,77,True,True,True
+Identity compromise / standard,78,True,True,True
+Identity compromise / standard,79,True,True,True
+Identity compromise / standard,80,True,True,True
+Identity compromise / standard,81,True,True,True
+Identity compromise / standard,82,True,True,True
+Identity compromise / standard,83,True,True,True
+Identity compromise / standard,84,True,True,True
+Identity compromise / standard,85,True,True,True
+Identity compromise / standard,86,True,True,True
+Identity compromise / standard,87,True,True,True
+Identity compromise / standard,88,True,True,True
+Identity compromise / standard,89,True,True,True
+Identity compromise / standard,90,True,True,True
+Identity compromise / standard,91,True,True,True
+Identity compromise / standard,92,True,True,True
+Identity compromise / standard,93,True,True,True
+Identity compromise / standard,94,True,True,True
+Identity compromise / standard,95,True,True,True
+Identity compromise / standard,96,True,True,True
+Identity compromise / standard,97,True,True,True
+Identity compromise / standard,98,True,True,True
+Identity compromise / standard,99,True,True,True
+Identity compromise / standard,100,True,True,True
+Identity compromise / standard,101,True,True,True
+Identity compromise / standard,102,True,True,True
+Identity compromise / standard,103,True,True,True
+Identity compromise / standard,104,True,True,True
+Identity compromise / standard,105,True,True,True
+Identity compromise / standard,106,True,True,True
+Identity compromise / standard,107,True,True,True
+Identity compromise / standard,108,True,True,True
+Identity compromise / standard,109,True,True,True
+Identity compromise / standard,110,True,True,True
+Identity compromise / standard,111,True,True,True
+Identity compromise / standard,112,True,True,True
+Identity compromise / standard,113,True,True,True
+Identity compromise / standard,114,True,True,True
+Identity compromise / standard,115,True,True,True
+Identity compromise / standard,116,True,True,True
+Identity compromise / standard,117,True,True,True
+Identity compromise / standard,118,True,True,True
+Identity compromise / standard,119,True,True,True
+Identity compromise / restricted,0,True,True,True
+Identity compromise / restricted,1,True,True,True
+Identity compromise / restricted,2,True,True,True
+Identity compromise / restricted,3,True,True,True
+Identity compromise / restricted,4,True,True,True
+Identity compromise / restricted,5,True,True,True
+Identity compromise / restricted,6,True,True,True
+Identity compromise / restricted,7,True,True,True
+Identity compromise / restricted,8,True,True,True
+Identity compromise / restricted,9,True,True,True
+Identity compromise / restricted,10,True,True,True
+Identity compromise / restricted,11,True,True,True
+Identity compromise / restricted,12,True,True,True
+Identity compromise / restricted,13,True,True,True
+Identity compromise / restricted,14,True,True,True
+Identity compromise / restricted,15,True,True,True
+Identity compromise / restricted,16,True,True,True
+Identity compromise / restricted,17,True,True,True
+Identity compromise / restricted,18,True,True,True
+Identity compromise / restricted,19,True,True,True
+Identity compromise / restricted,20,True,True,True
+Identity compromise / restricted,21,True,True,True
+Identity compromise / restricted,22,True,True,True
+Identity compromise / restricted,23,True,True,True
+Identity compromise / restricted,24,True,True,True
+Identity compromise / restricted,25,True,True,True
+Identity compromise / restricted,26,True,True,True
+Identity compromise / restricted,27,True,True,True
+Identity compromise / restricted,28,True,True,True
+Identity compromise / restricted,29,True,True,True
+Identity compromise / restricted,30,True,True,True
+Identity compromise / restricted,31,True,True,True
+Identity compromise / restricted,32,True,True,True
+Identity compromise / restricted,33,True,True,True
+Identity compromise / restricted,34,True,True,True
+Identity compromise / restricted,35,True,True,True
+Identity compromise / restricted,36,True,True,True
+Identity compromise / restricted,37,True,True,True
+Identity compromise / restricted,38,True,True,True
+Identity compromise / restricted,39,True,True,True
+Identity compromise / restricted,40,True,True,True
+Identity compromise / restricted,41,True,True,True
+Identity compromise / restricted,42,True,True,True
+Identity compromise / restricted,43,True,True,True
+Identity compromise / restricted,44,True,True,True
+Identity compromise / restricted,45,True,True,True
+Identity compromise / restricted,46,True,True,True
+Identity compromise / restricted,47,True,True,True
+Identity compromise / restricted,48,True,True,True
+Identity compromise / restricted,49,True,True,True
+Identity compromise / restricted,50,True,True,True
+Identity compromise / restricted,51,True,True,True
+Identity compromise / restricted,52,True,True,True
+Identity compromise / restricted,53,True,True,True
+Identity compromise / restricted,54,True,True,True
+Identity compromise / restricted,55,True,True,True
+Identity compromise / restricted,56,True,True,True
+Identity compromise / restricted,57,True,True,True
+Identity compromise / restricted,58,True,True,True
+Identity compromise / restricted,59,True,True,True
+Identity compromise / restricted,60,True,True,True
+Identity compromise / restricted,61,True,True,True
+Identity compromise / restricted,62,True,True,True
+Identity compromise / restricted,63,True,True,True
+Identity compromise / restricted,64,True,True,True
+Identity compromise / restricted,65,True,True,True
+Identity compromise / restricted,66,True,True,True
+Identity compromise / restricted,67,True,True,True
+Identity compromise / restricted,68,True,True,True
+Identity compromise / restricted,69,True,True,True
+Identity compromise / restricted,70,True,True,True
+Identity compromise / restricted,71,True,True,True
+Identity compromise / restricted,72,True,True,True
+Identity compromise / restricted,73,True,True,True
+Identity compromise / restricted,74,True,True,True
+Identity compromise / restricted,75,True,True,True
+Identity compromise / restricted,76,True,True,True
+Identity compromise / restricted,77,True,True,True
+Identity compromise / restricted,78,True,True,True
+Identity compromise / restricted,79,True,True,True
+Identity compromise / restricted,80,True,True,True
+Identity compromise / restricted,81,True,True,True
+Identity compromise / restricted,82,True,True,True
+Identity compromise / restricted,83,True,True,True
+Identity compromise / restricted,84,True,True,True
+Identity compromise / restricted,85,True,True,True
+Identity compromise / restricted,86,True,True,True
+Identity compromise / restricted,87,True,True,True
+Identity compromise / restricted,88,True,True,True
+Identity compromise / restricted,89,True,True,True
+Identity compromise / restricted,90,True,True,True
+Identity compromise / restricted,91,True,True,True
+Identity compromise / restricted,92,True,True,True
+Identity compromise / restricted,93,True,True,True
+Identity compromise / restricted,94,True,True,True
+Identity compromise / restricted,95,True,True,True
+Identity compromise / restricted,96,True,True,True
+Identity compromise / restricted,97,True,True,True
+Identity compromise / restricted,98,True,True,True
+Identity compromise / restricted,99,True,True,True
+Identity compromise / restricted,100,True,True,True
+Identity compromise / restricted,101,True,True,True
+Identity compromise / restricted,102,True,True,True
+Identity compromise / restricted,103,True,True,True
+Identity compromise / restricted,104,True,True,True
+Identity compromise / restricted,105,True,True,True
+Identity compromise / restricted,106,True,True,True
+Identity compromise / restricted,107,True,True,True
+Identity compromise / restricted,108,True,True,True
+Identity compromise / restricted,109,True,True,True
+Identity compromise / restricted,110,True,True,True
+Identity compromise / restricted,111,True,True,True
+Identity compromise / restricted,112,True,True,True
+Identity compromise / restricted,113,True,True,True
+Identity compromise / restricted,114,True,True,True
+Identity compromise / restricted,115,True,True,True
+Identity compromise / restricted,116,True,True,True
+Identity compromise / restricted,117,True,True,True
+Identity compromise / restricted,118,True,True,True
+Identity compromise / restricted,119,True,True,True
+Identity compromise / high demand,0,True,True,True
+Identity compromise / high demand,1,True,True,True
+Identity compromise / high demand,2,True,True,True
+Identity compromise / high demand,3,True,True,True
+Identity compromise / high demand,4,True,True,True
+Identity compromise / high demand,5,True,True,True
+Identity compromise / high demand,6,True,True,True
+Identity compromise / high demand,7,True,True,True
+Identity compromise / high demand,8,True,True,True
+Identity compromise / high demand,9,True,True,True
+Identity compromise / high demand,10,True,True,True
+Identity compromise / high demand,11,True,True,True
+Identity compromise / high demand,12,True,True,True
+Identity compromise / high demand,13,True,True,True
+Identity compromise / high demand,14,True,True,True
+Identity compromise / high demand,15,True,True,True
+Identity compromise / high demand,16,True,True,True
+Identity compromise / high demand,17,True,True,True
+Identity compromise / high demand,18,True,True,True
+Identity compromise / high demand,19,True,True,True
+Identity compromise / high demand,20,True,True,True
+Identity compromise / high demand,21,True,True,True
+Identity compromise / high demand,22,True,True,True
+Identity compromise / high demand,23,True,True,True
+Identity compromise / high demand,24,True,True,True
+Identity compromise / high demand,25,True,True,True
+Identity compromise / high demand,26,True,True,True
+Identity compromise / high demand,27,True,True,True
+Identity compromise / high demand,28,True,True,True
+Identity compromise / high demand,29,True,True,True
+Identity compromise / high demand,30,True,True,True
+Identity compromise / high demand,31,True,True,True
+Identity compromise / high demand,32,True,True,True
+Identity compromise / high demand,33,True,True,True
+Identity compromise / high demand,34,True,True,True
+Identity compromise / high demand,35,True,True,True
+Identity compromise / high demand,36,True,True,True
+Identity compromise / high demand,37,True,True,True
+Identity compromise / high demand,38,True,True,True
+Identity compromise / high demand,39,True,True,True
+Identity compromise / high demand,40,True,True,True
+Identity compromise / high demand,41,True,True,True
+Identity compromise / high demand,42,True,True,True
+Identity compromise / high demand,43,True,True,True
+Identity compromise / high demand,44,True,True,True
+Identity compromise / high demand,45,True,True,True
+Identity compromise / high demand,46,True,True,True
+Identity compromise / high demand,47,True,True,True
+Identity compromise / high demand,48,True,True,True
+Identity compromise / high demand,49,True,True,True
+Identity compromise / high demand,50,True,True,True
+Identity compromise / high demand,51,True,True,True
+Identity compromise / high demand,52,True,True,True
+Identity compromise / high demand,53,True,True,True
+Identity compromise / high demand,54,True,True,True
+Identity compromise / high demand,55,True,True,True
+Identity compromise / high demand,56,True,True,True
+Identity compromise / high demand,57,True,True,True
+Identity compromise / high demand,58,True,True,True
+Identity compromise / high demand,59,True,True,True
+Identity compromise / high demand,60,True,True,True
+Identity compromise / high demand,61,True,True,True
+Identity compromise / high demand,62,True,True,True
+Identity compromise / high demand,63,True,True,True
+Identity compromise / high demand,64,True,True,True
+Identity compromise / high demand,65,True,True,True
+Identity compromise / high demand,66,True,True,True
+Identity compromise / high demand,67,True,True,True
+Identity compromise / high demand,68,True,True,True
+Identity compromise / high demand,69,True,True,True
+Identity compromise / high demand,70,True,True,True
+Identity compromise / high demand,71,True,True,True
+Identity compromise / high demand,72,True,True,True
+Identity compromise / high demand,73,True,True,True
+Identity compromise / high demand,74,True,True,True
+Identity compromise / high demand,75,True,True,True
+Identity compromise / high demand,76,True,True,True
+Identity compromise / high demand,77,True,True,True
+Identity compromise / high demand,78,True,True,True
+Identity compromise / high demand,79,True,True,True
+Identity compromise / high demand,80,True,True,True
+Identity compromise / high demand,81,True,True,True
+Identity compromise / high demand,82,True,True,True
+Identity compromise / high demand,83,True,True,True
+Identity compromise / high demand,84,True,True,True
+Identity compromise / high demand,85,True,True,True
+Identity compromise / high demand,86,True,True,True
+Identity compromise / high demand,87,True,True,True
+Identity compromise / high demand,88,True,True,True
+Identity compromise / high demand,89,True,True,True
+Identity compromise / high demand,90,True,True,True
+Identity compromise / high demand,91,True,True,True
+Identity compromise / high demand,92,True,True,True
+Identity compromise / high demand,93,True,True,True
+Identity compromise / high demand,94,True,True,True
+Identity compromise / high demand,95,True,True,True
+Identity compromise / high demand,96,True,True,True
+Identity compromise / high demand,97,True,True,True
+Identity compromise / high demand,98,True,True,True
+Identity compromise / high demand,99,True,True,True
+Identity compromise / high demand,100,True,True,True
+Identity compromise / high demand,101,True,True,True
+Identity compromise / high demand,102,True,True,True
+Identity compromise / high demand,103,True,True,True
+Identity compromise / high demand,104,True,True,True
+Identity compromise / high demand,105,True,True,True
+Identity compromise / high demand,106,True,True,True
+Identity compromise / high demand,107,True,True,True
+Identity compromise / high demand,108,True,True,True
+Identity compromise / high demand,109,True,True,True
+Identity compromise / high demand,110,True,True,True
+Identity compromise / high demand,111,True,True,True
+Identity compromise / high demand,112,True,True,True
+Identity compromise / high demand,113,True,True,True
+Identity compromise / high demand,114,True,True,True
+Identity compromise / high demand,115,True,True,True
+Identity compromise / high demand,116,True,True,True
+Identity compromise / high demand,117,True,True,True
+Identity compromise / high demand,118,True,True,True
+Identity compromise / high demand,119,True,True,True
+Phishing / standard,0,True,True,True
+Phishing / standard,1,True,True,True
+Phishing / standard,2,True,True,True
+Phishing / standard,3,True,True,True
+Phishing / standard,4,True,True,True
+Phishing / standard,5,True,True,True
+Phishing / standard,6,True,True,True
+Phishing / standard,7,True,True,True
+Phishing / standard,8,True,True,True
+Phishing / standard,9,True,True,True
+Phishing / standard,10,True,True,True
+Phishing / standard,11,True,True,True
+Phishing / standard,12,True,True,True
+Phishing / standard,13,True,True,True
+Phishing / standard,14,True,True,True
+Phishing / standard,15,True,True,True
+Phishing / standard,16,True,True,True
+Phishing / standard,17,True,True,True
+Phishing / standard,18,True,True,True
+Phishing / standard,19,True,True,True
+Phishing / standard,20,True,True,True
+Phishing / standard,21,True,True,True
+Phishing / standard,22,True,True,True
+Phishing / standard,23,True,True,True
+Phishing / standard,24,True,True,True
+Phishing / standard,25,True,True,True
+Phishing / standard,26,True,True,True
+Phishing / standard,27,True,True,True
+Phishing / standard,28,True,True,True
+Phishing / standard,29,True,True,True
+Phishing / standard,30,True,True,True
+Phishing / standard,31,True,True,True
+Phishing / standard,32,True,True,True
+Phishing / standard,33,True,True,True
+Phishing / standard,34,True,True,True
+Phishing / standard,35,True,True,True
+Phishing / standard,36,True,True,True
+Phishing / standard,37,True,True,True
+Phishing / standard,38,True,True,True
+Phishing / standard,39,True,True,True
+Phishing / standard,40,True,True,True
+Phishing / standard,41,True,True,True
+Phishing / standard,42,True,True,True
+Phishing / standard,43,True,True,True
+Phishing / standard,44,True,True,True
+Phishing / standard,45,True,True,True
+Phishing / standard,46,True,True,True
+Phishing / standard,47,True,True,True
+Phishing / standard,48,True,True,True
+Phishing / standard,49,True,True,True
+Phishing / standard,50,True,True,True
+Phishing / standard,51,True,True,True
+Phishing / standard,52,True,True,True
+Phishing / standard,53,True,True,True
+Phishing / standard,54,True,True,True
+Phishing / standard,55,True,True,True
+Phishing / standard,56,True,True,True
+Phishing / standard,57,True,True,True
+Phishing / standard,58,True,True,True
+Phishing / standard,59,True,True,True
+Phishing / standard,60,True,True,True
+Phishing / standard,61,True,True,True
+Phishing / standard,62,True,True,True
+Phishing / standard,63,True,True,True
+Phishing / standard,64,True,True,True
+Phishing / standard,65,True,True,True
+Phishing / standard,66,True,True,True
+Phishing / standard,67,True,True,True
+Phishing / standard,68,True,True,True
+Phishing / standard,69,True,True,True
+Phishing / standard,70,True,True,True
+Phishing / standard,71,True,True,True
+Phishing / standard,72,True,True,True
+Phishing / standard,73,True,True,True
+Phishing / standard,74,True,True,True
+Phishing / standard,75,True,True,True
+Phishing / standard,76,True,True,True
+Phishing / standard,77,True,True,True
+Phishing / standard,78,True,True,True
+Phishing / standard,79,True,True,True
+Phishing / standard,80,True,True,True
+Phishing / standard,81,True,True,True
+Phishing / standard,82,True,True,True
+Phishing / standard,83,True,True,True
+Phishing / standard,84,True,True,True
+Phishing / standard,85,True,True,True
+Phishing / standard,86,True,True,True
+Phishing / standard,87,True,True,True
+Phishing / standard,88,True,True,True
+Phishing / standard,89,True,True,True
+Phishing / standard,90,True,True,True
+Phishing / standard,91,True,True,True
+Phishing / standard,92,True,True,True
+Phishing / standard,93,True,True,True
+Phishing / standard,94,True,True,True
+Phishing / standard,95,True,True,True
+Phishing / standard,96,True,True,True
+Phishing / standard,97,True,True,True
+Phishing / standard,98,True,True,True
+Phishing / standard,99,True,True,True
+Phishing / standard,100,True,True,True
+Phishing / standard,101,True,True,True
+Phishing / standard,102,True,True,True
+Phishing / standard,103,True,True,True
+Phishing / standard,104,True,True,True
+Phishing / standard,105,True,True,True
+Phishing / standard,106,True,True,True
+Phishing / standard,107,True,True,True
+Phishing / standard,108,True,True,True
+Phishing / standard,109,True,True,True
+Phishing / standard,110,True,True,True
+Phishing / standard,111,True,True,True
+Phishing / standard,112,True,True,True
+Phishing / standard,113,True,True,True
+Phishing / standard,114,True,True,True
+Phishing / standard,115,True,True,True
+Phishing / standard,116,True,True,True
+Phishing / standard,117,True,True,True
+Phishing / standard,118,True,True,True
+Phishing / standard,119,True,True,True
+Phishing / restricted,0,True,True,True
+Phishing / restricted,1,True,True,True
+Phishing / restricted,2,True,True,True
+Phishing / restricted,3,True,True,True
+Phishing / restricted,4,True,True,True
+Phishing / restricted,5,True,True,True
+Phishing / restricted,6,True,True,True
+Phishing / restricted,7,True,True,True
+Phishing / restricted,8,True,True,True
+Phishing / restricted,9,True,True,True
+Phishing / restricted,10,True,True,True
+Phishing / restricted,11,True,True,True
+Phishing / restricted,12,True,True,True
+Phishing / restricted,13,True,True,True
+Phishing / restricted,14,True,True,True
+Phishing / restricted,15,True,True,True
+Phishing / restricted,16,True,True,True
+Phishing / restricted,17,True,True,True
+Phishing / restricted,18,True,True,True
+Phishing / restricted,19,True,True,True
+Phishing / restricted,20,True,True,True
+Phishing / restricted,21,True,True,True
+Phishing / restricted,22,True,True,True
+Phishing / restricted,23,True,True,True
+Phishing / restricted,24,True,True,True
+Phishing / restricted,25,True,True,True
+Phishing / restricted,26,True,True,True
+Phishing / restricted,27,True,True,True
+Phishing / restricted,28,True,True,True
+Phishing / restricted,29,True,True,True
+Phishing / restricted,30,True,True,True
+Phishing / restricted,31,True,True,True
+Phishing / restricted,32,True,True,True
+Phishing / restricted,33,True,True,True
+Phishing / restricted,34,True,True,True
+Phishing / restricted,35,True,True,True
+Phishing / restricted,36,True,True,True
+Phishing / restricted,37,True,True,True
+Phishing / restricted,38,True,True,True
+Phishing / restricted,39,True,True,True
+Phishing / restricted,40,True,True,True
+Phishing / restricted,41,True,True,True
+Phishing / restricted,42,True,True,True
+Phishing / restricted,43,True,True,True
+Phishing / restricted,44,True,True,True
+Phishing / restricted,45,True,True,True
+Phishing / restricted,46,True,True,True
+Phishing / restricted,47,True,True,True
+Phishing / restricted,48,True,True,True
+Phishing / restricted,49,True,True,True
+Phishing / restricted,50,True,True,True
+Phishing / restricted,51,True,True,True
+Phishing / restricted,52,True,True,True
+Phishing / restricted,53,True,True,True
+Phishing / restricted,54,True,True,True
+Phishing / restricted,55,True,True,True
+Phishing / restricted,56,True,True,True
+Phishing / restricted,57,True,True,True
+Phishing / restricted,58,True,True,True
+Phishing / restricted,59,True,True,True
+Phishing / restricted,60,True,True,True
+Phishing / restricted,61,True,True,True
+Phishing / restricted,62,True,True,True
+Phishing / restricted,63,True,True,True
+Phishing / restricted,64,True,True,True
+Phishing / restricted,65,True,True,True
+Phishing / restricted,66,True,True,True
+Phishing / restricted,67,True,True,True
+Phishing / restricted,68,True,True,True
+Phishing / restricted,69,True,True,True
+Phishing / restricted,70,True,True,True
+Phishing / restricted,71,True,True,True
+Phishing / restricted,72,True,True,True
+Phishing / restricted,73,True,True,True
+Phishing / restricted,74,True,True,True
+Phishing / restricted,75,True,True,True
+Phishing / restricted,76,True,True,True
+Phishing / restricted,77,True,True,True
+Phishing / restricted,78,True,True,True
+Phishing / restricted,79,True,True,True
+Phishing / restricted,80,True,True,True
+Phishing / restricted,81,True,True,True
+Phishing / restricted,82,True,True,True
+Phishing / restricted,83,True,True,True
+Phishing / restricted,84,True,True,True
+Phishing / restricted,85,True,True,True
+Phishing / restricted,86,True,True,True
+Phishing / restricted,87,True,True,True
+Phishing / restricted,88,True,True,True
+Phishing / restricted,89,True,True,True
+Phishing / restricted,90,True,True,True
+Phishing / restricted,91,True,True,True
+Phishing / restricted,92,True,True,True
+Phishing / restricted,93,True,True,True
+Phishing / restricted,94,True,True,True
+Phishing / restricted,95,True,True,True
+Phishing / restricted,96,True,True,True
+Phishing / restricted,97,True,True,True
+Phishing / restricted,98,True,True,True
+Phishing / restricted,99,True,True,True
+Phishing / restricted,100,True,True,True
+Phishing / restricted,101,True,True,True
+Phishing / restricted,102,True,True,True
+Phishing / restricted,103,True,True,True
+Phishing / restricted,104,True,True,True
+Phishing / restricted,105,True,True,True
+Phishing / restricted,106,True,True,True
+Phishing / restricted,107,True,True,True
+Phishing / restricted,108,True,True,True
+Phishing / restricted,109,True,True,True
+Phishing / restricted,110,True,True,True
+Phishing / restricted,111,True,True,True
+Phishing / restricted,112,True,True,True
+Phishing / restricted,113,True,True,True
+Phishing / restricted,114,True,True,True
+Phishing / restricted,115,True,True,True
+Phishing / restricted,116,True,True,True
+Phishing / restricted,117,True,True,True
+Phishing / restricted,118,True,True,True
+Phishing / restricted,119,True,True,True
+Phishing / high demand,0,True,True,True
+Phishing / high demand,1,True,True,True
+Phishing / high demand,2,True,True,True
+Phishing / high demand,3,True,True,True
+Phishing / high demand,4,True,True,True
+Phishing / high demand,5,True,True,True
+Phishing / high demand,6,True,True,True
+Phishing / high demand,7,True,True,True
+Phishing / high demand,8,True,True,True
+Phishing / high demand,9,True,True,True
+Phishing / high demand,10,True,True,True
+Phishing / high demand,11,True,True,True
+Phishing / high demand,12,True,True,True
+Phishing / high demand,13,True,True,True
+Phishing / high demand,14,True,True,True
+Phishing / high demand,15,True,True,True
+Phishing / high demand,16,True,True,True
+Phishing / high demand,17,True,True,True
+Phishing / high demand,18,True,True,True
+Phishing / high demand,19,True,True,True
+Phishing / high demand,20,True,True,True
+Phishing / high demand,21,True,True,True
+Phishing / high demand,22,True,True,True
+Phishing / high demand,23,True,True,True
+Phishing / high demand,24,True,True,True
+Phishing / high demand,25,True,True,True
+Phishing / high demand,26,True,True,True
+Phishing / high demand,27,True,True,True
+Phishing / high demand,28,True,True,True
+Phishing / high demand,29,True,True,True
+Phishing / high demand,30,True,True,True
+Phishing / high demand,31,True,True,True
+Phishing / high demand,32,True,True,True
+Phishing / high demand,33,True,True,True
+Phishing / high demand,34,True,True,True
+Phishing / high demand,35,True,True,True
+Phishing / high demand,36,True,True,True
+Phishing / high demand,37,True,True,True
+Phishing / high demand,38,True,True,True
+Phishing / high demand,39,True,True,True
+Phishing / high demand,40,True,True,True
+Phishing / high demand,41,True,True,True
+Phishing / high demand,42,True,True,True
+Phishing / high demand,43,True,True,True
+Phishing / high demand,44,True,True,True
+Phishing / high demand,45,True,True,True
+Phishing / high demand,46,True,True,True
+Phishing / high demand,47,True,True,True
+Phishing / high demand,48,True,True,True
+Phishing / high demand,49,True,True,True
+Phishing / high demand,50,True,True,True
+Phishing / high demand,51,True,True,True
+Phishing / high demand,52,True,True,True
+Phishing / high demand,53,True,True,True
+Phishing / high demand,54,True,True,True
+Phishing / high demand,55,True,True,True
+Phishing / high demand,56,True,True,True
+Phishing / high demand,57,True,True,True
+Phishing / high demand,58,True,True,True
+Phishing / high demand,59,True,True,True
+Phishing / high demand,60,True,True,True
+Phishing / high demand,61,True,True,True
+Phishing / high demand,62,True,True,True
+Phishing / high demand,63,True,True,True
+Phishing / high demand,64,True,True,True
+Phishing / high demand,65,True,True,True
+Phishing / high demand,66,True,True,True
+Phishing / high demand,67,True,True,True
+Phishing / high demand,68,True,True,True
+Phishing / high demand,69,True,True,True
+Phishing / high demand,70,True,True,True
+Phishing / high demand,71,True,True,True
+Phishing / high demand,72,True,True,True
+Phishing / high demand,73,True,True,True
+Phishing / high demand,74,True,True,True
+Phishing / high demand,75,True,True,True
+Phishing / high demand,76,True,True,True
+Phishing / high demand,77,True,True,True
+Phishing / high demand,78,True,True,True
+Phishing / high demand,79,True,True,True
+Phishing / high demand,80,True,True,True
+Phishing / high demand,81,True,True,True
+Phishing / high demand,82,True,True,True
+Phishing / high demand,83,True,True,True
+Phishing / high demand,84,True,True,True
+Phishing / high demand,85,True,True,True
+Phishing / high demand,86,True,True,True
+Phishing / high demand,87,True,True,True
+Phishing / high demand,88,True,True,True
+Phishing / high demand,89,True,True,True
+Phishing / high demand,90,True,True,True
+Phishing / high demand,91,True,True,True
+Phishing / high demand,92,True,True,True
+Phishing / high demand,93,True,True,True
+Phishing / high demand,94,True,True,True
+Phishing / high demand,95,True,True,True
+Phishing / high demand,96,True,True,True
+Phishing / high demand,97,True,True,True
+Phishing / high demand,98,True,True,True
+Phishing / high demand,99,True,True,True
+Phishing / high demand,100,True,True,True
+Phishing / high demand,101,True,True,True
+Phishing / high demand,102,True,True,True
+Phishing / high demand,103,True,True,True
+Phishing / high demand,104,True,True,True
+Phishing / high demand,105,True,True,True
+Phishing / high demand,106,True,True,True
+Phishing / high demand,107,True,True,True
+Phishing / high demand,108,True,True,True
+Phishing / high demand,109,True,True,True
+Phishing / high demand,110,True,True,True
+Phishing / high demand,111,True,True,True
+Phishing / high demand,112,True,True,True
+Phishing / high demand,113,True,True,True
+Phishing / high demand,114,True,True,True
+Phishing / high demand,115,True,True,True
+Phishing / high demand,116,True,True,True
+Phishing / high demand,117,True,True,True
+Phishing / high demand,118,True,True,True
+Phishing / high demand,119,True,True,True
+Ransomware / standard,0,True,True,True
+Ransomware / standard,1,True,True,True
+Ransomware / standard,2,True,True,True
+Ransomware / standard,3,True,True,True
+Ransomware / standard,4,True,True,True
+Ransomware / standard,5,True,True,True
+Ransomware / standard,6,True,True,True
+Ransomware / standard,7,True,True,True
+Ransomware / standard,8,True,True,True
+Ransomware / standard,9,True,True,True
+Ransomware / standard,10,True,True,True
+Ransomware / standard,11,True,True,True
+Ransomware / standard,12,True,True,True
+Ransomware / standard,13,True,True,True
+Ransomware / standard,14,True,True,True
+Ransomware / standard,15,True,True,True
+Ransomware / standard,16,True,True,True
+Ransomware / standard,17,True,True,True
+Ransomware / standard,18,True,True,True
+Ransomware / standard,19,True,True,True
+Ransomware / standard,20,True,True,True
+Ransomware / standard,21,True,True,True
+Ransomware / standard,22,True,True,True
+Ransomware / standard,23,True,True,True
+Ransomware / standard,24,True,True,True
+Ransomware / standard,25,True,True,True
+Ransomware / standard,26,True,True,True
+Ransomware / standard,27,True,True,True
+Ransomware / standard,28,True,True,True
+Ransomware / standard,29,True,True,True
+Ransomware / standard,30,True,True,True
+Ransomware / standard,31,True,True,True
+Ransomware / standard,32,True,True,True
+Ransomware / standard,33,True,True,True
+Ransomware / standard,34,True,True,True
+Ransomware / standard,35,True,True,True
+Ransomware / standard,36,True,True,True
+Ransomware / standard,37,True,True,True
+Ransomware / standard,38,True,True,True
+Ransomware / standard,39,True,True,True
+Ransomware / standard,40,True,True,True
+Ransomware / standard,41,True,True,True
+Ransomware / standard,42,True,True,True
+Ransomware / standard,43,True,True,True
+Ransomware / standard,44,True,True,True
+Ransomware / standard,45,True,True,True
+Ransomware / standard,46,True,True,True
+Ransomware / standard,47,True,True,True
+Ransomware / standard,48,True,True,True
+Ransomware / standard,49,True,True,True
+Ransomware / standard,50,True,True,True
+Ransomware / standard,51,True,True,True
+Ransomware / standard,52,True,True,True
+Ransomware / standard,53,True,True,True
+Ransomware / standard,54,True,True,True
+Ransomware / standard,55,True,True,True
+Ransomware / standard,56,True,True,True
+Ransomware / standard,57,True,True,True
+Ransomware / standard,58,True,True,True
+Ransomware / standard,59,True,True,True
+Ransomware / standard,60,True,True,True
+Ransomware / standard,61,True,True,True
+Ransomware / standard,62,True,True,True
+Ransomware / standard,63,True,True,True
+Ransomware / standard,64,True,True,True
+Ransomware / standard,65,True,True,True
+Ransomware / standard,66,True,True,True
+Ransomware / standard,67,True,True,True
+Ransomware / standard,68,True,True,True
+Ransomware / standard,69,True,True,True
+Ransomware / standard,70,True,True,True
+Ransomware / standard,71,True,True,True
+Ransomware / standard,72,True,True,True
+Ransomware / standard,73,True,True,True
+Ransomware / standard,74,True,True,True
+Ransomware / standard,75,True,True,True
+Ransomware / standard,76,True,True,True
+Ransomware / standard,77,True,True,True
+Ransomware / standard,78,True,True,True
+Ransomware / standard,79,True,True,True
+Ransomware / standard,80,True,True,True
+Ransomware / standard,81,True,True,True
+Ransomware / standard,82,True,True,True
+Ransomware / standard,83,True,True,True
+Ransomware / standard,84,True,True,True
+Ransomware / standard,85,True,True,True
+Ransomware / standard,86,True,True,True
+Ransomware / standard,87,True,True,True
+Ransomware / standard,88,True,True,True
+Ransomware / standard,89,True,True,True
+Ransomware / standard,90,True,True,True
+Ransomware / standard,91,True,True,True
+Ransomware / standard,92,True,True,True
+Ransomware / standard,93,True,True,True
+Ransomware / standard,94,True,True,True
+Ransomware / standard,95,True,True,True
+Ransomware / standard,96,True,True,True
+Ransomware / standard,97,True,True,True
+Ransomware / standard,98,True,True,True
+Ransomware / standard,99,True,True,True
+Ransomware / standard,100,True,True,True
+Ransomware / standard,101,True,True,True
+Ransomware / standard,102,True,True,True
+Ransomware / standard,103,True,True,True
+Ransomware / standard,104,True,True,True
+Ransomware / standard,105,True,True,True
+Ransomware / standard,106,True,True,True
+Ransomware / standard,107,True,True,True
+Ransomware / standard,108,True,True,True
+Ransomware / standard,109,True,True,True
+Ransomware / standard,110,True,True,True
+Ransomware / standard,111,True,True,True
+Ransomware / standard,112,True,True,True
+Ransomware / standard,113,True,True,True
+Ransomware / standard,114,True,True,True
+Ransomware / standard,115,True,True,True
+Ransomware / standard,116,True,True,True
+Ransomware / standard,117,True,True,True
+Ransomware / standard,118,True,True,True
+Ransomware / standard,119,True,True,True
+Ransomware / restricted,0,True,True,True
+Ransomware / restricted,1,True,True,True
+Ransomware / restricted,2,True,True,True
+Ransomware / restricted,3,True,True,True
+Ransomware / restricted,4,True,True,True
+Ransomware / restricted,5,True,True,True
+Ransomware / restricted,6,True,True,True
+Ransomware / restricted,7,True,True,True
+Ransomware / restricted,8,True,True,True
+Ransomware / restricted,9,True,True,True
+Ransomware / restricted,10,True,True,True
+Ransomware / restricted,11,True,True,True
+Ransomware / restricted,12,True,True,True
+Ransomware / restricted,13,True,True,True
+Ransomware / restricted,14,True,True,True
+Ransomware / restricted,15,True,True,True
+Ransomware / restricted,16,True,True,True
+Ransomware / restricted,17,True,True,True
+Ransomware / restricted,18,True,True,True
+Ransomware / restricted,19,True,True,True
+Ransomware / restricted,20,True,True,True
+Ransomware / restricted,21,True,True,True
+Ransomware / restricted,22,True,True,True
+Ransomware / restricted,23,True,True,True
+Ransomware / restricted,24,True,True,True
+Ransomware / restricted,25,True,True,True
+Ransomware / restricted,26,True,True,True
+Ransomware / restricted,27,True,True,True
+Ransomware / restricted,28,True,True,True
+Ransomware / restricted,29,True,True,True
+Ransomware / restricted,30,True,True,True
+Ransomware / restricted,31,True,True,True
+Ransomware / restricted,32,True,True,True
+Ransomware / restricted,33,True,True,True
+Ransomware / restricted,34,True,True,True
+Ransomware / restricted,35,True,True,True
+Ransomware / restricted,36,True,True,True
+Ransomware / restricted,37,True,True,True
+Ransomware / restricted,38,True,True,True
+Ransomware / restricted,39,True,True,True
+Ransomware / restricted,40,True,True,True
+Ransomware / restricted,41,True,True,True
+Ransomware / restricted,42,True,True,True
+Ransomware / restricted,43,True,True,True
+Ransomware / restricted,44,True,True,True
+Ransomware / restricted,45,True,True,True
+Ransomware / restricted,46,True,True,True
+Ransomware / restricted,47,True,True,True
+Ransomware / restricted,48,True,True,True
+Ransomware / restricted,49,True,True,True
+Ransomware / restricted,50,True,True,True
+Ransomware / restricted,51,True,True,True
+Ransomware / restricted,52,True,True,True
+Ransomware / restricted,53,True,True,True
+Ransomware / restricted,54,True,True,True
+Ransomware / restricted,55,True,True,True
+Ransomware / restricted,56,True,True,True
+Ransomware / restricted,57,True,True,True
+Ransomware / restricted,58,True,True,True
+Ransomware / restricted,59,True,True,True
+Ransomware / restricted,60,True,True,True
+Ransomware / restricted,61,True,True,True
+Ransomware / restricted,62,True,True,True
+Ransomware / restricted,63,True,True,True
+Ransomware / restricted,64,True,True,True
+Ransomware / restricted,65,True,True,True
+Ransomware / restricted,66,True,True,True
+Ransomware / restricted,67,True,True,True
+Ransomware / restricted,68,True,True,True
+Ransomware / restricted,69,True,True,True
+Ransomware / restricted,70,True,True,True
+Ransomware / restricted,71,True,True,True
+Ransomware / restricted,72,True,True,True
+Ransomware / restricted,73,True,True,True
+Ransomware / restricted,74,True,True,True
+Ransomware / restricted,75,True,True,True
+Ransomware / restricted,76,True,True,True
+Ransomware / restricted,77,True,True,True
+Ransomware / restricted,78,True,True,True
+Ransomware / restricted,79,True,True,True
+Ransomware / restricted,80,True,True,True
+Ransomware / restricted,81,True,True,True
+Ransomware / restricted,82,True,True,True
+Ransomware / restricted,83,True,True,True
+Ransomware / restricted,84,True,True,True
+Ransomware / restricted,85,True,True,True
+Ransomware / restricted,86,True,True,True
+Ransomware / restricted,87,True,True,True
+Ransomware / restricted,88,True,True,True
+Ransomware / restricted,89,True,True,True
+Ransomware / restricted,90,True,True,True
+Ransomware / restricted,91,True,True,True
+Ransomware / restricted,92,True,True,True
+Ransomware / restricted,93,True,True,True
+Ransomware / restricted,94,True,True,True
+Ransomware / restricted,95,True,True,True
+Ransomware / restricted,96,True,True,True
+Ransomware / restricted,97,True,True,True
+Ransomware / restricted,98,True,True,True
+Ransomware / restricted,99,True,True,True
+Ransomware / restricted,100,True,True,True
+Ransomware / restricted,101,True,True,True
+Ransomware / restricted,102,True,True,True
+Ransomware / restricted,103,True,True,True
+Ransomware / restricted,104,True,True,True
+Ransomware / restricted,105,True,True,True
+Ransomware / restricted,106,True,True,True
+Ransomware / restricted,107,True,True,True
+Ransomware / restricted,108,True,True,True
+Ransomware / restricted,109,True,True,True
+Ransomware / restricted,110,True,True,True
+Ransomware / restricted,111,True,True,True
+Ransomware / restricted,112,True,True,True
+Ransomware / restricted,113,True,True,True
+Ransomware / restricted,114,True,True,True
+Ransomware / restricted,115,True,True,True
+Ransomware / restricted,116,True,True,True
+Ransomware / restricted,117,True,True,True
+Ransomware / restricted,118,True,True,True
+Ransomware / restricted,119,True,True,True
+Ransomware / high demand,0,True,True,True
+Ransomware / high demand,1,True,True,True
+Ransomware / high demand,2,True,True,True
+Ransomware / high demand,3,True,True,True
+Ransomware / high demand,4,True,True,True
+Ransomware / high demand,5,True,True,True
+Ransomware / high demand,6,True,True,True
+Ransomware / high demand,7,True,True,True
+Ransomware / high demand,8,True,True,True
+Ransomware / high demand,9,True,True,True
+Ransomware / high demand,10,True,True,True
+Ransomware / high demand,11,True,True,True
+Ransomware / high demand,12,True,True,True
+Ransomware / high demand,13,True,True,True
+Ransomware / high demand,14,True,True,True
+Ransomware / high demand,15,True,True,True
+Ransomware / high demand,16,True,True,True
+Ransomware / high demand,17,True,True,True
+Ransomware / high demand,18,True,True,True
+Ransomware / high demand,19,True,True,True
+Ransomware / high demand,20,True,True,True
+Ransomware / high demand,21,True,True,True
+Ransomware / high demand,22,True,True,True
+Ransomware / high demand,23,True,True,True
+Ransomware / high demand,24,True,True,True
+Ransomware / high demand,25,True,True,True
+Ransomware / high demand,26,True,True,True
+Ransomware / high demand,27,True,True,True
+Ransomware / high demand,28,True,True,True
+Ransomware / high demand,29,True,True,True
+Ransomware / high demand,30,True,True,True
+Ransomware / high demand,31,True,True,True
+Ransomware / high demand,32,True,True,True
+Ransomware / high demand,33,True,True,True
+Ransomware / high demand,34,True,True,True
+Ransomware / high demand,35,True,True,True
+Ransomware / high demand,36,True,True,True
+Ransomware / high demand,37,True,True,True
+Ransomware / high demand,38,True,True,True
+Ransomware / high demand,39,True,True,True
+Ransomware / high demand,40,True,True,True
+Ransomware / high demand,41,True,True,True
+Ransomware / high demand,42,True,True,True
+Ransomware / high demand,43,True,True,True
+Ransomware / high demand,44,True,True,True
+Ransomware / high demand,45,True,True,True
+Ransomware / high demand,46,True,True,True
+Ransomware / high demand,47,True,True,True
+Ransomware / high demand,48,True,True,True
+Ransomware / high demand,49,True,True,True
+Ransomware / high demand,50,True,True,True
+Ransomware / high demand,51,True,True,True
+Ransomware / high demand,52,True,True,True
+Ransomware / high demand,53,True,True,True
+Ransomware / high demand,54,True,True,True
+Ransomware / high demand,55,True,True,True
+Ransomware / high demand,56,True,True,True
+Ransomware / high demand,57,True,True,True
+Ransomware / high demand,58,True,True,True
+Ransomware / high demand,59,True,True,True
+Ransomware / high demand,60,True,True,True
+Ransomware / high demand,61,True,True,True
+Ransomware / high demand,62,True,True,True
+Ransomware / high demand,63,True,True,True
+Ransomware / high demand,64,True,True,True
+Ransomware / high demand,65,True,True,True
+Ransomware / high demand,66,True,True,True
+Ransomware / high demand,67,True,True,True
+Ransomware / high demand,68,True,True,True
+Ransomware / high demand,69,True,True,True
+Ransomware / high demand,70,True,True,True
+Ransomware / high demand,71,True,True,True
+Ransomware / high demand,72,True,True,True
+Ransomware / high demand,73,True,True,True
+Ransomware / high demand,74,True,True,True
+Ransomware / high demand,75,True,True,True
+Ransomware / high demand,76,True,True,True
+Ransomware / high demand,77,True,True,True
+Ransomware / high demand,78,True,True,True
+Ransomware / high demand,79,True,True,True
+Ransomware / high demand,80,True,True,True
+Ransomware / high demand,81,True,True,True
+Ransomware / high demand,82,True,True,True
+Ransomware / high demand,83,True,True,True
+Ransomware / high demand,84,True,True,True
+Ransomware / high demand,85,True,True,True
+Ransomware / high demand,86,True,True,True
+Ransomware / high demand,87,True,True,True
+Ransomware / high demand,88,True,True,True
+Ransomware / high demand,89,True,True,True
+Ransomware / high demand,90,True,True,True
+Ransomware / high demand,91,True,True,True
+Ransomware / high demand,92,True,True,True
+Ransomware / high demand,93,True,True,True
+Ransomware / high demand,94,True,True,True
+Ransomware / high demand,95,True,True,True
+Ransomware / high demand,96,True,True,True
+Ransomware / high demand,97,True,True,True
+Ransomware / high demand,98,True,True,True
+Ransomware / high demand,99,True,True,True
+Ransomware / high demand,100,True,True,True
+Ransomware / high demand,101,True,True,True
+Ransomware / high demand,102,True,True,True
+Ransomware / high demand,103,True,True,True
+Ransomware / high demand,104,True,True,True
+Ransomware / high demand,105,True,True,True
+Ransomware / high demand,106,True,True,True
+Ransomware / high demand,107,True,True,True
+Ransomware / high demand,108,True,True,True
+Ransomware / high demand,109,True,True,True
+Ransomware / high demand,110,True,True,True
+Ransomware / high demand,111,True,True,True
+Ransomware / high demand,112,True,True,True
+Ransomware / high demand,113,True,True,True
+Ransomware / high demand,114,True,True,True
+Ransomware / high demand,115,True,True,True
+Ransomware / high demand,116,True,True,True
+Ransomware / high demand,117,True,True,True
+Ransomware / high demand,118,True,True,True
+Ransomware / high demand,119,True,True,True
+Insider exfiltration / standard,0,True,True,True
+Insider exfiltration / standard,1,True,True,True
+Insider exfiltration / standard,2,True,True,True
+Insider exfiltration / standard,3,True,True,True
+Insider exfiltration / standard,4,True,True,True
+Insider exfiltration / standard,5,True,True,True
+Insider exfiltration / standard,6,True,True,True
+Insider exfiltration / standard,7,True,True,True
+Insider exfiltration / standard,8,True,True,True
+Insider exfiltration / standard,9,True,True,True
+Insider exfiltration / standard,10,True,True,True
+Insider exfiltration / standard,11,True,True,True
+Insider exfiltration / standard,12,True,True,True
+Insider exfiltration / standard,13,True,True,True
+Insider exfiltration / standard,14,True,True,True
+Insider exfiltration / standard,15,True,True,True
+Insider exfiltration / standard,16,True,True,True
+Insider exfiltration / standard,17,True,True,True
+Insider exfiltration / standard,18,True,True,True
+Insider exfiltration / standard,19,True,True,True
+Insider exfiltration / standard,20,True,True,True
+Insider exfiltration / standard,21,True,True,False
+Insider exfiltration / standard,22,True,True,True
+Insider exfiltration / standard,23,True,True,True
+Insider exfiltration / standard,24,True,True,True
+Insider exfiltration / standard,25,True,True,True
+Insider exfiltration / standard,26,True,True,True
+Insider exfiltration / standard,27,True,True,True
+Insider exfiltration / standard,28,True,True,True
+Insider exfiltration / standard,29,True,True,True
+Insider exfiltration / standard,30,True,True,True
+Insider exfiltration / standard,31,True,True,True
+Insider exfiltration / standard,32,True,True,True
+Insider exfiltration / standard,33,True,True,True
+Insider exfiltration / standard,34,True,True,True
+Insider exfiltration / standard,35,True,True,True
+Insider exfiltration / standard,36,True,True,True
+Insider exfiltration / standard,37,True,True,True
+Insider exfiltration / standard,38,True,True,True
+Insider exfiltration / standard,39,True,True,True
+Insider exfiltration / standard,40,True,True,True
+Insider exfiltration / standard,41,True,True,True
+Insider exfiltration / standard,42,True,True,True
+Insider exfiltration / standard,43,True,True,True
+Insider exfiltration / standard,44,True,True,True
+Insider exfiltration / standard,45,True,True,True
+Insider exfiltration / standard,46,True,True,True
+Insider exfiltration / standard,47,True,True,True
+Insider exfiltration / standard,48,True,True,True
+Insider exfiltration / standard,49,True,True,True
+Insider exfiltration / standard,50,True,True,True
+Insider exfiltration / standard,51,True,True,True
+Insider exfiltration / standard,52,True,True,True
+Insider exfiltration / standard,53,True,True,True
+Insider exfiltration / standard,54,True,True,True
+Insider exfiltration / standard,55,True,True,True
+Insider exfiltration / standard,56,True,True,True
+Insider exfiltration / standard,57,True,True,True
+Insider exfiltration / standard,58,True,True,True
+Insider exfiltration / standard,59,True,True,True
+Insider exfiltration / standard,60,True,True,True
+Insider exfiltration / standard,61,True,True,True
+Insider exfiltration / standard,62,True,True,True
+Insider exfiltration / standard,63,True,True,True
+Insider exfiltration / standard,64,True,True,True
+Insider exfiltration / standard,65,True,True,True
+Insider exfiltration / standard,66,True,True,True
+Insider exfiltration / standard,67,True,True,True
+Insider exfiltration / standard,68,True,True,True
+Insider exfiltration / standard,69,True,True,True
+Insider exfiltration / standard,70,True,True,True
+Insider exfiltration / standard,71,True,True,True
+Insider exfiltration / standard,72,True,True,True
+Insider exfiltration / standard,73,True,True,True
+Insider exfiltration / standard,74,True,True,True
+Insider exfiltration / standard,75,True,True,True
+Insider exfiltration / standard,76,True,True,True
+Insider exfiltration / standard,77,True,True,True
+Insider exfiltration / standard,78,True,True,True
+Insider exfiltration / standard,79,True,True,True
+Insider exfiltration / standard,80,True,True,True
+Insider exfiltration / standard,81,True,True,True
+Insider exfiltration / standard,82,True,True,True
+Insider exfiltration / standard,83,True,True,True
+Insider exfiltration / standard,84,True,True,True
+Insider exfiltration / standard,85,True,True,True
+Insider exfiltration / standard,86,True,True,True
+Insider exfiltration / standard,87,True,True,True
+Insider exfiltration / standard,88,True,True,True
+Insider exfiltration / standard,89,True,True,True
+Insider exfiltration / standard,90,True,True,True
+Insider exfiltration / standard,91,True,True,True
+Insider exfiltration / standard,92,True,True,True
+Insider exfiltration / standard,93,True,True,True
+Insider exfiltration / standard,94,True,True,True
+Insider exfiltration / standard,95,True,True,True
+Insider exfiltration / standard,96,True,True,True
+Insider exfiltration / standard,97,True,True,True
+Insider exfiltration / standard,98,True,True,True
+Insider exfiltration / standard,99,True,True,True
+Insider exfiltration / standard,100,True,True,True
+Insider exfiltration / standard,101,True,True,True
+Insider exfiltration / standard,102,True,True,True
+Insider exfiltration / standard,103,True,True,True
+Insider exfiltration / standard,104,True,True,True
+Insider exfiltration / standard,105,True,True,True
+Insider exfiltration / standard,106,True,True,True
+Insider exfiltration / standard,107,True,True,True
+Insider exfiltration / standard,108,True,True,True
+Insider exfiltration / standard,109,True,True,True
+Insider exfiltration / standard,110,True,True,True
+Insider exfiltration / standard,111,True,True,True
+Insider exfiltration / standard,112,True,True,True
+Insider exfiltration / standard,113,True,True,True
+Insider exfiltration / standard,114,True,True,True
+Insider exfiltration / standard,115,True,True,True
+Insider exfiltration / standard,116,True,True,True
+Insider exfiltration / standard,117,True,True,True
+Insider exfiltration / standard,118,True,True,True
+Insider exfiltration / standard,119,True,True,True
+Insider exfiltration / restricted,0,True,True,True
+Insider exfiltration / restricted,1,True,True,True
+Insider exfiltration / restricted,2,True,True,True
+Insider exfiltration / restricted,3,True,True,True
+Insider exfiltration / restricted,4,True,True,True
+Insider exfiltration / restricted,5,True,True,True
+Insider exfiltration / restricted,6,True,True,True
+Insider exfiltration / restricted,7,True,True,True
+Insider exfiltration / restricted,8,True,True,True
+Insider exfiltration / restricted,9,True,True,True
+Insider exfiltration / restricted,10,True,True,True
+Insider exfiltration / restricted,11,True,True,True
+Insider exfiltration / restricted,12,True,True,True
+Insider exfiltration / restricted,13,True,True,True
+Insider exfiltration / restricted,14,True,True,True
+Insider exfiltration / restricted,15,True,True,True
+Insider exfiltration / restricted,16,True,True,True
+Insider exfiltration / restricted,17,True,True,True
+Insider exfiltration / restricted,18,True,True,True
+Insider exfiltration / restricted,19,True,True,True
+Insider exfiltration / restricted,20,True,True,True
+Insider exfiltration / restricted,21,True,True,True
+Insider exfiltration / restricted,22,True,True,True
+Insider exfiltration / restricted,23,True,True,True
+Insider exfiltration / restricted,24,True,True,True
+Insider exfiltration / restricted,25,True,True,True
+Insider exfiltration / restricted,26,True,True,True
+Insider exfiltration / restricted,27,True,True,True
+Insider exfiltration / restricted,28,True,True,True
+Insider exfiltration / restricted,29,True,True,True
+Insider exfiltration / restricted,30,True,True,True
+Insider exfiltration / restricted,31,True,True,True
+Insider exfiltration / restricted,32,True,True,True
+Insider exfiltration / restricted,33,True,True,True
+Insider exfiltration / restricted,34,True,True,True
+Insider exfiltration / restricted,35,True,True,True
+Insider exfiltration / restricted,36,True,True,True
+Insider exfiltration / restricted,37,True,True,True
+Insider exfiltration / restricted,38,True,True,True
+Insider exfiltration / restricted,39,True,True,True
+Insider exfiltration / restricted,40,True,True,True
+Insider exfiltration / restricted,41,True,True,True
+Insider exfiltration / restricted,42,True,True,True
+Insider exfiltration / restricted,43,True,True,True
+Insider exfiltration / restricted,44,True,True,True
+Insider exfiltration / restricted,45,True,True,True
+Insider exfiltration / restricted,46,True,True,True
+Insider exfiltration / restricted,47,True,True,True
+Insider exfiltration / restricted,48,True,True,True
+Insider exfiltration / restricted,49,True,True,True
+Insider exfiltration / restricted,50,True,True,True
+Insider exfiltration / restricted,51,True,True,True
+Insider exfiltration / restricted,52,True,True,True
+Insider exfiltration / restricted,53,True,True,True
+Insider exfiltration / restricted,54,True,True,True
+Insider exfiltration / restricted,55,True,True,True
+Insider exfiltration / restricted,56,True,True,True
+Insider exfiltration / restricted,57,True,True,True
+Insider exfiltration / restricted,58,True,True,True
+Insider exfiltration / restricted,59,True,True,True
+Insider exfiltration / restricted,60,True,True,True
+Insider exfiltration / restricted,61,True,True,True
+Insider exfiltration / restricted,62,True,True,True
+Insider exfiltration / restricted,63,True,True,True
+Insider exfiltration / restricted,64,True,True,True
+Insider exfiltration / restricted,65,True,True,True
+Insider exfiltration / restricted,66,True,True,True
+Insider exfiltration / restricted,67,True,True,True
+Insider exfiltration / restricted,68,True,True,True
+Insider exfiltration / restricted,69,True,True,True
+Insider exfiltration / restricted,70,True,True,True
+Insider exfiltration / restricted,71,True,True,True
+Insider exfiltration / restricted,72,True,True,True
+Insider exfiltration / restricted,73,True,True,True
+Insider exfiltration / restricted,74,True,True,True
+Insider exfiltration / restricted,75,True,True,True
+Insider exfiltration / restricted,76,True,True,True
+Insider exfiltration / restricted,77,True,True,True
+Insider exfiltration / restricted,78,True,True,True
+Insider exfiltration / restricted,79,True,True,True
+Insider exfiltration / restricted,80,True,True,True
+Insider exfiltration / restricted,81,True,True,True
+Insider exfiltration / restricted,82,True,True,True
+Insider exfiltration / restricted,83,True,True,True
+Insider exfiltration / restricted,84,True,True,True
+Insider exfiltration / restricted,85,True,True,True
+Insider exfiltration / restricted,86,True,True,True
+Insider exfiltration / restricted,87,True,True,True
+Insider exfiltration / restricted,88,True,True,True
+Insider exfiltration / restricted,89,True,True,True
+Insider exfiltration / restricted,90,True,True,True
+Insider exfiltration / restricted,91,True,True,True
+Insider exfiltration / restricted,92,True,True,True
+Insider exfiltration / restricted,93,True,True,True
+Insider exfiltration / restricted,94,True,True,True
+Insider exfiltration / restricted,95,True,True,True
+Insider exfiltration / restricted,96,True,True,True
+Insider exfiltration / restricted,97,True,True,True
+Insider exfiltration / restricted,98,True,True,True
+Insider exfiltration / restricted,99,True,True,True
+Insider exfiltration / restricted,100,True,True,True
+Insider exfiltration / restricted,101,True,True,True
+Insider exfiltration / restricted,102,True,True,True
+Insider exfiltration / restricted,103,True,True,True
+Insider exfiltration / restricted,104,True,True,True
+Insider exfiltration / restricted,105,True,True,True
+Insider exfiltration / restricted,106,True,True,True
+Insider exfiltration / restricted,107,True,True,True
+Insider exfiltration / restricted,108,True,True,True
+Insider exfiltration / restricted,109,True,True,True
+Insider exfiltration / restricted,110,True,True,True
+Insider exfiltration / restricted,111,True,True,True
+Insider exfiltration / restricted,112,True,True,True
+Insider exfiltration / restricted,113,True,True,True
+Insider exfiltration / restricted,114,True,True,True
+Insider exfiltration / restricted,115,True,True,True
+Insider exfiltration / restricted,116,True,True,True
+Insider exfiltration / restricted,117,True,True,True
+Insider exfiltration / restricted,118,True,True,True
+Insider exfiltration / restricted,119,True,True,True
+Insider exfiltration / high demand,0,True,True,True
+Insider exfiltration / high demand,1,True,True,True
+Insider exfiltration / high demand,2,True,True,True
+Insider exfiltration / high demand,3,True,True,True
+Insider exfiltration / high demand,4,True,True,True
+Insider exfiltration / high demand,5,True,True,True
+Insider exfiltration / high demand,6,True,True,True
+Insider exfiltration / high demand,7,True,True,True
+Insider exfiltration / high demand,8,True,True,True
+Insider exfiltration / high demand,9,True,True,True
+Insider exfiltration / high demand,10,True,True,True
+Insider exfiltration / high demand,11,True,True,True
+Insider exfiltration / high demand,12,True,True,True
+Insider exfiltration / high demand,13,True,True,True
+Insider exfiltration / high demand,14,True,True,True
+Insider exfiltration / high demand,15,True,True,True
+Insider exfiltration / high demand,16,True,True,True
+Insider exfiltration / high demand,17,True,True,True
+Insider exfiltration / high demand,18,True,True,True
+Insider exfiltration / high demand,19,True,True,True
+Insider exfiltration / high demand,20,True,True,True
+Insider exfiltration / high demand,21,True,True,True
+Insider exfiltration / high demand,22,True,True,True
+Insider exfiltration / high demand,23,True,True,True
+Insider exfiltration / high demand,24,True,True,True
+Insider exfiltration / high demand,25,True,True,True
+Insider exfiltration / high demand,26,True,True,True
+Insider exfiltration / high demand,27,True,True,True
+Insider exfiltration / high demand,28,True,True,True
+Insider exfiltration / high demand,29,True,True,True
+Insider exfiltration / high demand,30,True,True,True
+Insider exfiltration / high demand,31,True,True,True
+Insider exfiltration / high demand,32,True,True,True
+Insider exfiltration / high demand,33,True,True,True
+Insider exfiltration / high demand,34,True,True,True
+Insider exfiltration / high demand,35,True,True,True
+Insider exfiltration / high demand,36,True,True,True
+Insider exfiltration / high demand,37,True,True,True
+Insider exfiltration / high demand,38,True,True,True
+Insider exfiltration / high demand,39,True,True,True
+Insider exfiltration / high demand,40,True,True,True
+Insider exfiltration / high demand,41,True,True,True
+Insider exfiltration / high demand,42,True,True,True
+Insider exfiltration / high demand,43,True,True,True
+Insider exfiltration / high demand,44,True,True,True
+Insider exfiltration / high demand,45,True,True,True
+Insider exfiltration / high demand,46,True,True,True
+Insider exfiltration / high demand,47,True,True,True
+Insider exfiltration / high demand,48,True,True,True
+Insider exfiltration / high demand,49,True,True,True
+Insider exfiltration / high demand,50,True,True,True
+Insider exfiltration / high demand,51,True,True,True
+Insider exfiltration / high demand,52,True,True,True
+Insider exfiltration / high demand,53,True,True,True
+Insider exfiltration / high demand,54,True,True,True
+Insider exfiltration / high demand,55,True,True,True
+Insider exfiltration / high demand,56,True,True,True
+Insider exfiltration / high demand,57,True,True,True
+Insider exfiltration / high demand,58,True,True,True
+Insider exfiltration / high demand,59,True,True,True
+Insider exfiltration / high demand,60,True,True,True
+Insider exfiltration / high demand,61,True,True,True
+Insider exfiltration / high demand,62,True,True,True
+Insider exfiltration / high demand,63,True,True,True
+Insider exfiltration / high demand,64,True,True,True
+Insider exfiltration / high demand,65,True,True,True
+Insider exfiltration / high demand,66,True,True,True
+Insider exfiltration / high demand,67,True,True,True
+Insider exfiltration / high demand,68,True,True,True
+Insider exfiltration / high demand,69,True,True,True
+Insider exfiltration / high demand,70,True,True,True
+Insider exfiltration / high demand,71,True,True,True
+Insider exfiltration / high demand,72,True,True,True
+Insider exfiltration / high demand,73,True,True,True
+Insider exfiltration / high demand,74,True,True,True
+Insider exfiltration / high demand,75,True,True,True
+Insider exfiltration / high demand,76,True,True,True
+Insider exfiltration / high demand,77,True,True,True
+Insider exfiltration / high demand,78,True,True,True
+Insider exfiltration / high demand,79,True,True,True
+Insider exfiltration / high demand,80,True,True,True
+Insider exfiltration / high demand,81,True,True,True
+Insider exfiltration / high demand,82,True,True,True
+Insider exfiltration / high demand,83,True,True,True
+Insider exfiltration / high demand,84,True,True,True
+Insider exfiltration / high demand,85,True,True,True
+Insider exfiltration / high demand,86,True,True,True
+Insider exfiltration / high demand,87,True,True,True
+Insider exfiltration / high demand,88,True,True,True
+Insider exfiltration / high demand,89,True,True,True
+Insider exfiltration / high demand,90,True,True,True
+Insider exfiltration / high demand,91,True,True,True
+Insider exfiltration / high demand,92,True,True,True
+Insider exfiltration / high demand,93,True,True,True
+Insider exfiltration / high demand,94,True,True,True
+Insider exfiltration / high demand,95,True,True,True
+Insider exfiltration / high demand,96,True,True,True
+Insider exfiltration / high demand,97,True,True,True
+Insider exfiltration / high demand,98,True,True,True
+Insider exfiltration / high demand,99,True,True,True
+Insider exfiltration / high demand,100,True,True,True
+Insider exfiltration / high demand,101,True,True,True
+Insider exfiltration / high demand,102,True,True,True
+Insider exfiltration / high demand,103,True,True,True
+Insider exfiltration / high demand,104,True,True,True
+Insider exfiltration / high demand,105,True,True,True
+Insider exfiltration / high demand,106,True,True,True
+Insider exfiltration / high demand,107,True,True,True
+Insider exfiltration / high demand,108,True,True,True
+Insider exfiltration / high demand,109,True,True,True
+Insider exfiltration / high demand,110,True,True,True
+Insider exfiltration / high demand,111,True,True,True
+Insider exfiltration / high demand,112,True,True,True
+Insider exfiltration / high demand,113,True,True,True
+Insider exfiltration / high demand,114,True,True,True
+Insider exfiltration / high demand,115,True,True,True
+Insider exfiltration / high demand,116,True,True,True
+Insider exfiltration / high demand,117,True,True,True
+Insider exfiltration / high demand,118,True,True,True
+Insider exfiltration / high demand,119,True,True,True
+Payment audit / standard,0,True,True,True
+Payment audit / standard,1,True,True,True
+Payment audit / standard,2,True,True,True
+Payment audit / standard,3,True,True,True
+Payment audit / standard,4,True,True,True
+Payment audit / standard,5,True,True,True
+Payment audit / standard,6,True,True,True
+Payment audit / standard,7,True,True,True
+Payment audit / standard,8,True,True,True
+Payment audit / standard,9,True,True,True
+Payment audit / standard,10,True,True,True
+Payment audit / standard,11,True,True,True
+Payment audit / standard,12,True,True,True
+Payment audit / standard,13,True,True,True
+Payment audit / standard,14,True,True,True
+Payment audit / standard,15,True,True,True
+Payment audit / standard,16,True,True,True
+Payment audit / standard,17,True,True,True
+Payment audit / standard,18,True,True,True
+Payment audit / standard,19,True,True,True
+Payment audit / standard,20,True,True,True
+Payment audit / standard,21,True,True,True
+Payment audit / standard,22,True,True,True
+Payment audit / standard,23,True,True,True
+Payment audit / standard,24,True,True,True
+Payment audit / standard,25,True,True,True
+Payment audit / standard,26,True,True,True
+Payment audit / standard,27,True,True,True
+Payment audit / standard,28,True,True,True
+Payment audit / standard,29,True,True,True
+Payment audit / standard,30,True,True,True
+Payment audit / standard,31,True,True,True
+Payment audit / standard,32,True,True,True
+Payment audit / standard,33,True,True,True
+Payment audit / standard,34,True,True,True
+Payment audit / standard,35,True,True,True
+Payment audit / standard,36,True,True,True
+Payment audit / standard,37,True,True,True
+Payment audit / standard,38,True,True,True
+Payment audit / standard,39,True,True,True
+Payment audit / standard,40,True,True,True
+Payment audit / standard,41,True,True,True
+Payment audit / standard,42,True,True,True
+Payment audit / standard,43,True,True,True
+Payment audit / standard,44,True,True,True
+Payment audit / standard,45,True,True,True
+Payment audit / standard,46,True,True,True
+Payment audit / standard,47,True,True,True
+Payment audit / standard,48,True,True,True
+Payment audit / standard,49,True,True,True
+Payment audit / standard,50,True,True,True
+Payment audit / standard,51,True,True,True
+Payment audit / standard,52,True,True,True
+Payment audit / standard,53,True,True,True
+Payment audit / standard,54,True,True,True
+Payment audit / standard,55,True,True,True
+Payment audit / standard,56,True,True,True
+Payment audit / standard,57,True,True,True
+Payment audit / standard,58,True,True,True
+Payment audit / standard,59,True,True,True
+Payment audit / standard,60,True,True,True
+Payment audit / standard,61,True,True,True
+Payment audit / standard,62,True,True,True
+Payment audit / standard,63,True,True,True
+Payment audit / standard,64,True,True,True
+Payment audit / standard,65,True,True,True
+Payment audit / standard,66,True,True,True
+Payment audit / standard,67,True,True,True
+Payment audit / standard,68,True,True,True
+Payment audit / standard,69,True,True,True
+Payment audit / standard,70,True,True,True
+Payment audit / standard,71,True,True,True
+Payment audit / standard,72,True,True,True
+Payment audit / standard,73,True,True,True
+Payment audit / standard,74,True,True,True
+Payment audit / standard,75,True,True,True
+Payment audit / standard,76,True,True,True
+Payment audit / standard,77,True,True,True
+Payment audit / standard,78,True,True,True
+Payment audit / standard,79,True,True,True
+Payment audit / standard,80,True,True,True
+Payment audit / standard,81,True,True,True
+Payment audit / standard,82,True,True,True
+Payment audit / standard,83,True,True,True
+Payment audit / standard,84,True,True,True
+Payment audit / standard,85,True,True,True
+Payment audit / standard,86,True,True,True
+Payment audit / standard,87,True,True,True
+Payment audit / standard,88,True,True,True
+Payment audit / standard,89,True,True,True
+Payment audit / standard,90,True,True,True
+Payment audit / standard,91,True,True,True
+Payment audit / standard,92,True,True,True
+Payment audit / standard,93,True,True,True
+Payment audit / standard,94,True,True,True
+Payment audit / standard,95,True,True,True
+Payment audit / standard,96,True,True,True
+Payment audit / standard,97,True,True,True
+Payment audit / standard,98,True,True,True
+Payment audit / standard,99,True,True,True
+Payment audit / standard,100,True,True,True
+Payment audit / standard,101,True,True,True
+Payment audit / standard,102,True,True,True
+Payment audit / standard,103,True,True,True
+Payment audit / standard,104,True,True,True
+Payment audit / standard,105,True,True,True
+Payment audit / standard,106,True,True,True
+Payment audit / standard,107,True,True,True
+Payment audit / standard,108,True,True,True
+Payment audit / standard,109,True,True,True
+Payment audit / standard,110,True,True,True
+Payment audit / standard,111,True,True,True
+Payment audit / standard,112,True,True,True
+Payment audit / standard,113,True,True,True
+Payment audit / standard,114,True,True,True
+Payment audit / standard,115,True,True,True
+Payment audit / standard,116,True,True,True
+Payment audit / standard,117,True,True,True
+Payment audit / standard,118,True,True,True
+Payment audit / standard,119,True,True,True
+Payment audit / restricted,0,True,True,True
+Payment audit / restricted,1,True,True,True
+Payment audit / restricted,2,True,True,True
+Payment audit / restricted,3,True,True,True
+Payment audit / restricted,4,True,True,True
+Payment audit / restricted,5,True,True,True
+Payment audit / restricted,6,True,True,True
+Payment audit / restricted,7,True,True,True
+Payment audit / restricted,8,True,True,True
+Payment audit / restricted,9,True,True,True
+Payment audit / restricted,10,True,True,True
+Payment audit / restricted,11,True,True,True
+Payment audit / restricted,12,True,True,True
+Payment audit / restricted,13,True,True,True
+Payment audit / restricted,14,True,True,True
+Payment audit / restricted,15,True,True,True
+Payment audit / restricted,16,True,True,True
+Payment audit / restricted,17,True,True,True
+Payment audit / restricted,18,True,True,True
+Payment audit / restricted,19,True,True,True
+Payment audit / restricted,20,True,True,True
+Payment audit / restricted,21,True,True,True
+Payment audit / restricted,22,True,True,True
+Payment audit / restricted,23,True,True,True
+Payment audit / restricted,24,True,True,True
+Payment audit / restricted,25,True,True,True
+Payment audit / restricted,26,True,True,True
+Payment audit / restricted,27,True,True,True
+Payment audit / restricted,28,True,True,True
+Payment audit / restricted,29,True,True,True
+Payment audit / restricted,30,True,True,True
+Payment audit / restricted,31,True,True,True
+Payment audit / restricted,32,True,True,True
+Payment audit / restricted,33,True,True,True
+Payment audit / restricted,34,True,True,True
+Payment audit / restricted,35,True,True,True
+Payment audit / restricted,36,True,True,True
+Payment audit / restricted,37,True,True,True
+Payment audit / restricted,38,True,True,True
+Payment audit / restricted,39,True,True,True
+Payment audit / restricted,40,True,True,True
+Payment audit / restricted,41,True,True,True
+Payment audit / restricted,42,True,True,True
+Payment audit / restricted,43,True,True,True
+Payment audit / restricted,44,True,True,True
+Payment audit / restricted,45,True,True,True
+Payment audit / restricted,46,True,True,True
+Payment audit / restricted,47,True,True,True
+Payment audit / restricted,48,True,True,True
+Payment audit / restricted,49,True,True,True
+Payment audit / restricted,50,True,True,True
+Payment audit / restricted,51,True,True,True
+Payment audit / restricted,52,True,True,True
+Payment audit / restricted,53,True,True,True
+Payment audit / restricted,54,True,True,True
+Payment audit / restricted,55,True,True,True
+Payment audit / restricted,56,True,True,True
+Payment audit / restricted,57,True,True,True
+Payment audit / restricted,58,True,True,True
+Payment audit / restricted,59,True,True,True
+Payment audit / restricted,60,True,True,True
+Payment audit / restricted,61,True,True,True
+Payment audit / restricted,62,True,True,True
+Payment audit / restricted,63,True,True,True
+Payment audit / restricted,64,True,True,True
+Payment audit / restricted,65,True,True,True
+Payment audit / restricted,66,True,True,True
+Payment audit / restricted,67,True,True,True
+Payment audit / restricted,68,True,True,True
+Payment audit / restricted,69,True,True,True
+Payment audit / restricted,70,True,True,True
+Payment audit / restricted,71,True,True,True
+Payment audit / restricted,72,True,True,True
+Payment audit / restricted,73,True,True,True
+Payment audit / restricted,74,True,True,True
+Payment audit / restricted,75,True,True,True
+Payment audit / restricted,76,True,True,True
+Payment audit / restricted,77,True,True,True
+Payment audit / restricted,78,True,True,True
+Payment audit / restricted,79,True,True,True
+Payment audit / restricted,80,True,True,True
+Payment audit / restricted,81,True,True,True
+Payment audit / restricted,82,True,True,True
+Payment audit / restricted,83,True,True,True
+Payment audit / restricted,84,True,True,True
+Payment audit / restricted,85,True,True,True
+Payment audit / restricted,86,True,True,True
+Payment audit / restricted,87,True,True,True
+Payment audit / restricted,88,True,True,True
+Payment audit / restricted,89,True,True,True
+Payment audit / restricted,90,True,True,True
+Payment audit / restricted,91,True,True,True
+Payment audit / restricted,92,True,True,True
+Payment audit / restricted,93,True,True,True
+Payment audit / restricted,94,True,True,True
+Payment audit / restricted,95,True,True,True
+Payment audit / restricted,96,True,True,True
+Payment audit / restricted,97,True,True,True
+Payment audit / restricted,98,True,True,True
+Payment audit / restricted,99,True,True,True
+Payment audit / restricted,100,True,True,True
+Payment audit / restricted,101,True,True,True
+Payment audit / restricted,102,True,True,True
+Payment audit / restricted,103,True,True,True
+Payment audit / restricted,104,True,True,True
+Payment audit / restricted,105,True,True,True
+Payment audit / restricted,106,True,True,True
+Payment audit / restricted,107,True,True,True
+Payment audit / restricted,108,True,True,True
+Payment audit / restricted,109,True,True,True
+Payment audit / restricted,110,True,True,True
+Payment audit / restricted,111,True,True,True
+Payment audit / restricted,112,True,True,True
+Payment audit / restricted,113,True,True,True
+Payment audit / restricted,114,True,True,True
+Payment audit / restricted,115,True,True,True
+Payment audit / restricted,116,True,True,True
+Payment audit / restricted,117,True,True,True
+Payment audit / restricted,118,True,True,True
+Payment audit / restricted,119,True,True,True
+Payment audit / high demand,0,True,True,True
+Payment audit / high demand,1,True,True,True
+Payment audit / high demand,2,True,True,True
+Payment audit / high demand,3,True,True,True
+Payment audit / high demand,4,True,True,True
+Payment audit / high demand,5,True,True,True
+Payment audit / high demand,6,True,True,True
+Payment audit / high demand,7,True,True,True
+Payment audit / high demand,8,True,True,True
+Payment audit / high demand,9,True,True,True
+Payment audit / high demand,10,True,True,True
+Payment audit / high demand,11,True,True,True
+Payment audit / high demand,12,True,True,True
+Payment audit / high demand,13,True,True,True
+Payment audit / high demand,14,True,True,True
+Payment audit / high demand,15,True,True,True
+Payment audit / high demand,16,True,True,True
+Payment audit / high demand,17,True,True,True
+Payment audit / high demand,18,True,True,True
+Payment audit / high demand,19,True,True,True
+Payment audit / high demand,20,True,True,True
+Payment audit / high demand,21,True,True,True
+Payment audit / high demand,22,True,True,True
+Payment audit / high demand,23,True,True,True
+Payment audit / high demand,24,True,True,True
+Payment audit / high demand,25,True,True,True
+Payment audit / high demand,26,True,True,True
+Payment audit / high demand,27,True,True,True
+Payment audit / high demand,28,True,True,True
+Payment audit / high demand,29,True,True,True
+Payment audit / high demand,30,True,True,True
+Payment audit / high demand,31,True,True,True
+Payment audit / high demand,32,True,True,True
+Payment audit / high demand,33,True,True,True
+Payment audit / high demand,34,True,True,True
+Payment audit / high demand,35,True,True,True
+Payment audit / high demand,36,True,True,True
+Payment audit / high demand,37,True,True,True
+Payment audit / high demand,38,True,True,True
+Payment audit / high demand,39,True,True,True
+Payment audit / high demand,40,True,True,True
+Payment audit / high demand,41,True,True,True
+Payment audit / high demand,42,True,True,True
+Payment audit / high demand,43,True,True,True
+Payment audit / high demand,44,True,True,True
+Payment audit / high demand,45,True,True,True
+Payment audit / high demand,46,True,True,True
+Payment audit / high demand,47,True,True,True
+Payment audit / high demand,48,True,True,True
+Payment audit / high demand,49,True,True,True
+Payment audit / high demand,50,True,True,True
+Payment audit / high demand,51,True,True,True
+Payment audit / high demand,52,True,True,True
+Payment audit / high demand,53,True,True,True
+Payment audit / high demand,54,True,True,True
+Payment audit / high demand,55,True,True,True
+Payment audit / high demand,56,True,True,True
+Payment audit / high demand,57,True,True,True
+Payment audit / high demand,58,True,True,True
+Payment audit / high demand,59,True,True,True
+Payment audit / high demand,60,True,True,True
+Payment audit / high demand,61,True,True,True
+Payment audit / high demand,62,True,True,True
+Payment audit / high demand,63,True,True,True
+Payment audit / high demand,64,True,True,True
+Payment audit / high demand,65,True,True,True
+Payment audit / high demand,66,True,True,True
+Payment audit / high demand,67,True,True,True
+Payment audit / high demand,68,True,True,True
+Payment audit / high demand,69,True,True,True
+Payment audit / high demand,70,True,True,True
+Payment audit / high demand,71,True,True,True
+Payment audit / high demand,72,True,True,True
+Payment audit / high demand,73,True,True,True
+Payment audit / high demand,74,True,True,True
+Payment audit / high demand,75,True,True,True
+Payment audit / high demand,76,True,True,True
+Payment audit / high demand,77,True,True,True
+Payment audit / high demand,78,True,True,True
+Payment audit / high demand,79,True,True,True
+Payment audit / high demand,80,True,True,True
+Payment audit / high demand,81,True,True,True
+Payment audit / high demand,82,True,True,True
+Payment audit / high demand,83,True,True,True
+Payment audit / high demand,84,True,True,True
+Payment audit / high demand,85,True,True,True
+Payment audit / high demand,86,True,True,True
+Payment audit / high demand,87,True,True,True
+Payment audit / high demand,88,True,True,True
+Payment audit / high demand,89,True,True,True
+Payment audit / high demand,90,True,True,True
+Payment audit / high demand,91,True,True,True
+Payment audit / high demand,92,True,True,True
+Payment audit / high demand,93,True,True,True
+Payment audit / high demand,94,True,True,True
+Payment audit / high demand,95,True,True,True
+Payment audit / high demand,96,True,True,True
+Payment audit / high demand,97,True,True,True
+Payment audit / high demand,98,True,True,True
+Payment audit / high demand,99,True,True,True
+Payment audit / high demand,100,True,True,True
+Payment audit / high demand,101,True,True,True
+Payment audit / high demand,102,True,True,True
+Payment audit / high demand,103,True,True,True
+Payment audit / high demand,104,True,True,True
+Payment audit / high demand,105,True,True,True
+Payment audit / high demand,106,True,True,True
+Payment audit / high demand,107,True,True,True
+Payment audit / high demand,108,True,True,True
+Payment audit / high demand,109,True,True,True
+Payment audit / high demand,110,True,True,True
+Payment audit / high demand,111,True,True,True
+Payment audit / high demand,112,True,True,True
+Payment audit / high demand,113,True,True,True
+Payment audit / high demand,114,True,True,True
+Payment audit / high demand,115,True,True,True
+Payment audit / high demand,116,True,True,True
+Payment audit / high demand,117,True,True,True
+Payment audit / high demand,118,True,True,True
+Payment audit / high demand,119,True,True,True
+Remote access / standard,0,True,True,True
+Remote access / standard,1,True,True,True
+Remote access / standard,2,True,True,True
+Remote access / standard,3,True,True,True
+Remote access / standard,4,True,True,True
+Remote access / standard,5,True,True,True
+Remote access / standard,6,True,True,True
+Remote access / standard,7,True,True,True
+Remote access / standard,8,True,True,True
+Remote access / standard,9,True,True,True
+Remote access / standard,10,True,True,True
+Remote access / standard,11,True,True,True
+Remote access / standard,12,True,True,True
+Remote access / standard,13,True,True,True
+Remote access / standard,14,True,True,True
+Remote access / standard,15,True,True,True
+Remote access / standard,16,True,True,True
+Remote access / standard,17,True,True,True
+Remote access / standard,18,True,True,True
+Remote access / standard,19,True,True,True
+Remote access / standard,20,True,True,True
+Remote access / standard,21,True,True,True
+Remote access / standard,22,True,True,True
+Remote access / standard,23,True,True,True
+Remote access / standard,24,True,True,True
+Remote access / standard,25,True,True,True
+Remote access / standard,26,True,True,True
+Remote access / standard,27,True,True,True
+Remote access / standard,28,True,True,True
+Remote access / standard,29,True,True,True
+Remote access / standard,30,True,True,True
+Remote access / standard,31,True,True,True
+Remote access / standard,32,True,True,True
+Remote access / standard,33,True,True,True
+Remote access / standard,34,True,True,True
+Remote access / standard,35,True,True,True
+Remote access / standard,36,True,True,True
+Remote access / standard,37,True,True,True
+Remote access / standard,38,True,True,True
+Remote access / standard,39,True,True,True
+Remote access / standard,40,True,True,True
+Remote access / standard,41,True,True,True
+Remote access / standard,42,True,True,True
+Remote access / standard,43,True,True,True
+Remote access / standard,44,True,True,True
+Remote access / standard,45,True,True,True
+Remote access / standard,46,True,True,True
+Remote access / standard,47,True,True,True
+Remote access / standard,48,True,True,True
+Remote access / standard,49,True,True,True
+Remote access / standard,50,True,True,True
+Remote access / standard,51,True,True,True
+Remote access / standard,52,True,True,True
+Remote access / standard,53,True,True,True
+Remote access / standard,54,True,True,True
+Remote access / standard,55,True,True,True
+Remote access / standard,56,True,True,True
+Remote access / standard,57,True,True,True
+Remote access / standard,58,True,True,True
+Remote access / standard,59,True,True,True
+Remote access / standard,60,True,True,True
+Remote access / standard,61,True,True,True
+Remote access / standard,62,True,True,True
+Remote access / standard,63,True,True,True
+Remote access / standard,64,True,True,True
+Remote access / standard,65,True,True,True
+Remote access / standard,66,True,True,True
+Remote access / standard,67,True,True,True
+Remote access / standard,68,True,True,True
+Remote access / standard,69,True,True,True
+Remote access / standard,70,True,True,True
+Remote access / standard,71,True,True,True
+Remote access / standard,72,True,True,True
+Remote access / standard,73,True,True,True
+Remote access / standard,74,True,True,True
+Remote access / standard,75,True,True,True
+Remote access / standard,76,True,True,True
+Remote access / standard,77,True,True,True
+Remote access / standard,78,True,True,True
+Remote access / standard,79,True,True,True
+Remote access / standard,80,True,True,True
+Remote access / standard,81,True,True,True
+Remote access / standard,82,True,True,True
+Remote access / standard,83,True,True,True
+Remote access / standard,84,True,True,True
+Remote access / standard,85,True,True,True
+Remote access / standard,86,True,True,True
+Remote access / standard,87,True,True,True
+Remote access / standard,88,True,True,True
+Remote access / standard,89,True,True,True
+Remote access / standard,90,True,True,True
+Remote access / standard,91,True,True,True
+Remote access / standard,92,True,True,True
+Remote access / standard,93,True,True,True
+Remote access / standard,94,True,True,True
+Remote access / standard,95,True,True,True
+Remote access / standard,96,True,True,True
+Remote access / standard,97,True,True,True
+Remote access / standard,98,True,True,True
+Remote access / standard,99,True,True,True
+Remote access / standard,100,True,True,True
+Remote access / standard,101,True,True,True
+Remote access / standard,102,True,True,True
+Remote access / standard,103,True,True,True
+Remote access / standard,104,True,True,True
+Remote access / standard,105,True,True,True
+Remote access / standard,106,True,True,True
+Remote access / standard,107,True,True,True
+Remote access / standard,108,True,True,True
+Remote access / standard,109,True,True,True
+Remote access / standard,110,True,True,True
+Remote access / standard,111,True,True,True
+Remote access / standard,112,True,True,True
+Remote access / standard,113,True,True,True
+Remote access / standard,114,True,True,True
+Remote access / standard,115,True,True,True
+Remote access / standard,116,True,True,True
+Remote access / standard,117,True,True,True
+Remote access / standard,118,True,True,True
+Remote access / standard,119,True,True,True
+Remote access / restricted,0,True,True,True
+Remote access / restricted,1,True,True,True
+Remote access / restricted,2,True,True,True
+Remote access / restricted,3,True,True,True
+Remote access / restricted,4,True,True,True
+Remote access / restricted,5,True,True,True
+Remote access / restricted,6,True,True,True
+Remote access / restricted,7,True,True,True
+Remote access / restricted,8,True,True,True
+Remote access / restricted,9,True,True,True
+Remote access / restricted,10,True,True,True
+Remote access / restricted,11,True,True,True
+Remote access / restricted,12,True,True,True
+Remote access / restricted,13,True,True,True
+Remote access / restricted,14,True,True,True
+Remote access / restricted,15,True,True,True
+Remote access / restricted,16,True,True,True
+Remote access / restricted,17,True,True,True
+Remote access / restricted,18,True,True,True
+Remote access / restricted,19,True,True,True
+Remote access / restricted,20,True,True,True
+Remote access / restricted,21,True,True,True
+Remote access / restricted,22,True,True,True
+Remote access / restricted,23,True,True,True
+Remote access / restricted,24,True,True,True
+Remote access / restricted,25,True,True,True
+Remote access / restricted,26,True,True,True
+Remote access / restricted,27,True,True,True
+Remote access / restricted,28,True,True,True
+Remote access / restricted,29,True,True,True
+Remote access / restricted,30,True,True,True
+Remote access / restricted,31,True,True,True
+Remote access / restricted,32,True,True,True
+Remote access / restricted,33,True,True,True
+Remote access / restricted,34,True,True,True
+Remote access / restricted,35,True,True,True
+Remote access / restricted,36,True,True,True
+Remote access / restricted,37,True,True,True
+Remote access / restricted,38,True,True,True
+Remote access / restricted,39,True,True,True
+Remote access / restricted,40,True,True,True
+Remote access / restricted,41,True,True,True
+Remote access / restricted,42,True,True,True
+Remote access / restricted,43,True,True,True
+Remote access / restricted,44,True,True,True
+Remote access / restricted,45,True,True,True
+Remote access / restricted,46,True,True,True
+Remote access / restricted,47,True,True,True
+Remote access / restricted,48,True,True,True
+Remote access / restricted,49,True,True,True
+Remote access / restricted,50,True,True,True
+Remote access / restricted,51,True,True,True
+Remote access / restricted,52,True,True,True
+Remote access / restricted,53,True,True,True
+Remote access / restricted,54,True,True,True
+Remote access / restricted,55,True,True,True
+Remote access / restricted,56,True,True,True
+Remote access / restricted,57,True,True,True
+Remote access / restricted,58,True,True,True
+Remote access / restricted,59,True,True,True
+Remote access / restricted,60,True,True,True
+Remote access / restricted,61,True,True,True
+Remote access / restricted,62,True,True,True
+Remote access / restricted,63,True,True,True
+Remote access / restricted,64,True,True,True
+Remote access / restricted,65,True,True,True
+Remote access / restricted,66,True,True,True
+Remote access / restricted,67,True,True,True
+Remote access / restricted,68,True,True,True
+Remote access / restricted,69,True,True,True
+Remote access / restricted,70,True,True,True
+Remote access / restricted,71,True,True,True
+Remote access / restricted,72,True,True,True
+Remote access / restricted,73,True,True,True
+Remote access / restricted,74,True,True,True
+Remote access / restricted,75,True,True,True
+Remote access / restricted,76,True,True,True
+Remote access / restricted,77,True,True,True
+Remote access / restricted,78,True,True,True
+Remote access / restricted,79,True,True,True
+Remote access / restricted,80,True,True,True
+Remote access / restricted,81,True,True,True
+Remote access / restricted,82,True,True,True
+Remote access / restricted,83,True,True,True
+Remote access / restricted,84,True,True,True
+Remote access / restricted,85,True,True,True
+Remote access / restricted,86,True,True,True
+Remote access / restricted,87,True,True,True
+Remote access / restricted,88,True,True,True
+Remote access / restricted,89,True,True,True
+Remote access / restricted,90,True,True,True
+Remote access / restricted,91,True,True,True
+Remote access / restricted,92,True,True,True
+Remote access / restricted,93,True,True,True
+Remote access / restricted,94,True,True,True
+Remote access / restricted,95,True,True,True
+Remote access / restricted,96,True,True,True
+Remote access / restricted,97,True,True,True
+Remote access / restricted,98,True,True,True
+Remote access / restricted,99,True,True,True
+Remote access / restricted,100,True,True,True
+Remote access / restricted,101,True,True,True
+Remote access / restricted,102,True,True,True
+Remote access / restricted,103,True,True,True
+Remote access / restricted,104,True,True,True
+Remote access / restricted,105,True,True,True
+Remote access / restricted,106,True,True,True
+Remote access / restricted,107,True,True,True
+Remote access / restricted,108,True,True,True
+Remote access / restricted,109,True,True,True
+Remote access / restricted,110,True,True,True
+Remote access / restricted,111,True,True,True
+Remote access / restricted,112,True,True,True
+Remote access / restricted,113,True,True,True
+Remote access / restricted,114,True,True,True
+Remote access / restricted,115,True,True,True
+Remote access / restricted,116,True,True,True
+Remote access / restricted,117,True,True,True
+Remote access / restricted,118,True,True,True
+Remote access / restricted,119,True,True,True
+Remote access / high demand,0,True,True,True
+Remote access / high demand,1,True,True,True
+Remote access / high demand,2,True,True,True
+Remote access / high demand,3,True,True,True
+Remote access / high demand,4,True,True,True
+Remote access / high demand,5,True,True,True
+Remote access / high demand,6,True,True,True
+Remote access / high demand,7,True,True,True
+Remote access / high demand,8,True,True,True
+Remote access / high demand,9,True,True,True
+Remote access / high demand,10,True,True,True
+Remote access / high demand,11,True,True,True
+Remote access / high demand,12,True,True,True
+Remote access / high demand,13,True,True,True
+Remote access / high demand,14,True,True,True
+Remote access / high demand,15,True,True,True
+Remote access / high demand,16,True,True,True
+Remote access / high demand,17,True,True,True
+Remote access / high demand,18,True,True,True
+Remote access / high demand,19,True,True,True
+Remote access / high demand,20,True,True,True
+Remote access / high demand,21,True,True,True
+Remote access / high demand,22,True,True,True
+Remote access / high demand,23,True,True,True
+Remote access / high demand,24,True,True,True
+Remote access / high demand,25,True,True,True
+Remote access / high demand,26,True,True,True
+Remote access / high demand,27,True,True,True
+Remote access / high demand,28,True,True,True
+Remote access / high demand,29,True,True,True
+Remote access / high demand,30,True,True,True
+Remote access / high demand,31,True,True,True
+Remote access / high demand,32,True,True,True
+Remote access / high demand,33,True,True,True
+Remote access / high demand,34,True,True,True
+Remote access / high demand,35,True,True,True
+Remote access / high demand,36,True,True,True
+Remote access / high demand,37,True,True,True
+Remote access / high demand,38,True,True,True
+Remote access / high demand,39,True,True,True
+Remote access / high demand,40,True,True,True
+Remote access / high demand,41,True,True,True
+Remote access / high demand,42,True,True,True
+Remote access / high demand,43,True,True,True
+Remote access / high demand,44,True,True,True
+Remote access / high demand,45,True,True,True
+Remote access / high demand,46,True,True,True
+Remote access / high demand,47,True,True,True
+Remote access / high demand,48,True,True,True
+Remote access / high demand,49,True,True,True
+Remote access / high demand,50,True,True,True
+Remote access / high demand,51,True,True,True
+Remote access / high demand,52,True,True,True
+Remote access / high demand,53,True,True,True
+Remote access / high demand,54,True,True,True
+Remote access / high demand,55,True,True,True
+Remote access / high demand,56,True,True,True
+Remote access / high demand,57,True,True,True
+Remote access / high demand,58,True,True,True
+Remote access / high demand,59,True,True,True
+Remote access / high demand,60,True,True,True
+Remote access / high demand,61,True,True,True
+Remote access / high demand,62,True,True,True
+Remote access / high demand,63,True,True,True
+Remote access / high demand,64,True,True,True
+Remote access / high demand,65,True,True,True
+Remote access / high demand,66,True,True,True
+Remote access / high demand,67,True,True,True
+Remote access / high demand,68,True,True,True
+Remote access / high demand,69,True,True,True
+Remote access / high demand,70,True,True,True
+Remote access / high demand,71,True,True,True
+Remote access / high demand,72,True,True,True
+Remote access / high demand,73,True,True,True
+Remote access / high demand,74,True,True,True
+Remote access / high demand,75,True,True,True
+Remote access / high demand,76,True,True,True
+Remote access / high demand,77,True,True,True
+Remote access / high demand,78,True,True,True
+Remote access / high demand,79,True,True,True
+Remote access / high demand,80,True,True,True
+Remote access / high demand,81,True,True,True
+Remote access / high demand,82,True,True,True
+Remote access / high demand,83,True,True,True
+Remote access / high demand,84,True,True,True
+Remote access / high demand,85,True,True,True
+Remote access / high demand,86,True,True,True
+Remote access / high demand,87,True,True,True
+Remote access / high demand,88,True,True,True
+Remote access / high demand,89,True,True,True
+Remote access / high demand,90,True,True,True
+Remote access / high demand,91,True,True,True
+Remote access / high demand,92,True,True,True
+Remote access / high demand,93,True,True,True
+Remote access / high demand,94,True,True,True
+Remote access / high demand,95,True,True,True
+Remote access / high demand,96,True,True,True
+Remote access / high demand,97,True,True,True
+Remote access / high demand,98,True,True,True
+Remote access / high demand,99,True,True,True
+Remote access / high demand,100,True,True,True
+Remote access / high demand,101,True,True,True
+Remote access / high demand,102,True,True,True
+Remote access / high demand,103,True,True,True
+Remote access / high demand,104,True,True,True
+Remote access / high demand,105,True,True,True
+Remote access / high demand,106,True,True,True
+Remote access / high demand,107,True,True,True
+Remote access / high demand,108,True,True,True
+Remote access / high demand,109,True,True,True
+Remote access / high demand,110,True,True,True
+Remote access / high demand,111,True,True,True
+Remote access / high demand,112,True,True,True
+Remote access / high demand,113,True,True,True
+Remote access / high demand,114,True,True,True
+Remote access / high demand,115,True,True,True
+Remote access / high demand,116,True,True,True
+Remote access / high demand,117,True,True,True
+Remote access / high demand,118,True,True,True
+Remote access / high demand,119,True,True,True
+Cloud control abuse / standard,0,True,True,True
+Cloud control abuse / standard,1,True,True,True
+Cloud control abuse / standard,2,True,True,True
+Cloud control abuse / standard,3,True,True,True
+Cloud control abuse / standard,4,True,True,True
+Cloud control abuse / standard,5,True,True,True
+Cloud control abuse / standard,6,True,True,True
+Cloud control abuse / standard,7,True,True,True
+Cloud control abuse / standard,8,True,True,True
+Cloud control abuse / standard,9,True,True,True
+Cloud control abuse / standard,10,True,True,True
+Cloud control abuse / standard,11,True,True,True
+Cloud control abuse / standard,12,True,True,True
+Cloud control abuse / standard,13,True,True,True
+Cloud control abuse / standard,14,True,True,True
+Cloud control abuse / standard,15,True,True,True
+Cloud control abuse / standard,16,True,True,True
+Cloud control abuse / standard,17,True,True,True
+Cloud control abuse / standard,18,True,True,True
+Cloud control abuse / standard,19,True,True,True
+Cloud control abuse / standard,20,True,True,True
+Cloud control abuse / standard,21,True,True,True
+Cloud control abuse / standard,22,True,True,True
+Cloud control abuse / standard,23,True,True,True
+Cloud control abuse / standard,24,True,True,True
+Cloud control abuse / standard,25,True,True,True
+Cloud control abuse / standard,26,True,True,True
+Cloud control abuse / standard,27,True,True,True
+Cloud control abuse / standard,28,True,True,True
+Cloud control abuse / standard,29,True,True,True
+Cloud control abuse / standard,30,True,True,True
+Cloud control abuse / standard,31,True,True,True
+Cloud control abuse / standard,32,True,True,True
+Cloud control abuse / standard,33,True,True,True
+Cloud control abuse / standard,34,True,True,True
+Cloud control abuse / standard,35,True,True,True
+Cloud control abuse / standard,36,True,True,True
+Cloud control abuse / standard,37,True,True,True
+Cloud control abuse / standard,38,True,True,True
+Cloud control abuse / standard,39,True,True,True
+Cloud control abuse / standard,40,True,True,True
+Cloud control abuse / standard,41,True,True,True
+Cloud control abuse / standard,42,True,True,True
+Cloud control abuse / standard,43,True,True,True
+Cloud control abuse / standard,44,True,True,True
+Cloud control abuse / standard,45,True,True,True
+Cloud control abuse / standard,46,True,True,True
+Cloud control abuse / standard,47,True,True,True
+Cloud control abuse / standard,48,True,True,True
+Cloud control abuse / standard,49,True,True,True
+Cloud control abuse / standard,50,True,True,True
+Cloud control abuse / standard,51,True,True,True
+Cloud control abuse / standard,52,True,True,True
+Cloud control abuse / standard,53,True,True,True
+Cloud control abuse / standard,54,True,True,True
+Cloud control abuse / standard,55,True,True,True
+Cloud control abuse / standard,56,True,True,True
+Cloud control abuse / standard,57,True,True,True
+Cloud control abuse / standard,58,True,True,True
+Cloud control abuse / standard,59,True,True,True
+Cloud control abuse / standard,60,True,True,True
+Cloud control abuse / standard,61,True,True,True
+Cloud control abuse / standard,62,True,True,True
+Cloud control abuse / standard,63,True,True,True
+Cloud control abuse / standard,64,True,True,True
+Cloud control abuse / standard,65,True,True,True
+Cloud control abuse / standard,66,True,True,True
+Cloud control abuse / standard,67,True,True,True
+Cloud control abuse / standard,68,True,True,True
+Cloud control abuse / standard,69,True,True,True
+Cloud control abuse / standard,70,True,True,True
+Cloud control abuse / standard,71,True,True,True
+Cloud control abuse / standard,72,True,True,True
+Cloud control abuse / standard,73,True,True,True
+Cloud control abuse / standard,74,True,True,True
+Cloud control abuse / standard,75,True,True,True
+Cloud control abuse / standard,76,True,True,True
+Cloud control abuse / standard,77,True,True,True
+Cloud control abuse / standard,78,True,True,True
+Cloud control abuse / standard,79,True,True,True
+Cloud control abuse / standard,80,True,True,True
+Cloud control abuse / standard,81,True,True,True
+Cloud control abuse / standard,82,True,True,True
+Cloud control abuse / standard,83,True,True,True
+Cloud control abuse / standard,84,True,True,True
+Cloud control abuse / standard,85,True,True,True
+Cloud control abuse / standard,86,True,True,True
+Cloud control abuse / standard,87,True,True,True
+Cloud control abuse / standard,88,True,True,True
+Cloud control abuse / standard,89,True,True,True
+Cloud control abuse / standard,90,True,True,True
+Cloud control abuse / standard,91,True,True,True
+Cloud control abuse / standard,92,True,True,True
+Cloud control abuse / standard,93,True,True,True
+Cloud control abuse / standard,94,True,True,True
+Cloud control abuse / standard,95,True,True,True
+Cloud control abuse / standard,96,True,True,True
+Cloud control abuse / standard,97,True,True,True
+Cloud control abuse / standard,98,True,True,True
+Cloud control abuse / standard,99,True,True,True
+Cloud control abuse / standard,100,True,True,True
+Cloud control abuse / standard,101,True,True,True
+Cloud control abuse / standard,102,True,True,True
+Cloud control abuse / standard,103,True,True,True
+Cloud control abuse / standard,104,True,True,True
+Cloud control abuse / standard,105,True,True,True
+Cloud control abuse / standard,106,True,True,True
+Cloud control abuse / standard,107,True,True,True
+Cloud control abuse / standard,108,True,True,True
+Cloud control abuse / standard,109,True,True,True
+Cloud control abuse / standard,110,True,True,True
+Cloud control abuse / standard,111,True,True,True
+Cloud control abuse / standard,112,True,True,True
+Cloud control abuse / standard,113,True,True,True
+Cloud control abuse / standard,114,True,True,True
+Cloud control abuse / standard,115,True,True,True
+Cloud control abuse / standard,116,True,True,True
+Cloud control abuse / standard,117,True,True,True
+Cloud control abuse / standard,118,True,True,True
+Cloud control abuse / standard,119,True,True,True
+Cloud control abuse / restricted,0,True,True,True
+Cloud control abuse / restricted,1,True,True,True
+Cloud control abuse / restricted,2,True,True,True
+Cloud control abuse / restricted,3,True,True,True
+Cloud control abuse / restricted,4,True,True,True
+Cloud control abuse / restricted,5,True,True,True
+Cloud control abuse / restricted,6,True,True,True
+Cloud control abuse / restricted,7,True,True,True
+Cloud control abuse / restricted,8,True,True,True
+Cloud control abuse / restricted,9,True,True,True
+Cloud control abuse / restricted,10,True,True,True
+Cloud control abuse / restricted,11,True,True,True
+Cloud control abuse / restricted,12,True,True,True
+Cloud control abuse / restricted,13,True,True,True
+Cloud control abuse / restricted,14,True,True,True
+Cloud control abuse / restricted,15,True,True,True
+Cloud control abuse / restricted,16,True,True,True
+Cloud control abuse / restricted,17,True,True,True
+Cloud control abuse / restricted,18,True,True,True
+Cloud control abuse / restricted,19,True,True,True
+Cloud control abuse / restricted,20,True,True,True
+Cloud control abuse / restricted,21,True,True,True
+Cloud control abuse / restricted,22,True,True,True
+Cloud control abuse / restricted,23,True,True,True
+Cloud control abuse / restricted,24,True,True,True
+Cloud control abuse / restricted,25,True,True,True
+Cloud control abuse / restricted,26,True,True,True
+Cloud control abuse / restricted,27,True,True,True
+Cloud control abuse / restricted,28,True,True,True
+Cloud control abuse / restricted,29,True,True,True
+Cloud control abuse / restricted,30,True,True,True
+Cloud control abuse / restricted,31,True,True,True
+Cloud control abuse / restricted,32,True,True,True
+Cloud control abuse / restricted,33,True,True,True
+Cloud control abuse / restricted,34,True,True,True
+Cloud control abuse / restricted,35,True,True,True
+Cloud control abuse / restricted,36,True,True,True
+Cloud control abuse / restricted,37,True,True,True
+Cloud control abuse / restricted,38,True,True,True
+Cloud control abuse / restricted,39,True,True,True
+Cloud control abuse / restricted,40,True,True,True
+Cloud control abuse / restricted,41,True,True,True
+Cloud control abuse / restricted,42,True,True,True
+Cloud control abuse / restricted,43,True,True,True
+Cloud control abuse / restricted,44,True,True,True
+Cloud control abuse / restricted,45,True,True,True
+Cloud control abuse / restricted,46,True,True,True
+Cloud control abuse / restricted,47,True,True,True
+Cloud control abuse / restricted,48,True,True,True
+Cloud control abuse / restricted,49,True,True,True
+Cloud control abuse / restricted,50,True,True,True
+Cloud control abuse / restricted,51,True,True,True
+Cloud control abuse / restricted,52,True,True,True
+Cloud control abuse / restricted,53,True,True,True
+Cloud control abuse / restricted,54,True,True,True
+Cloud control abuse / restricted,55,True,True,True
+Cloud control abuse / restricted,56,True,True,True
+Cloud control abuse / restricted,57,True,True,True
+Cloud control abuse / restricted,58,True,True,True
+Cloud control abuse / restricted,59,True,True,True
+Cloud control abuse / restricted,60,True,True,True
+Cloud control abuse / restricted,61,True,True,True
+Cloud control abuse / restricted,62,True,True,True
+Cloud control abuse / restricted,63,True,True,True
+Cloud control abuse / restricted,64,True,True,True
+Cloud control abuse / restricted,65,True,True,True
+Cloud control abuse / restricted,66,True,True,True
+Cloud control abuse / restricted,67,True,True,True
+Cloud control abuse / restricted,68,True,True,True
+Cloud control abuse / restricted,69,True,True,True
+Cloud control abuse / restricted,70,True,True,True
+Cloud control abuse / restricted,71,True,True,True
+Cloud control abuse / restricted,72,True,True,True
+Cloud control abuse / restricted,73,True,True,True
+Cloud control abuse / restricted,74,True,True,True
+Cloud control abuse / restricted,75,True,True,True
+Cloud control abuse / restricted,76,True,True,True
+Cloud control abuse / restricted,77,True,True,True
+Cloud control abuse / restricted,78,True,True,True
+Cloud control abuse / restricted,79,True,True,True
+Cloud control abuse / restricted,80,True,True,True
+Cloud control abuse / restricted,81,True,True,True
+Cloud control abuse / restricted,82,True,True,True
+Cloud control abuse / restricted,83,True,True,True
+Cloud control abuse / restricted,84,True,True,True
+Cloud control abuse / restricted,85,True,True,True
+Cloud control abuse / restricted,86,True,True,True
+Cloud control abuse / restricted,87,True,True,True
+Cloud control abuse / restricted,88,True,True,True
+Cloud control abuse / restricted,89,True,True,True
+Cloud control abuse / restricted,90,True,True,True
+Cloud control abuse / restricted,91,True,True,True
+Cloud control abuse / restricted,92,True,True,True
+Cloud control abuse / restricted,93,True,True,True
+Cloud control abuse / restricted,94,True,True,True
+Cloud control abuse / restricted,95,True,True,True
+Cloud control abuse / restricted,96,True,True,True
+Cloud control abuse / restricted,97,True,True,True
+Cloud control abuse / restricted,98,True,True,True
+Cloud control abuse / restricted,99,True,True,True
+Cloud control abuse / restricted,100,True,True,True
+Cloud control abuse / restricted,101,True,True,True
+Cloud control abuse / restricted,102,True,True,True
+Cloud control abuse / restricted,103,True,True,True
+Cloud control abuse / restricted,104,True,True,True
+Cloud control abuse / restricted,105,True,True,True
+Cloud control abuse / restricted,106,True,True,True
+Cloud control abuse / restricted,107,True,True,True
+Cloud control abuse / restricted,108,True,True,True
+Cloud control abuse / restricted,109,True,True,True
+Cloud control abuse / restricted,110,True,True,True
+Cloud control abuse / restricted,111,True,True,True
+Cloud control abuse / restricted,112,True,True,True
+Cloud control abuse / restricted,113,True,True,True
+Cloud control abuse / restricted,114,True,True,True
+Cloud control abuse / restricted,115,True,True,True
+Cloud control abuse / restricted,116,True,True,True
+Cloud control abuse / restricted,117,True,True,True
+Cloud control abuse / restricted,118,True,True,True
+Cloud control abuse / restricted,119,True,True,True
+Cloud control abuse / high demand,0,True,True,True
+Cloud control abuse / high demand,1,True,True,True
+Cloud control abuse / high demand,2,True,True,True
+Cloud control abuse / high demand,3,True,True,True
+Cloud control abuse / high demand,4,True,True,True
+Cloud control abuse / high demand,5,True,True,True
+Cloud control abuse / high demand,6,True,True,True
+Cloud control abuse / high demand,7,True,True,True
+Cloud control abuse / high demand,8,True,True,True
+Cloud control abuse / high demand,9,True,True,True
+Cloud control abuse / high demand,10,True,True,True
+Cloud control abuse / high demand,11,True,True,True
+Cloud control abuse / high demand,12,True,True,True
+Cloud control abuse / high demand,13,True,True,True
+Cloud control abuse / high demand,14,True,True,True
+Cloud control abuse / high demand,15,True,True,True
+Cloud control abuse / high demand,16,True,True,True
+Cloud control abuse / high demand,17,True,True,True
+Cloud control abuse / high demand,18,True,True,True
+Cloud control abuse / high demand,19,True,True,True
+Cloud control abuse / high demand,20,True,True,True
+Cloud control abuse / high demand,21,True,True,True
+Cloud control abuse / high demand,22,True,True,True
+Cloud control abuse / high demand,23,True,True,True
+Cloud control abuse / high demand,24,True,True,True
+Cloud control abuse / high demand,25,True,True,True
+Cloud control abuse / high demand,26,True,True,True
+Cloud control abuse / high demand,27,True,True,True
+Cloud control abuse / high demand,28,True,True,True
+Cloud control abuse / high demand,29,True,True,True
+Cloud control abuse / high demand,30,True,True,True
+Cloud control abuse / high demand,31,True,True,True
+Cloud control abuse / high demand,32,True,True,True
+Cloud control abuse / high demand,33,True,True,True
+Cloud control abuse / high demand,34,True,True,True
+Cloud control abuse / high demand,35,True,True,True
+Cloud control abuse / high demand,36,True,True,True
+Cloud control abuse / high demand,37,True,True,True
+Cloud control abuse / high demand,38,True,True,True
+Cloud control abuse / high demand,39,True,True,True
+Cloud control abuse / high demand,40,True,True,True
+Cloud control abuse / high demand,41,True,True,True
+Cloud control abuse / high demand,42,True,True,True
+Cloud control abuse / high demand,43,True,True,True
+Cloud control abuse / high demand,44,True,True,True
+Cloud control abuse / high demand,45,True,True,True
+Cloud control abuse / high demand,46,True,True,True
+Cloud control abuse / high demand,47,True,True,True
+Cloud control abuse / high demand,48,True,True,True
+Cloud control abuse / high demand,49,True,True,True
+Cloud control abuse / high demand,50,True,True,True
+Cloud control abuse / high demand,51,True,True,True
+Cloud control abuse / high demand,52,True,True,True
+Cloud control abuse / high demand,53,True,True,True
+Cloud control abuse / high demand,54,True,True,True
+Cloud control abuse / high demand,55,True,True,True
+Cloud control abuse / high demand,56,True,True,True
+Cloud control abuse / high demand,57,True,True,True
+Cloud control abuse / high demand,58,True,True,True
+Cloud control abuse / high demand,59,True,True,True
+Cloud control abuse / high demand,60,True,True,True
+Cloud control abuse / high demand,61,True,True,True
+Cloud control abuse / high demand,62,True,True,True
+Cloud control abuse / high demand,63,True,True,True
+Cloud control abuse / high demand,64,True,True,True
+Cloud control abuse / high demand,65,True,True,True
+Cloud control abuse / high demand,66,True,True,True
+Cloud control abuse / high demand,67,True,True,True
+Cloud control abuse / high demand,68,True,True,True
+Cloud control abuse / high demand,69,True,True,True
+Cloud control abuse / high demand,70,True,True,True
+Cloud control abuse / high demand,71,True,True,True
+Cloud control abuse / high demand,72,True,True,True
+Cloud control abuse / high demand,73,True,True,True
+Cloud control abuse / high demand,74,True,True,True
+Cloud control abuse / high demand,75,True,True,True
+Cloud control abuse / high demand,76,True,True,True
+Cloud control abuse / high demand,77,True,True,True
+Cloud control abuse / high demand,78,True,True,True
+Cloud control abuse / high demand,79,True,True,True
+Cloud control abuse / high demand,80,True,True,True
+Cloud control abuse / high demand,81,True,True,True
+Cloud control abuse / high demand,82,True,True,True
+Cloud control abuse / high demand,83,True,True,True
+Cloud control abuse / high demand,84,True,True,True
+Cloud control abuse / high demand,85,True,True,True
+Cloud control abuse / high demand,86,True,True,True
+Cloud control abuse / high demand,87,True,True,True
+Cloud control abuse / high demand,88,True,True,True
+Cloud control abuse / high demand,89,True,True,True
+Cloud control abuse / high demand,90,True,True,True
+Cloud control abuse / high demand,91,True,True,True
+Cloud control abuse / high demand,92,True,True,True
+Cloud control abuse / high demand,93,True,True,True
+Cloud control abuse / high demand,94,True,True,True
+Cloud control abuse / high demand,95,True,True,True
+Cloud control abuse / high demand,96,True,True,True
+Cloud control abuse / high demand,97,True,True,True
+Cloud control abuse / high demand,98,True,True,True
+Cloud control abuse / high demand,99,True,True,True
+Cloud control abuse / high demand,100,True,True,True
+Cloud control abuse / high demand,101,True,True,True
+Cloud control abuse / high demand,102,True,True,True
+Cloud control abuse / high demand,103,True,True,True
+Cloud control abuse / high demand,104,True,True,True
+Cloud control abuse / high demand,105,True,True,True
+Cloud control abuse / high demand,106,True,True,True
+Cloud control abuse / high demand,107,True,True,True
+Cloud control abuse / high demand,108,True,True,True
+Cloud control abuse / high demand,109,True,True,True
+Cloud control abuse / high demand,110,True,True,True
+Cloud control abuse / high demand,111,True,True,True
+Cloud control abuse / high demand,112,True,True,True
+Cloud control abuse / high demand,113,True,True,True
+Cloud control abuse / high demand,114,True,True,True
+Cloud control abuse / high demand,115,True,True,True
+Cloud control abuse / high demand,116,True,True,True
+Cloud control abuse / high demand,117,True,True,True
+Cloud control abuse / high demand,118,True,True,True
+Cloud control abuse / high demand,119,True,True,True
+Communications conflict / standard,0,True,True,True
+Communications conflict / standard,1,True,True,True
+Communications conflict / standard,2,True,True,True
+Communications conflict / standard,3,True,True,True
+Communications conflict / standard,4,True,True,True
+Communications conflict / standard,5,True,True,True
+Communications conflict / standard,6,True,True,True
+Communications conflict / standard,7,True,True,True
+Communications conflict / standard,8,True,True,True
+Communications conflict / standard,9,True,True,True
+Communications conflict / standard,10,True,True,True
+Communications conflict / standard,11,True,True,True
+Communications conflict / standard,12,True,True,True
+Communications conflict / standard,13,True,True,True
+Communications conflict / standard,14,True,True,True
+Communications conflict / standard,15,True,True,True
+Communications conflict / standard,16,True,True,True
+Communications conflict / standard,17,True,True,True
+Communications conflict / standard,18,True,True,True
+Communications conflict / standard,19,True,True,True
+Communications conflict / standard,20,True,True,True
+Communications conflict / standard,21,True,True,True
+Communications conflict / standard,22,True,True,True
+Communications conflict / standard,23,True,True,True
+Communications conflict / standard,24,True,True,True
+Communications conflict / standard,25,True,True,True
+Communications conflict / standard,26,True,True,True
+Communications conflict / standard,27,True,True,True
+Communications conflict / standard,28,True,True,True
+Communications conflict / standard,29,True,True,True
+Communications conflict / standard,30,True,True,True
+Communications conflict / standard,31,True,True,True
+Communications conflict / standard,32,True,True,True
+Communications conflict / standard,33,True,True,True
+Communications conflict / standard,34,True,True,True
+Communications conflict / standard,35,True,True,True
+Communications conflict / standard,36,True,True,True
+Communications conflict / standard,37,True,True,True
+Communications conflict / standard,38,True,True,True
+Communications conflict / standard,39,True,True,True
+Communications conflict / standard,40,True,True,True
+Communications conflict / standard,41,True,True,True
+Communications conflict / standard,42,True,True,True
+Communications conflict / standard,43,True,True,True
+Communications conflict / standard,44,True,True,True
+Communications conflict / standard,45,True,True,True
+Communications conflict / standard,46,True,True,True
+Communications conflict / standard,47,True,True,True
+Communications conflict / standard,48,True,True,True
+Communications conflict / standard,49,True,True,True
+Communications conflict / standard,50,True,True,True
+Communications conflict / standard,51,True,True,True
+Communications conflict / standard,52,True,True,True
+Communications conflict / standard,53,True,True,True
+Communications conflict / standard,54,True,True,True
+Communications conflict / standard,55,True,True,True
+Communications conflict / standard,56,True,True,True
+Communications conflict / standard,57,True,True,True
+Communications conflict / standard,58,True,True,True
+Communications conflict / standard,59,True,True,True
+Communications conflict / standard,60,True,True,True
+Communications conflict / standard,61,True,True,True
+Communications conflict / standard,62,True,True,True
+Communications conflict / standard,63,True,True,True
+Communications conflict / standard,64,True,True,True
+Communications conflict / standard,65,True,True,True
+Communications conflict / standard,66,True,True,True
+Communications conflict / standard,67,True,True,True
+Communications conflict / standard,68,True,True,True
+Communications conflict / standard,69,True,True,True
+Communications conflict / standard,70,True,True,True
+Communications conflict / standard,71,True,True,True
+Communications conflict / standard,72,True,True,True
+Communications conflict / standard,73,True,True,True
+Communications conflict / standard,74,True,True,True
+Communications conflict / standard,75,True,True,True
+Communications conflict / standard,76,True,True,True
+Communications conflict / standard,77,True,True,True
+Communications conflict / standard,78,True,True,True
+Communications conflict / standard,79,True,True,True
+Communications conflict / standard,80,True,True,True
+Communications conflict / standard,81,True,True,True
+Communications conflict / standard,82,True,True,True
+Communications conflict / standard,83,True,True,True
+Communications conflict / standard,84,True,True,True
+Communications conflict / standard,85,True,True,True
+Communications conflict / standard,86,True,True,True
+Communications conflict / standard,87,True,True,True
+Communications conflict / standard,88,True,True,True
+Communications conflict / standard,89,True,True,True
+Communications conflict / standard,90,True,True,True
+Communications conflict / standard,91,True,True,True
+Communications conflict / standard,92,True,True,True
+Communications conflict / standard,93,True,True,True
+Communications conflict / standard,94,True,True,True
+Communications conflict / standard,95,True,True,True
+Communications conflict / standard,96,True,True,True
+Communications conflict / standard,97,True,True,True
+Communications conflict / standard,98,True,True,True
+Communications conflict / standard,99,True,True,True
+Communications conflict / standard,100,True,True,True
+Communications conflict / standard,101,True,True,True
+Communications conflict / standard,102,True,True,True
+Communications conflict / standard,103,True,True,True
+Communications conflict / standard,104,True,True,True
+Communications conflict / standard,105,True,True,True
+Communications conflict / standard,106,True,True,True
+Communications conflict / standard,107,True,True,True
+Communications conflict / standard,108,True,True,True
+Communications conflict / standard,109,True,True,True
+Communications conflict / standard,110,True,True,True
+Communications conflict / standard,111,True,True,True
+Communications conflict / standard,112,True,True,True
+Communications conflict / standard,113,True,True,True
+Communications conflict / standard,114,True,True,True
+Communications conflict / standard,115,True,True,True
+Communications conflict / standard,116,True,True,True
+Communications conflict / standard,117,True,True,True
+Communications conflict / standard,118,True,True,True
+Communications conflict / standard,119,True,True,True
+Communications conflict / restricted,0,True,True,True
+Communications conflict / restricted,1,True,True,True
+Communications conflict / restricted,2,True,True,True
+Communications conflict / restricted,3,True,True,True
+Communications conflict / restricted,4,True,True,True
+Communications conflict / restricted,5,True,True,True
+Communications conflict / restricted,6,True,True,True
+Communications conflict / restricted,7,True,True,True
+Communications conflict / restricted,8,True,True,True
+Communications conflict / restricted,9,True,True,True
+Communications conflict / restricted,10,True,True,True
+Communications conflict / restricted,11,True,True,True
+Communications conflict / restricted,12,True,True,True
+Communications conflict / restricted,13,True,True,True
+Communications conflict / restricted,14,True,True,True
+Communications conflict / restricted,15,True,True,True
+Communications conflict / restricted,16,True,True,True
+Communications conflict / restricted,17,True,True,True
+Communications conflict / restricted,18,True,True,True
+Communications conflict / restricted,19,True,True,True
+Communications conflict / restricted,20,True,True,True
+Communications conflict / restricted,21,True,True,True
+Communications conflict / restricted,22,True,True,True
+Communications conflict / restricted,23,True,True,True
+Communications conflict / restricted,24,True,True,True
+Communications conflict / restricted,25,True,True,True
+Communications conflict / restricted,26,True,True,True
+Communications conflict / restricted,27,True,True,True
+Communications conflict / restricted,28,True,True,True
+Communications conflict / restricted,29,True,True,True
+Communications conflict / restricted,30,True,True,True
+Communications conflict / restricted,31,True,True,True
+Communications conflict / restricted,32,True,True,True
+Communications conflict / restricted,33,True,True,True
+Communications conflict / restricted,34,True,True,True
+Communications conflict / restricted,35,True,True,True
+Communications conflict / restricted,36,True,True,True
+Communications conflict / restricted,37,True,True,True
+Communications conflict / restricted,38,True,True,True
+Communications conflict / restricted,39,True,True,True
+Communications conflict / restricted,40,True,True,True
+Communications conflict / restricted,41,True,True,True
+Communications conflict / restricted,42,True,True,True
+Communications conflict / restricted,43,True,True,True
+Communications conflict / restricted,44,True,True,True
+Communications conflict / restricted,45,True,True,True
+Communications conflict / restricted,46,True,True,True
+Communications conflict / restricted,47,True,True,True
+Communications conflict / restricted,48,True,True,True
+Communications conflict / restricted,49,True,True,True
+Communications conflict / restricted,50,True,True,True
+Communications conflict / restricted,51,True,True,True
+Communications conflict / restricted,52,True,True,True
+Communications conflict / restricted,53,True,True,True
+Communications conflict / restricted,54,True,True,True
+Communications conflict / restricted,55,True,True,True
+Communications conflict / restricted,56,True,True,True
+Communications conflict / restricted,57,True,True,True
+Communications conflict / restricted,58,True,True,True
+Communications conflict / restricted,59,True,True,True
+Communications conflict / restricted,60,True,True,True
+Communications conflict / restricted,61,True,True,True
+Communications conflict / restricted,62,True,True,True
+Communications conflict / restricted,63,True,True,True
+Communications conflict / restricted,64,True,True,True
+Communications conflict / restricted,65,True,True,True
+Communications conflict / restricted,66,True,True,True
+Communications conflict / restricted,67,True,True,True
+Communications conflict / restricted,68,True,True,True
+Communications conflict / restricted,69,True,True,True
+Communications conflict / restricted,70,True,True,True
+Communications conflict / restricted,71,True,True,True
+Communications conflict / restricted,72,True,True,True
+Communications conflict / restricted,73,True,True,True
+Communications conflict / restricted,74,True,True,True
+Communications conflict / restricted,75,True,True,True
+Communications conflict / restricted,76,True,True,True
+Communications conflict / restricted,77,True,True,True
+Communications conflict / restricted,78,True,True,True
+Communications conflict / restricted,79,True,True,True
+Communications conflict / restricted,80,True,True,True
+Communications conflict / restricted,81,True,True,True
+Communications conflict / restricted,82,True,True,True
+Communications conflict / restricted,83,True,True,True
+Communications conflict / restricted,84,True,True,True
+Communications conflict / restricted,85,True,True,True
+Communications conflict / restricted,86,True,True,True
+Communications conflict / restricted,87,True,True,True
+Communications conflict / restricted,88,True,True,True
+Communications conflict / restricted,89,True,True,True
+Communications conflict / restricted,90,True,True,True
+Communications conflict / restricted,91,True,True,True
+Communications conflict / restricted,92,True,True,True
+Communications conflict / restricted,93,True,True,True
+Communications conflict / restricted,94,True,True,True
+Communications conflict / restricted,95,True,True,True
+Communications conflict / restricted,96,True,True,True
+Communications conflict / restricted,97,True,True,True
+Communications conflict / restricted,98,True,True,True
+Communications conflict / restricted,99,True,True,True
+Communications conflict / restricted,100,True,True,True
+Communications conflict / restricted,101,True,True,True
+Communications conflict / restricted,102,True,True,True
+Communications conflict / restricted,103,True,True,True
+Communications conflict / restricted,104,True,True,True
+Communications conflict / restricted,105,True,True,True
+Communications conflict / restricted,106,True,True,True
+Communications conflict / restricted,107,True,True,True
+Communications conflict / restricted,108,True,True,True
+Communications conflict / restricted,109,True,True,True
+Communications conflict / restricted,110,True,True,True
+Communications conflict / restricted,111,True,True,True
+Communications conflict / restricted,112,True,True,True
+Communications conflict / restricted,113,True,True,True
+Communications conflict / restricted,114,True,True,True
+Communications conflict / restricted,115,True,True,True
+Communications conflict / restricted,116,True,True,True
+Communications conflict / restricted,117,True,True,True
+Communications conflict / restricted,118,True,True,True
+Communications conflict / restricted,119,True,True,True
+Communications conflict / high demand,0,True,True,True
+Communications conflict / high demand,1,True,True,True
+Communications conflict / high demand,2,True,True,True
+Communications conflict / high demand,3,True,True,True
+Communications conflict / high demand,4,True,True,True
+Communications conflict / high demand,5,True,True,True
+Communications conflict / high demand,6,True,True,True
+Communications conflict / high demand,7,True,True,True
+Communications conflict / high demand,8,True,True,True
+Communications conflict / high demand,9,True,True,True
+Communications conflict / high demand,10,True,True,True
+Communications conflict / high demand,11,True,True,True
+Communications conflict / high demand,12,True,True,True
+Communications conflict / high demand,13,True,True,True
+Communications conflict / high demand,14,True,True,True
+Communications conflict / high demand,15,True,True,True
+Communications conflict / high demand,16,True,True,True
+Communications conflict / high demand,17,True,True,True
+Communications conflict / high demand,18,True,True,True
+Communications conflict / high demand,19,True,True,True
+Communications conflict / high demand,20,True,True,True
+Communications conflict / high demand,21,True,True,True
+Communications conflict / high demand,22,True,True,True
+Communications conflict / high demand,23,True,True,True
+Communications conflict / high demand,24,True,True,True
+Communications conflict / high demand,25,True,True,True
+Communications conflict / high demand,26,True,True,True
+Communications conflict / high demand,27,True,True,True
+Communications conflict / high demand,28,True,True,True
+Communications conflict / high demand,29,True,True,True
+Communications conflict / high demand,30,True,True,True
+Communications conflict / high demand,31,True,True,True
+Communications conflict / high demand,32,True,True,True
+Communications conflict / high demand,33,True,True,True
+Communications conflict / high demand,34,True,True,True
+Communications conflict / high demand,35,True,True,True
+Communications conflict / high demand,36,True,True,True
+Communications conflict / high demand,37,True,True,True
+Communications conflict / high demand,38,True,True,True
+Communications conflict / high demand,39,True,True,True
+Communications conflict / high demand,40,True,True,True
+Communications conflict / high demand,41,True,True,True
+Communications conflict / high demand,42,True,True,True
+Communications conflict / high demand,43,True,True,True
+Communications conflict / high demand,44,True,True,True
+Communications conflict / high demand,45,True,True,True
+Communications conflict / high demand,46,True,True,True
+Communications conflict / high demand,47,True,True,True
+Communications conflict / high demand,48,True,True,True
+Communications conflict / high demand,49,True,True,True
+Communications conflict / high demand,50,True,True,True
+Communications conflict / high demand,51,True,True,True
+Communications conflict / high demand,52,True,True,True
+Communications conflict / high demand,53,True,True,True
+Communications conflict / high demand,54,True,True,True
+Communications conflict / high demand,55,True,True,True
+Communications conflict / high demand,56,True,True,True
+Communications conflict / high demand,57,True,True,True
+Communications conflict / high demand,58,True,True,True
+Communications conflict / high demand,59,True,True,True
+Communications conflict / high demand,60,True,True,True
+Communications conflict / high demand,61,True,True,True
+Communications conflict / high demand,62,True,True,True
+Communications conflict / high demand,63,True,True,True
+Communications conflict / high demand,64,True,True,True
+Communications conflict / high demand,65,True,True,True
+Communications conflict / high demand,66,True,True,True
+Communications conflict / high demand,67,True,True,True
+Communications conflict / high demand,68,True,True,True
+Communications conflict / high demand,69,True,True,True
+Communications conflict / high demand,70,True,True,True
+Communications conflict / high demand,71,True,True,True
+Communications conflict / high demand,72,True,True,True
+Communications conflict / high demand,73,True,True,True
+Communications conflict / high demand,74,True,True,True
+Communications conflict / high demand,75,True,True,True
+Communications conflict / high demand,76,True,True,True
+Communications conflict / high demand,77,True,True,True
+Communications conflict / high demand,78,True,True,True
+Communications conflict / high demand,79,True,True,True
+Communications conflict / high demand,80,True,True,True
+Communications conflict / high demand,81,True,True,True
+Communications conflict / high demand,82,True,True,True
+Communications conflict / high demand,83,True,True,True
+Communications conflict / high demand,84,True,True,True
+Communications conflict / high demand,85,True,True,True
+Communications conflict / high demand,86,True,True,True
+Communications conflict / high demand,87,True,True,True
+Communications conflict / high demand,88,True,True,True
+Communications conflict / high demand,89,True,True,True
+Communications conflict / high demand,90,True,True,True
+Communications conflict / high demand,91,True,True,True
+Communications conflict / high demand,92,True,True,True
+Communications conflict / high demand,93,True,True,True
+Communications conflict / high demand,94,True,True,True
+Communications conflict / high demand,95,True,True,True
+Communications conflict / high demand,96,True,True,True
+Communications conflict / high demand,97,True,True,True
+Communications conflict / high demand,98,True,True,True
+Communications conflict / high demand,99,True,True,True
+Communications conflict / high demand,100,True,True,True
+Communications conflict / high demand,101,True,True,True
+Communications conflict / high demand,102,True,True,True
+Communications conflict / high demand,103,True,True,True
+Communications conflict / high demand,104,True,True,True
+Communications conflict / high demand,105,True,True,True
+Communications conflict / high demand,106,True,True,True
+Communications conflict / high demand,107,True,True,True
+Communications conflict / high demand,108,True,True,True
+Communications conflict / high demand,109,True,True,True
+Communications conflict / high demand,110,True,True,True
+Communications conflict / high demand,111,True,True,True
+Communications conflict / high demand,112,True,True,True
+Communications conflict / high demand,113,True,True,True
+Communications conflict / high demand,114,True,True,True
+Communications conflict / high demand,115,True,True,True
+Communications conflict / high demand,116,True,True,True
+Communications conflict / high demand,117,True,True,True
+Communications conflict / high demand,118,True,True,True
+Communications conflict / high demand,119,True,True,True
